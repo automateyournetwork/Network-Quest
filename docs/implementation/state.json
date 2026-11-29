@@ -179,7 +179,7 @@
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "Twenty-one real provider observations passed. The two fresh idle trials are active. The two run-created game-account deletion checks follow the slot recoveries. GitHub refusal awaits a genuine denial opportunity.",
+      "status": "Twenty-one real provider observations passed. Both accounts returned to their original revision-4 saves. The third idle trial for each provider has an active original-document monitor. Two deletions and GitHub refusal remain open.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -212,8 +212,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "9e225ddf8e896d782fb5bc143e118a5c85fbb82b",
-    "scope": "GitHub preserved the guest through a blocked-popup fallback and restored its saved Workshop after a verified full browser exit. Eighteen of 28 real provider observations have passed.",
+    "lastPushedCommit": "c73f865705524ffe715ff52cb77973e3969a69ff",
+    "scope": "Both independent account switches and both separate-tab returns passed. Twenty-one of 28 provider observations have passed and two have an owner assumption. Five remain.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -684,15 +684,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T16:25:12.950337-05:00",
+    "asOfToronto": "2026-11-29T18:01:55.350002-05:00",
     "acceptedTasks": 164,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
     "activeWorkerLoops": 1,
-    "hoursSinceRunStart": 98.932,
-    "approximateActiveHoursWithOverlapsRemoved": 33.028,
-    "recordedTokensIncludingCachedInput": 3252508738,
+    "hoursSinceRunStart": 100.543,
+    "approximateActiveHoursWithOverlapsRemoved": 34.64,
+    "recordedTokensIncludingCachedInput": 3305282613,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -740,24 +740,50 @@
       "afterDeadline": "Native lookup did not find the Safari application. Two process checks also found no Safari main process on the locked Mac. A new browser process cannot continue the previous idle interval."
     },
     "googleFreshIdleTrial": {
-      "status": "waiting for deadline",
+      "status": "inconclusive before Save",
       "lastActionUTC": "2026-11-29T20:48:49.599499Z",
       "earliestRetryUTC": "2026-11-29T22:49:01.599499Z",
       "start": "Genuine Google reauthentication and normal title Continue restored G-lift at revision 4. The player edited the note to G-lift-2 in memory, verified autosave off and returned to Arrival Lift with unsaved changes.",
-      "custody": "Coordinator and original loop 186, using the original document of this new Safari process. Wait for the deadline and an unlocked desktop before the first native Save.",
-      "observedExpiry": false
+      "custody": "The scheduled check stopped before Save. Safari and System Events both showed zero windows on the unlocked desktop with the original process running.",
+      "observedExpiry": false,
+      "endedUTC": "2026-11-29T22:49:02.093478Z",
+      "nativeSaveAttempted": false,
+      "desktopLocked": false,
+      "originalBrowserProcessRunning": true,
+      "originalWindowAvailable": false
     },
     "githubFreshIdleTrial": {
-      "status": "waiting for deadline",
+      "status": "inconclusive before Save",
       "lastActionUTC": "2026-11-29T20:55:34.545832Z",
       "earliestRetryUTC": "2026-11-29T22:55:46.545832Z",
       "start": "A new ordinary Chrome window authenticated the original GitHub account and restored Workshop revision 4. Notebook H-kit, reusable inspection kit and Photon evidence matched. Autosave was off and the uncommitted H-kit-2 note remained in the original document.",
-      "custody": "Original worker 186 holds the single native attempt in this newly pinned regular Chrome document.",
-      "observedExpiry": false
+      "custody": "The original operator bridge could not locate the pinned tab. Its scheduled first Save was never claimed.",
+      "observedExpiry": false,
+      "endedUTC": "2026-11-29T22:55:46.858437Z",
+      "nativeSaveAttempted": false,
+      "desktopLocked": false,
+      "originalWindowAvailable": false,
+      "originalBrowserProcessRunning": true
     },
     "githubFallback": "A native popup block led to the separate sign-in tab and back to the same retained Workshop document. The local H-fallback note, kit and Photon evidence survived; the separate server slot retained H-kit. No save writes were made. The first attempt had an authenticated callback but the original tab could not be verified.",
     "independentSwitches": "In the second ordinary browser profile, confirmed logout and genuine authentication restored only the selected provider slot in both directions. Google returned Arrival Lift, G-lift and an empty inventory and evidence list. GitHub returned the Workshop, H-kit, the reusable kit and Photon evidence. Both reviewed saves were at revision 4.",
-    "googleFallback": "The ordinary second Chrome profile blocked the popup, opened the separate Google sign-in tab and returned authenticated to its original guest document. Cancel kept G-fallback, the empty inventory and absence of Photon evidence. The profile\u2019s temporary site permission was restored."
+    "googleFallback": "The ordinary second Chrome profile blocked the popup, opened the separate Google sign-in tab and returned authenticated to its original guest document. Cancel kept G-fallback, the empty inventory and absence of Photon evidence. The profile\u2019s temporary site permission was restored.",
+    "googleDedicatedIdleTrial": {
+      "status": "waiting for deadline",
+      "startUTC": "2026-11-29T22:53:41.585915Z",
+      "earliestSaveUTC": "2026-11-30T00:53:53.585915Z",
+      "accountSave": "Arrival Lift, Google revision 4 at 17:40:16 UTC, G-lift, empty inventory and no Photon clue.",
+      "originalDocument": "The dedicated browser retained G-lift-2 in memory, with autosave off. After minimizing that specific window, the native controls verified the dirty note, Google identity and Save control. A local check watches the assigned window and tab every 30 seconds.",
+      "observedExpiry": false
+    },
+    "githubMinimizedIdleTrial": {
+      "status": "waiting for deadline",
+      "startUTC": "2026-11-29T23:00:52.578014Z",
+      "earliestSaveUTC": "2026-11-30T01:01:04.578014Z",
+      "accountSave": "Workshop, GitHub revision 4 at 17:31:46 UTC, H-kit, reusable inspection kit and Photon clue.",
+      "originalDocument": "The ordinary Chrome window retained H-kit-2 with autosave off. After minimizing only the task window, the native controls verified the unsaved note, GitHub identity and Save control. The local witness checks this window and tab every 30 seconds.",
+      "observedExpiry": false
+    }
   },
   "protectedStagingAcceptance": {
     "task": "T167",

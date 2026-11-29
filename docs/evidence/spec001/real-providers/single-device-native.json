@@ -740,7 +740,7 @@
         "dayUTC": "2026-11-29",
         "provider": "google",
         "case": "Second idle trial in ordinary Safari after full process return",
-        "status": "IN PROGRESS",
+        "status": "INTERRUPTED BEFORE SAVE",
         "anchorUTC": "20:48:49.599499Z",
         "earliestUTC": "22:49:01.599499Z",
         "room": "R01",
@@ -749,13 +749,21 @@
         "unsavedNote": "G-lift-2",
         "autosave": false,
         "trialUsesOriginalOpenDocument": true,
-        "providerPassesAdded": 0
+        "providerPassesAdded": 0,
+        "scheduledAttempt": {
+          "dispatchUTC": "22:49:01.638972Z",
+          "terminalUTC": "22:49:02.093478Z",
+          "exitCode": 1,
+          "nativeSaveClaim": false,
+          "expiryObserved": false,
+          "ownerWindowCheck": "Safari and System Events both reported zero Safari windows on the unlocked Mac with original process alive."
+        }
       },
       {
         "dayUTC": "2026-11-29",
         "provider": "github",
         "case": "Second idle trial in new task-owned ordinary Chrome window",
-        "status": "IN PROGRESS",
+        "status": "INTERRUPTED BEFORE SAVE",
         "source": "Ordinary protected game and designated GitHub sign-in, after previous tab became unavailable. Chrome main process was continuous.",
         "newGuestStart": true,
         "reviewedSlot": {
@@ -776,7 +784,15 @@
         "anchorUTC": "20:55:34.545832Z",
         "earliestUTC": "22:55:46.545832Z",
         "fullProcessExit": false,
-        "providerPassesAdded": 0
+        "providerPassesAdded": 0,
+        "scheduledAttempt": {
+          "dispatchUTC": "22:55:46Z",
+          "terminalUTC": "22:55:46.858437Z",
+          "exitCode": 1,
+          "nativeSaveClaim": false,
+          "expiryObserved": false,
+          "ownerWindowCheck": "The exact original regular Chrome tab was unavailable on the unlocked Mac."
+        }
       },
       {
         "dayUTC": "2026-11-29",
@@ -908,6 +924,62 @@
         "explicitSaveOrReplacement": false,
         "nativePopupSettingRestoredToDefaultUTC": "21:24:02Z",
         "providerPassesAdded": 1
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Third idle trial in monitored minimized window",
+        "status": "IN PROGRESS",
+        "session": "Dedicated ordinary Chrome B",
+        "verifiedOriginalSlot": {
+          "revision": 4,
+          "room": "R01",
+          "notes": "G-lift",
+          "savedAtUTC": "17:40:16Z",
+          "inspectionKit": false,
+          "photonClue": false
+        },
+        "autosave": false,
+        "dirtyNote": "G-lift-2",
+        "backgroundCondition": "minimized-and-hidden",
+        "passiveChecksAfterMinimizing": [
+          "Reopened and matched the exact dirty note",
+          "Account identity and enabled Save in the game menu",
+          "Unsaved room after closing the menu"
+        ],
+        "anchorUTC": "2026-11-29T22:53:41.585915+00:00",
+        "earliestUTC": "2026-11-30T00:53:53.585915+00:00",
+        "windowTabHeartbeat": "Local native identities checked every 30 seconds through the quiet interval.",
+        "originalDocumentReferenceRetained": true,
+        "providerPassesAdded": 0
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Third idle trial in monitored minimized window",
+        "status": "IN PROGRESS",
+        "session": "Regular ordinary Chrome, new task-owned window",
+        "verifiedOriginalSlot": {
+          "revision": 4,
+          "room": "R02",
+          "notes": "H-kit",
+          "savedAtUTC": "17:31:46Z",
+          "inspectionKit": true,
+          "photonClue": true
+        },
+        "autosave": false,
+        "dirtyNote": "H-kit-2",
+        "backgroundCondition": "minimized",
+        "passiveChecksAfterMinimizing": [
+          "Reopened and matched the exact dirty note",
+          "Account identity and enabled Save in the game menu",
+          "Unsaved room after closing the menu"
+        ],
+        "anchorUTC": "2026-11-29T23:00:52.578014+00:00",
+        "earliestUTC": "2026-11-30T01:01:04.578014+00:00",
+        "windowTabHeartbeat": "Local native identities checked every 30 seconds through the quiet interval.",
+        "originalDocumentReferenceRetained": true,
+        "providerPassesAdded": 0
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
