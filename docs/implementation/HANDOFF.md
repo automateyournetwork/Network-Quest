@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `a4131471ae4019caaa3f417910c5943083b3ecdd`. Recovered original run usage and verified 163/170 accepted, 187/200 loops, no active workers. Protected staging only.
+Latest reviewed GitHub checkpoint: `5fd7e14e4ce48797c07e6df7a6eb4169b81f5756`. Resumed original provider and staging workers from a zero-account baseline. One-device preproduction evidence ongoing. All live website release remains held.
 <!-- end current public checkpoint -->
 
 **187 loops started; 163/170 tasks accepted; no production activation.** Thirteen loops remain available. Sixteen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision and the recovery policy. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -292,7 +292,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-Active assignments: 184/T167, 186/T057.
+Active assignments: 184/T167.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).

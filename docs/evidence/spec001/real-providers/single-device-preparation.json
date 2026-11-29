@@ -1,0 +1,59 @@
+{
+  "task": "T057",
+  "loop": 186,
+  "date": "2026-11-29",
+  "scope": "Preparation of two isolated browser profiles on the same Mac",
+  "providerObservationPassesAdded": 0,
+  "controlledStoreBaseline": {
+    "source": "T167 read-only controlled-provider-store observation",
+    "timeUTC": "2026-11-29T16:40:47Z",
+    "accounts": {
+      "google": 0,
+      "github": 0
+    },
+    "slots": {
+      "google": 0,
+      "github": 0
+    }
+  },
+  "testProfiles": [
+    {
+      "label": "A",
+      "sourceRevision": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+      "protectedManifestSHA256": "ccda0d86f9cc3e210f48a59b35efa50b7968bf75ce746530168765571f604342",
+      "browser": "158.0.8127.38",
+      "muted": true,
+      "isolated": true,
+      "signedOut": true,
+      "startUTC": "2026-11-29T16:41:35.766Z",
+      "endUTC": "2026-11-29T16:41:39.390Z",
+      "preparedMarker": "G-lift",
+      "room": "spec001:R01",
+      "offeredProvider": "Google",
+      "gameDecision": "Sign in to save",
+      "guestSessionReads": 1,
+      "oauthStarts": 0,
+      "gameSaveWrites": 0,
+      "accountDeletions": 0
+    },
+    {
+      "label": "B",
+      "sourceRevision": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+      "protectedManifestSHA256": "ccda0d86f9cc3e210f48a59b35efa50b7968bf75ce746530168765571f604342",
+      "browser": "158.0.8127.38",
+      "muted": true,
+      "isolated": true,
+      "signedOut": true,
+      "startUTC": "2026-11-29T16:41:35.771Z",
+      "endUTC": "2026-11-29T16:41:39.382Z",
+      "preparedMarker": "H-kit",
+      "room": "spec001:R02",
+      "offeredProvider": "GitHub",
+      "gameDecision": "Sign in to save",
+      "guestSessionReads": 1,
+      "oauthStarts": 0,
+      "gameSaveWrites": 0,
+      "accountDeletions": 0
+    }
+  ]
+}
