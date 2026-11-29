@@ -131,8 +131,10 @@ final class AuthRoutesTest extends TestCase
         parse_str(parse_url($data['authorizationUrl'], PHP_URL_QUERY), $this->queries[$provider]);
         return $data;
     }
-    private function finishAuth(string $provider, ?array $credentials = null, string $tail = 'code=synthetic-private-code'): array
+    private function finishAuth(string $provider, ?array $credentials = null, ?string $tail = null): array
     {
+        $issuer = $provider === 'google' ? 'https://accounts.google.com' : 'https://github.com/login/oauth';
+        $tail ??= 'code=synthetic-private-code&iss=' . rawurlencode($issuer);
         return $this->call('GET', '/auth/' . $provider . '/callback', 'state=' . $this->queries[$provider]['state'] . '&' . $tail, '', [['Cookie', ($credentials ?? $this->guest)['cookie']]]);
     }
     private function login(string $provider): array
@@ -260,7 +262,7 @@ final class AuthRoutesTest extends TestCase
     #[DataProvider('invalidQueries')]
     public function testStrictRawQueryRejectsDuplicatesAliasesAndWrongShapes(string $tail): void
     {
-        $this->start('google'); $response = $this->finishAuth('google', null, $tail);
+        $this->start('google'); $response = $this->finishAuth('google', null, 'iss=https://accounts.google.com&' . $tail);
         self::assertSame(400, $response['status']); self::assertStringContainsString('<h1>', $response['body']);
         self::assertSame([], $this->requests);
         self::assertSame(0, $this->database->connection()->query('SELECT count(*) FROM auth_transactions WHERE consumed_at IS NOT NULL')->fetchColumn());
@@ -325,11 +327,65 @@ final class AuthRoutesTest extends TestCase
         self::assertSame(400,$this->finishAuth('google')['status']); self::assertSame([],$this->requests);
     }
 
-    public function testProviderUiMetadataIsDiscardedAndNeverRendered(): void
+    #[DataProvider('grantedResponses')]
+    public function testGrantWithAdvertisedIssuerEstablishesSession(string $provider, string $tail): void
+    {
+        $this->start($provider);
+        $response = $this->finishAuth($provider, null, $tail);
+        self::assertSame(200, $response['status']);
+        self::assertStringNotContainsString('consent', $response['body']);
+        self::assertStringNotContainsString('accounts.google.com', $response['body']);
+        self::assertStringNotContainsString('github.com', $response['body']);
+        $cookie = explode(';', $response['headers']['Set-Cookie'])[0];
+        $session = $this->call('GET', '/session', '', '', [['Cookie', $cookie]]);
+        self::assertSame(200, $session['status']);
+        $projection = json_decode($session['body'], true, flags: JSON_THROW_ON_ERROR);
+        self::assertSame('authenticated', $projection['state']);
+        self::assertSame($provider, $projection['provider']);
+    }
+
+    public static function grantedResponses(): iterable
+    {
+        yield 'Google consent' => ['google', 'iss=https%3A%2F%2Faccounts.google.com&code=synthetic-private-code&scope=openid+profile&authuser=0&prompt=consent'];
+        yield 'GitHub consent' => ['github', 'code=synthetic-private-code&iss=https%3A%2F%2Fgithub.com%2Flogin%2Foauth'];
+    }
+
+    public function testGoogleDenialWithAdvertisedIssuerPreservesGuest(): void
     {
         $this->start('google');
-        $response=$this->finishAuth('google',null,'code=synthetic-private-code&scope=openid+profile&authuser=0&prompt=consent');
-        self::assertSame(200,$response['status']); self::assertStringNotContainsString('consent',$response['body']);
+        $response = $this->finishAuth('google', null, 'error=access_denied&iss=https%3A%2F%2Faccounts.google.com');
+        self::assertSame(200, $response['status']);
+        self::assertStringContainsString('Sign-in canceled', $response['body']);
+        self::assertArrayNotHasKey('Set-Cookie', $response['headers']);
+        self::assertSame([], $this->requests);
+        self::assertNull($this->sessions->require($this->guest['cookie'], false)->accountId);
+    }
+
+    #[DataProvider('invalidIssuerResponses')]
+    public function testInvalidIssuerStopsBeforeStateConsumptionAndExchange(string $provider, string $tail): void
+    {
+        $this->start($provider);
+        $response = $this->finishAuth($provider, null, $tail);
+        self::assertSame(400, $response['status']);
+        self::assertArrayNotHasKey('Set-Cookie', $response['headers']);
+        self::assertSame([], $this->requests);
+        self::assertSame(0, $this->database->connection()->query('SELECT count(*) FROM auth_transactions WHERE consumed_at IS NOT NULL')->fetchColumn());
+    }
+
+    public static function invalidIssuerResponses(): iterable
+    {
+        yield 'grant without issuer' => ['google', 'code=synthetic-private-code'];
+        yield 'GitHub issuer on Google route' => ['google', 'code=a&iss=https://github.com/login/oauth'];
+        yield 'ID-token-only issuer form' => ['google', 'code=a&iss=accounts.google.com'];
+        yield 'extra slash' => ['google', 'code=a&iss=https://accounts.google.com/'];
+        yield 'empty' => ['google', 'code=a&iss='];
+        yield 'encoded duplicate key' => ['google', 'code=a&iss=https://accounts.google.com&%69ss=https://accounts.google.com'];
+        yield 'wrong issuer on denial' => ['google', 'error=access_denied&iss=https://github.com'];
+        yield 'Google issuer on GitHub route' => ['github', 'code=a&iss=https://accounts.google.com'];
+        yield 'GitHub grant without issuer' => ['github', 'code=synthetic-private-code'];
+        yield 'GitHub hostname only' => ['github', 'code=a&iss=https://github.com'];
+        yield 'GitHub extra slash' => ['github', 'code=a&iss=https://github.com/login/oauth/'];
+        yield 'wrong GitHub denial issuer' => ['github', 'error=access_denied&iss=https://accounts.google.com'];
     }
 
 

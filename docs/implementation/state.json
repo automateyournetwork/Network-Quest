@@ -2,8 +2,8 @@
   "feature": "001-physical-layer-underworld",
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
-  "loopsStarted": 187,
-  "activeTask": "Active assignments: 184/T167.",
+  "loopsStarted": 188,
+  "activeTask": "Active assignments: 184/T167, 186/T057, 188/T041.",
   "status": "running",
   "completedTasks": [
     "T001",
@@ -180,6 +180,22 @@
       "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
       "status": "Obtaining a read-only baseline and redacted protected-stage account/slot evidence for the newly authorized operator journeys.",
       "note": "docs/implementation/loops/184-T167.md"
+    },
+    {
+      "loop": 186,
+      "task": "T057",
+      "agent": "/root/loop186_t057",
+      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
+      "status": "Joining native Google consent/refusal observations to the protected-store baseline and subsequent provider save/return evidence.",
+      "note": "docs/implementation/loops/186-T057.md"
+    },
+    {
+      "loop": 188,
+      "task": "T041",
+      "agent": "/root/loop188_t041",
+      "scope": "Fix real Google authorization response issuer admission and verify the protected route.",
+      "status": "Corrective loop after actual normal Google success callback rejected the exact issuer before exchange.",
+      "note": "docs/implementation/loops/188-T041.md"
     }
   ],
   "gates": {
@@ -198,7 +214,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Observe the authorized one-device Google/GitHub sessions. T167 monitors only redacted owned-staging persistence. Rejoin the original T057 worker as consent, save and return observations arrive. Public website actions stay held.",
+  "nextAction": "Verify the Google and GitHub callback issuer and HTTPS transport corrections on protected staging. Retry ordinary provider sign-in with the designated identities, verify newly created test data, and join the remaining preproduction checks. Public release requires Spec 001a and fresh owner direction.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -211,8 +227,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "5fd7e14e4ce48797c07e6df7a6eb4169b81f5756",
-    "scope": "Resumed original provider and staging workers from a zero-account baseline. One-device preproduction evidence ongoing. All live website release remains held.",
+    "lastPushedCommit": "f8a2de7686b60fe004f53535c728b2c341e4915b",
+    "scope": "Two isolated single-device profiles reached their provider choosers. The operator has the protected native sign-in handoff and the zero-account baseline.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -508,14 +524,6 @@
       "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
       "status": "Preproduction packaging and recovery verified. Finish independent protected-stage checks. Public activation, assets and listing held on all routes pending Spec 001a and fresh owner direction.",
       "note": "docs/implementation/loops/185-T168.md"
-    },
-    {
-      "loop": 186,
-      "task": "T057",
-      "agent": "/root/loop186_t057",
-      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
-      "status": "Two isolated single-device profiles verified up to the normal provider chooser. Native operator now owns authorized provider interaction. Await actual native and protected persistence receipts for account journeys.",
-      "note": "docs/implementation/loops/186-T057.md"
     }
   ],
   "experienceDirection": {
@@ -691,15 +699,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T11:30:58.212145-05:00",
+    "asOfToronto": "2026-11-29T11:54:10-05:00",
     "acceptedTasks": 163,
     "totalTasks": 170,
-    "loopsStarted": 187,
+    "loopsStarted": 188,
     "loopCap": 200,
-    "activeWorkerLoops": 0,
-    "hoursSinceRunStart": 94.028,
-    "approximateActiveHoursWithOverlapsRemoved": 28.393,
-    "recordedTokensIncludingCachedInput": 2860735865,
+    "activeWorkerLoops": 3,
+    "hoursSinceRunStart": 94.414,
+    "approximateActiveHoursWithOverlapsRemoved": 28.693,
+    "recordedTokensIncludingCachedInput": 2923763896,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {

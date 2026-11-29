@@ -96,6 +96,10 @@ paths:
           in: query
           required: true
           schema: {type: string, maxLength: 512}
+        - name: iss
+          in: query
+          description: Grants require the exact decoded issuer for the provider in the callback path. A bound access_denied response can cancel without it. Any supplied issuer must match.
+          schema: {type: string, enum: ['https://accounts.google.com', 'https://github.com/login/oauth']}
         - name: code
           in: query
           schema: {type: string, maxLength: 4096}
@@ -105,6 +109,7 @@ paths:
       description: |
         Require exactly code or provider error, valid initiating session and unexpired,
         matching, unused state. Exchange server-side using stored PKCE verifier.
+        The authorization-response issuer check precedes exchange and signed ID-token verification.
         Google verifies signature and required iss/aud/sub/exp/iat/nonce; GitHub GET /user
         establishes stable numeric identity. No email matching or refresh-token storage.
         Return a minimal completion page; postMessage contains only a completion hint,

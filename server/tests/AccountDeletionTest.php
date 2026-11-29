@@ -173,7 +173,7 @@ final class AccountDeletionTest extends TestCase
         parse_str(parse_url(json_decode($start['body'], true)['authorizationUrl'], PHP_URL_QUERY), $query);
         $beforeCalls = $this->providerCalls;
         $this->providerSubject = $sameAccount ? ($this->auth['context']->accountId === self::A ? 55001 : 55002) : 55999;
-        $finish = $this->call('GET', '/auth/github/callback?state=' . $query['state'] . '&code=T055-synthetic-code', [['Cookie', $this->cookie($this->auth)]]);
+        $finish = $this->call('GET', '/auth/github/callback?state=' . $query['state'] . '&code=T055-synthetic-code&iss=https://github.com/login/oauth', [['Cookie', $this->cookie($this->auth)]]);
         self::assertSame($beforeCalls + 2, $this->providerCalls);
         if ($sameAccount) {
             self::assertSame(200, $finish['status']);

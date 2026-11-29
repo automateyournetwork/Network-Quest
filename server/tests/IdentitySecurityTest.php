@@ -105,7 +105,8 @@ final class IdentitySecurityTest extends TestCase
     }
     private function finishCallback(string $provider, ?string $state=null, ?string $cookie=null): array
     {
-        return $this->call('GET','/auth/'.$provider.'/callback','state='.($state ?? $this->query['state']).'&code=synthetic-T053-private-code',
+        $issuer = $provider === 'google' ? '&iss=https://accounts.google.com' : '&iss=https://github.com/login/oauth';
+        return $this->call('GET','/auth/'.$provider.'/callback','state='.($state ?? $this->query['state']).'&code=synthetic-T053-private-code'.$issuer,
             [['Cookie',$cookie ?? $this->guest['cookie']]]);
     }
     private function googleToken(): string

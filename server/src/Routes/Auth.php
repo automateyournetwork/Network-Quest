@@ -166,17 +166,21 @@ final class Auth
         $values = [];
         $pairs = explode('&', $raw);
         if (count($pairs) > 10) throw new RequestRejected('invalid-request');
-        // Provider UI/error metadata is bounded and discarded, never identity or a redirect.
-        $allowed = $provider === 'google' ? ['state','code','error','scope','authuser','prompt','hd','error_description','error_uri'] : ['state','code','error','error_description','error_uri'];
+        $expectedIssuer = $provider === 'google' ? 'https://accounts.google.com' : 'https://github.com/login/oauth';
+        $allowed = ['state','iss','code','error','error_description','error_uri'];
+        if ($provider === 'google') array_push($allowed, 'scope', 'authuser', 'prompt', 'hd');
         foreach ($pairs as $pair) {
             if (!str_contains($pair, '=') || str_contains($pair, ';') || preg_match('/%(?![0-9a-fA-F]{2})/', $pair)) throw new RequestRejected('invalid-request');
             [$key, $value] = explode('=', $pair, 2); $key = urldecode($key); $value = urldecode($value);
             if (!in_array($key, $allowed, true) || array_key_exists($key, $values) || strlen($value) > 4096
                 || !mb_check_encoding($value, 'UTF-8') || preg_match('/[\x00-\x1f\x7f]/', $value)) throw new RequestRejected('invalid-request');
+            if ($key === 'iss' && $value !== $expectedIssuer) throw new RequestRejected('invalid-request');
             $values[$key] = $value;
         }
         if (!is_string($values['state'] ?? null) || !Security::isToken($values['state'])
             || (array_key_exists('code', $values) === array_key_exists('error', $values))) throw new RequestRejected('invalid-request');
+        // Legacy access_denied can only cancel its bound transaction, without code exchange.
+        if (!isset($values['iss']) && ($values['error'] ?? null) !== 'access_denied') throw new RequestRejected('invalid-request');
         return array_intersect_key($values, array_flip(['state','code','error']));
     }
 

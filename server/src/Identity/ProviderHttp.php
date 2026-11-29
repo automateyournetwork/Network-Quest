@@ -50,7 +50,7 @@ final class ProviderHttp
                 $safe = ['verify' => true, 'connect_timeout' => 3.0, 'timeout' => 10.0,
                     'allow_redirects' => false, 'http_errors' => false, 'debug' => false, 'cookies' => false,
                     'decode_content' => false, 'proxy' => '', 'sink' => $sink,
-                    'curl' => [CURLOPT_PROTOCOLS => CURLPROTO_HTTPS, CURLOPT_REDIR_PROTOCOLS => CURLPROTO_HTTPS],
+                    'protocols' => ['https'],
                     'on_headers' => static fn (ResponseInterface $response) => self::checkHeaders($response, $request->getMethod())];
                 return $transport($request, $safe)->then(static function (ResponseInterface $response) use ($request): ResponseInterface {
                     self::checkHeaders($response, $request->getMethod());

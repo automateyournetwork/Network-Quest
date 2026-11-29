@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 // Copyright 2026 John Capobianco. SPDX-License-Identifier: Apache-2.0
 
+use GuzzleHttp\Handler\CurlFactory;
 use GuzzleHttp\Promise\Create;
 use GuzzleHttp\Psr7\Response;
 use NetworkQuest\Identity\ProviderHttp;
@@ -43,7 +44,7 @@ final class ProviderHttpTest extends TestCase
             self::assertFalse($options['cookies']);
             self::assertFalse($options['decode_content']);
             self::assertSame('', $options['proxy']);
-            self::assertSame(CURLPROTO_HTTPS, $options['curl'][CURLOPT_PROTOCOLS]);
+            self::assertSame(['https'], $options['protocols']);
             $response = new Response(200, ['Content-Type' => 'application/json'], '{"ok":true}');
             ($options['on_headers'])($response);
             $options['sink']->write('{"ok":true}');
@@ -53,6 +54,19 @@ final class ProviderHttpTest extends TestCase
             'proxy' => 'http://synthetic-private.invalid', 'timeout' => 0]);
         self::assertSame('{"ok":true}', (string) $response->getBody());
         self::assertSame(1, $calls);
+    }
+
+    public function testBothTokenRequestsCanCreateNativeCurlHandlesOffline(): void
+    {
+        $factory = new CurlFactory(0);
+        foreach (['google' => self::URL, 'github' => 'https://github.com/login/oauth/access_token'] as $provider => $url) {
+            $client = ProviderHttp::client($provider, static function ($request, $options) use ($factory) {
+                $handle = $factory->create($request, $options);
+                $factory->release($handle);
+                return Create::promiseFor(new Response(200, [], '{}'));
+            });
+            self::assertSame(200, $client->post($url)->getStatusCode());
+        }
     }
 
     public function testArbitraryUrlQueryFragmentMethodAndProviderCrossUseNeverReachHandler(): void
