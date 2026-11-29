@@ -3,7 +3,7 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 188,
-  "activeTask": "Active assignments: 184/T167, 186/T057, 188/T041.",
+  "activeTask": "Active assignments: 184/T167 and 186/T057.",
   "status": "running",
   "completedTasks": [
     "T001",
@@ -177,25 +177,17 @@
       "loop": 184,
       "task": "T167",
       "agent": "/root/loop184_t167",
-      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
-      "status": "Obtaining a read-only baseline and redacted protected-stage account/slot evidence for the newly authorized operator journeys.",
+      "scope": "Verify the protected staged package, service continuity and real provider persistence.",
+      "status": "The existing guest survived the new service root. Google has one confirmed run-created slot at revision 1.",
       "note": "docs/implementation/loops/184-T167.md"
     },
     {
       "loop": 186,
       "task": "T057",
       "agent": "/root/loop186_t057",
-      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
-      "status": "Joining native Google consent/refusal observations to the protected-store baseline and subsequent provider save/return evidence.",
+      "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
+      "status": "The Google refusal and first saved slot at revision 1 passed. Capturing same-device return, GitHub and subsequent account checks.",
       "note": "docs/implementation/loops/186-T057.md"
-    },
-    {
-      "loop": 188,
-      "task": "T041",
-      "agent": "/root/loop188_t041",
-      "scope": "Fix real Google authorization response issuer admission and verify the protected route.",
-      "status": "Corrective loop after actual normal Google success callback rejected the exact issuer before exchange.",
-      "note": "docs/implementation/loops/188-T041.md"
     }
   ],
   "gates": {
@@ -214,7 +206,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Verify the Google and GitHub callback issuer and HTTPS transport corrections on protected staging. Retry ordinary provider sign-in with the designated identities, verify newly created test data, and join the remaining preproduction checks. Public release requires Spec 001a and fresh owner direction.",
+  "nextAction": "Continue the normal provider journeys on protected staging. Check same-device return and the new GitHub account, preserve action-specific results, reconcile the reproducible archive and join G2/G6 as their evidence arrives. Public activation requires Spec 001a and fresh owner direction.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -227,8 +219,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "f8a2de7686b60fe004f53535c728b2c341e4915b",
-    "scope": "Two isolated single-device profiles reached their provider choosers. The operator has the protected native sign-in handoff and the zero-account baseline.",
+    "lastPushedCommit": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
+    "scope": "The reviewed Google and GitHub callback and transport fixes passed 941 service tests. The protected-stage Google session saved its own first slot at revision 1.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -616,7 +608,7 @@
       185,
       186
     ],
-    "result": "163 tasks accepted under the existing 187 assignments. G0/G1 and T165 passed. Four protected provider observations passed. Cross-device restore for both providers is an accepted assumption. All public deployment authority was withdrawn."
+    "result": "163 of 170 tasks accepted. The original run has started 188 of 200 assignments. G0, G1 and T165 passed. Protected staging has six observed provider passes. Both cross-device outcomes are owner-assumed. T169 and public T170 remain held."
   },
   "ownerReviewDecision": {
     "date": "2026-11-29",
@@ -699,15 +691,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T11:54:10-05:00",
+    "asOfToronto": "2026-11-29T12:14:50.064204-05:00",
     "acceptedTasks": 163,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
-    "activeWorkerLoops": 3,
-    "hoursSinceRunStart": 94.414,
-    "approximateActiveHoursWithOverlapsRemoved": 28.693,
-    "recordedTokensIncludingCachedInput": 2923763896,
+    "activeWorkerLoops": 2,
+    "hoursSinceRunStart": 94.759,
+    "approximateActiveHoursWithOverlapsRemoved": 28.856,
+    "recordedTokensIncludingCachedInput": 2959868250,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -716,5 +708,14 @@
     "designatedIdentities": "Operator-designated Google and GitHub accounts already signed in on the Mac. No public identifiers recorded.",
     "allowedData": "Only new disposable staging game data created by this run. Verify the empty-slot baseline and run ownership before changing or deleting any slot. New-account provenance is required before account deletion.",
     "operator": "Operator signs in using normal provider controls. No profile, credentials or session are copied."
+  },
+  "protectedProviderProgress": {
+    "observedPass": 6,
+    "matrixCells": 28,
+    "assumedCrossDevice": 2,
+    "sourceRevision": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
+    "acceptedSave": "Google revision 1, independently matched to this run and the original guest.",
+    "returnFinding": "Authenticated Continue received the correct slot. Gzip changed the strong HTTP revision tag and the client rejected the response.",
+    "evidence": "docs/evidence/spec001/real-providers.md"
   }
 }

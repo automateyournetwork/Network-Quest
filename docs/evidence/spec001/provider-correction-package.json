@@ -1,0 +1,42 @@
+{
+  "source": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
+  "previousSource": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+  "archiveSHA256": "6d224967b21f1e711be0ee4b023877a33934f8a6b8856cab743affa7212b8996",
+  "archiveBytes": 67784482,
+  "releaseVersion": "spec001-1.0.0-5a985a2fbb3f-4e185b2e572c",
+  "payloadChecksums": 39164,
+  "independentBuildsIdentical": true,
+  "clientSHA256": "a4eea7ad644941dd3a36bab6c8bda7534776732d59871b8d10a764abe811f6ba",
+  "changedPayloads": [
+    "private/server/src/Identity/ProviderHttp.php",
+    "private/server/src/Routes/Auth.php",
+    "private/specs/001-physical-layer-underworld/contracts/game-api.openapi.yaml",
+    "public/arcade/play/network-quest/release.json"
+  ],
+  "identicalPrivateFiles": 38705,
+  "mediaFilesIdentical": 424,
+  "protectedStageArchiveSHA256": "47a8c9d2a2ec8a2ddfc7c73bf6ba11bcf801b7f59306fdf9a0f8dd9ec3e3306b",
+  "extractionVerifiedChecksums": 39164,
+  "smoke": {
+    "release": "spec001-1.0.0-5a985a2fbb3f-4e185b2e572c",
+    "client": "a4eea7ad644941dd3a36bab6c8bda7534776732d59871b8d10a764abe811f6ba",
+    "chromium": "159.0.8154.6",
+    "staticGame": "New Adventure to The Arrival Lift",
+    "sourceEntries": 2067,
+    "gameMigrations": [
+      1,
+      2
+    ],
+    "unconfigured": 503,
+    "uninitialized": 503,
+    "oneMigration": 503,
+    "configuredGuest": 200,
+    "unauthenticatedSave": 401,
+    "privatePathsAbsent": 10
+  },
+  "fullServiceSuite": {
+    "tests": 941,
+    "assertions": 20046
+  },
+  "clientEvidence": "Exact client byte match to the recovery policy candidate, which passed all 198 browser cases."
+}

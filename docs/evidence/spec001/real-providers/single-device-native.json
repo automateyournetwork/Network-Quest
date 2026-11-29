@@ -1,0 +1,159 @@
+{
+  "task": "T057",
+  "loop": 186,
+  "sourceRevision": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+  "protectedPackageSHA256": "f7fe22d1ad459cc321ea544ad93d5303aa293128503fa27d225fad0d54787eae",
+  "dayUTC": "2026-11-29",
+  "environment": "Protected preproduction; designated real accounts on one Mac.",
+  "observations": {
+    "googleRefusal": {
+      "evidenceSource": "Coordinator in the designated normal Chrome session",
+      "consentPageOfferedCancelAndContinue": true,
+      "providerCancelSelectedOnce": true,
+      "returnedToOriginalGameTab": true,
+      "returnedRoom": "spec001:R01",
+      "unsavedIndication": true,
+      "personalNotesMatched": "G-lift",
+      "bothGuestSignInChoicesReturned": true,
+      "collectionOrInvestigationDuringInterval": false,
+      "inventoryAndClueInspectionAtRefusal": "not opened; first subsequent committed snapshot can corroborate unchanged state",
+      "postRefusalWrite": false,
+      "returnedNoAccountOrSlotOnHost": true,
+      "callbackHeading": "Sign-in canceled",
+      "callbackWasProviderAccessDenied": true,
+      "callbackFieldClasses": [
+        "error",
+        "state"
+      ],
+      "laterSnapshotCorroboratedEmptyInventoryAndNoPhotonClue": true,
+      "disposition": "PASS · original guest continuity corroborated by first confirmed snapshot"
+    },
+    "googleGrantAttempt1": {
+      "source": "Coordinator in the designated normal Chrome session",
+      "realProviderGrant": true,
+      "returnedToExpectedProtectedCallback": true,
+      "callbackCarriedAuthorizationCode": true,
+      "providerReturnedErrorParameter": false,
+      "gameCallbackOutcome": "Sign-in could not be completed",
+      "originalGameAuthenticated": false,
+      "gameSessionState": "guest",
+      "firstSaveAcknowledged": false,
+      "disposition": "failed before adoption",
+      "callbackCarriedIssuerParameter": true
+    },
+    "githubGrantAttempt1": {
+      "source": "Coordinator in the designated normal Chrome session",
+      "originalGuest": "H-kit / Titan’s Workshop",
+      "realProviderGrant": true,
+      "returnedToExpectedProtectedCallback": true,
+      "callbackCarriedAuthorizationCode": true,
+      "callbackCarriedIssuerParameter": true,
+      "callbackCarriedStateParameter": true,
+      "gameCallbackOutcome": "Sign-in could not be completed",
+      "originalGameAuthenticated": false,
+      "firstSaveAcknowledged": false,
+      "disposition": "failed before adoption"
+    }
+  },
+  "host": {
+    "postGoogleRefusal": {
+      "utc": "2026-11-29T16:47:45.013670+00:00",
+      "source": "T167 read-only requested checkpoint",
+      "googleAccounts": 0,
+      "googleSlots": 0,
+      "githubAccounts": 0,
+      "githubSlots": 0
+    },
+    "postInitialGrantAttempts": {
+      "utc": "2026-11-29T16:53:11.893679+00:00",
+      "source": "T167 read-only requested checkpoint after initial GitHub grant",
+      "googleAccounts": 0,
+      "googleSlots": 0,
+      "githubAccounts": 0,
+      "githubSlots": 0
+    },
+    "firstMatchingGoogleSlot": {
+      "utc": "2026-11-29T17:09:25.515737+00:00",
+      "provider": "google",
+      "readOnly": true,
+      "accountCount": 1,
+      "slotCount": 1,
+      "revision": 1,
+      "onlyRunCreatedAccount": true,
+      "expectedMarker": true,
+      "expectedRoomAndKitClue": true,
+      "oppositeMarkerAbsent": true,
+      "committedFirstRevisionDuringRun": true,
+      "samePinnedFirstRevisionAndSnapshot": true,
+      "runCreatedAccountAndSlotMatch": true,
+      "ambiguousOrReplaced": false
+    },
+    "matchingSlotAfterFailedContinue": {
+      "utc": "2026-11-29T17:15:16.179110+00:00",
+      "provider": "google",
+      "slotCount": 1,
+      "revision": 1,
+      "samePinnedFirstRevisionAndSnapshot": true
+    }
+  },
+  "diagnosisOfInitialGrantAttempts": {
+    "source": "Coordinator and T167 protected-stage investigation",
+    "releaseRevision": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+    "observedProviders": [
+      "google",
+      "github"
+    ],
+    "firstCause": "The strict callback field allowlist rejected the issuer parameter before game session promotion or token exchange.",
+    "secondFinding": "A separate transport conflict involving pin validation was identified before outbound initiation.",
+    "newTestRequired": "Each provider needs a new real sign-in attempt on the corrected stage."
+  },
+  "sourceRevisionAppliesTo": "Original protected package, initial designated-user refusal and first positive-grant attempts.",
+  "correctedServiceStage": {
+    "dateUTC": "2026-11-29",
+    "source": "Coordinator and protected-stage operator",
+    "serviceChange": "A reviewed three-file service update was installed behind the existing protected game.",
+    "hostPrerequisite": "Actual JWK fetch returned HTTP 200.",
+    "newProviderTrials": [
+      {
+        "provider": "google",
+        "attempt": 2,
+        "dateUTC": "2026-11-29",
+        "source": "Native coordinator observation plus T167 read-only controlled store",
+        "positiveGrantAuthenticated": true,
+        "firstSaveAcknowledged": true,
+        "firstRevision": 1,
+        "expectedRoom": "spec001:R01",
+        "expectedMarker": "G-lift",
+        "inventoryEmpty": true,
+        "photonCluePresent": false,
+        "firstMatchingStoreObservationUTC": "2026-11-29T17:08:59.985117+00:00",
+        "confirmationCheckpointUTC": "2026-11-29T17:09:25.515737+00:00",
+        "previousFailureRetained": true,
+        "nativeSaveAcknowledgementUTC": "2026-11-29T17:09:02Z"
+      },
+      {
+        "provider": "google",
+        "case": "Same-device Continue after first save",
+        "dateUTC": "2026-11-29",
+        "browserCondition": "Fresh tab in existing normal Chrome. Browser process remained open.",
+        "accountRecognizedOnTitle": true,
+        "titleContinueEnabled": true,
+        "continueActions": 2,
+        "uiResult": "Generic read failure",
+        "observedNormalSaveRead": {
+          "status": 200,
+          "cache": "no-store",
+          "validSaveEnvelope": true,
+          "bodyETag": "\"save-1\"",
+          "httpETag": "\"save-1-gzip\""
+        },
+        "writeDuringActions": false,
+        "restored": false,
+        "fullBrowserQuit": false,
+        "disposition": "FAIL · fresh-tab Continue. Full-quit return untested."
+      }
+    ],
+    "releaseRevision": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
+    "verifiedProtectedArchiveSHA256": "47a8c9d2a2ec8a2ddfc7c73bf6ba11bcf801b7f59306fdf9a0f8dd9ec3e3306b"
+  }
+}
