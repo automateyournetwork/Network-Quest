@@ -39,6 +39,6 @@ In the Arrival Lift, pressing **W** or selecting **Walk** left the owner unsure 
 
 John Capobianco accepted all human reviews and directed work to continue through completion. This records the owner’s satisfaction with Spec001. The November 28 account above is the available first-person gameplay detail. The November 29 decision adds no particular route, ending, browser or session duration. The technical and beginner records identify what can be attributed to each source. [Owner disposition](owner-disposition-2026-11-29.md) · [Technical review](technical-review.md) · [Beginner record](beginner-playthrough.md)
 
-The contributor and browser checks cover playable routes, endings, local one-slot saves, media and access. Host limits, recovery controls and provider registrations passed. Real sign-in and cross-device restoration remain outstanding. T163’s aggregate G6 decision awaits that technical evidence. [Acceptance matrix](acceptance-matrix.md) · [Gate decisions](gates.md)
+The contributor and browser checks cover playable routes, endings, local one-slot saves, media and access. Host limits, recovery controls and provider registrations passed. Single-device sign-in, save/return, account isolation and reauthentication remain outstanding. The owner accepted cross-device restoration as an unverified assumption. T163’s aggregate G6 decision awaits that technical evidence. [Acceptance matrix](acceptance-matrix.md) · [Gate decisions](gates.md)
 
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.

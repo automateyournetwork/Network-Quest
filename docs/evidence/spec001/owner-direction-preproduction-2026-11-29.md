@@ -1,0 +1,7 @@
+# Spec001 preproduction direction · November 29
+
+The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. Scoped reviewed GitHub feature-branch work and private staging continue. T169 and the production-only checks in T170 remain held even if all preproduction checks pass. Earlier release and listing plans are historical.
+
+For Spec001 preproduction, the owner accepts as an unverified assumption that a Google or GitHub player can save on one device and restore the same owned slot on another. This disposes of that cross-device outcome for each provider. Real single-device sign-in, save and return, provider isolation, conflict handling, reauthentication and deletion retain their own evidence requirements.
+
+The matrix contains four observed passes, two owner-assumed outcomes, two partially observed separate-tab sign-ins, two refusal attempts stopped at signed-out provider forms, and eighteen other unrun outcomes. The 28 cells retain their original identities. Two independent browser sessions on one device can exercise account isolation, conflicting saves and reauthentication. The tested rows keep their original execution records. [Provider matrix](real-providers.md#execution-record) · [Original receipts](real-providers/2026-11-29-device-a.json)

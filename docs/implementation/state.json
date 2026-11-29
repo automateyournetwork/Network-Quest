@@ -198,18 +198,21 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Finish the session-preserving hosted policy update. Complete actual Google and GitHub sign-in, save and second-device restoration on the protected stage, then join the dependent gates and authorized release.",
+  "nextAction": "Verify the session-preserving protected staging update and remaining single-device provider flows, isolation and reauthentication. Accept the cross-device restore assumption for preproduction. Keep every live action held until Spec 001a and renewed explicit owner direction.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
-    "date": "2026-11-25",
+    "date": "2026-11-29",
     "github": "Scoped reviewed commits and pushes to automateyournetwork/Network-Quest authorized; inspect staging and exclude private material.",
-    "deployment": "Accepted Spec001 release and necessary arcade integration authorized after required owner reviews/acceptance; separate from GitHub publication.",
-    "preservation": "No restart, loop reset, loss of dirty work, old-manifest execution, analytics/other-game/global-rule disruption."
+    "deployment": "WITHDRAWN. Public website activation, assets, detail pages and arcade listings are held on every route, including /arcade/network_quest/. Spec 001a and a later explicit owner release direction are both required.",
+    "preservation": "No restart, loop reset, loss of dirty work, old-manifest execution, analytics/other-game/global-rule disruption.",
+    "productionAuthorized": false,
+    "nextPublicRouteIntent": "/arcade/network_quest/",
+    "privateStagingAuthorized": true
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
-    "scope": "Verified recovery controller and Settings disclosure source. Release repackaging and the T165 evidence join are in progress.",
+    "lastPushedCommit": "1395714d6919be239030813d64e9e81877218890",
+    "scope": "163/170 verified. Recovery operations passed on GoDaddy and the Mac. The new standalone policy package reproduced in two independent builds.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -487,7 +490,7 @@
       "task": "T058",
       "agent": "/root/loop187_t058",
       "scope": "Verify the twelve-room graph, endings and local single-slot behavior and reconcile G2 with the external real-provider joins.",
-      "status": "G0 and G1 passed. All local world/save checks passed. G2 awaits T057 real-provider account and two-device saved-slot flows.",
+      "status": "G0/G1 and the local world passed. Join the remaining real provider and account checks under the narrowed T057 scope.",
       "note": "docs/implementation/loops/187-T058.md"
     },
     {
@@ -495,7 +498,7 @@
       "task": "T163",
       "agent": "/root/loop183_t163",
       "scope": "Present the corrected playable episode and specific outstanding evidence for actual whole-episode owner review. Keep G6 pending until its inputs and human decision arrive.",
-      "status": "The owner accepted all human reviews. G6 awaits the actual G2 provider and two-device observations and dependent gate joins.",
+      "status": "Owner human review complete. G6 awaits the remaining provider checks and upstream gate joins.",
       "note": "docs/implementation/loops/183-T163.md"
     },
     {
@@ -503,7 +506,7 @@
       "task": "T168",
       "agent": "/root/loop185_t168",
       "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
-      "status": "The default archive, operational policy, scoped rollback and private listing handoff passed independently feasible checks. Await real-provider staging/save observations and the upstream gates.",
+      "status": "Preproduction packaging and recovery verified. Finish independent protected-stage checks. Public activation, assets and listing held on all routes pending Spec 001a and fresh owner direction.",
       "note": "docs/implementation/loops/185-T168.md"
     },
     {
@@ -511,7 +514,7 @@
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
-      "status": "Four of 28 provider checks passed on actual protected staging. Real signed-out provider close and native popup-block preserved guest state for each provider. Separate-tab fallback reached both providers after per-site allow; completing it, consent and saves require controlled account interaction.",
+      "status": "4/28 observed. Cross-device save/restore accepted as two unverified assumptions. Remaining single-device auth, save, consent, account isolation, conflict and reauthentication require evidence.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -605,7 +608,7 @@
       185,
       186
     ],
-    "result": "The November 29 review and registration joins closed thirteen tasks. Both staging registrations are active together. Four of 28 provider observations passed and both separate-tab fallbacks reached the real signed-out forms. Consenting accounts/two-device saves and actual host policy remain open."
+    "result": "163 tasks accepted under the existing 187 assignments. G0/G1 and T165 passed. Four protected provider observations passed. Cross-device restore for both providers is an accepted assumption. All public deployment authority was withdrawn."
   },
   "ownerReviewDecision": {
     "date": "2026-11-29",
@@ -663,5 +666,14 @@
     "evidence": "docs/evidence/spec001/host-recovery-policy.json",
     "packageEvidence": "docs/evidence/spec001/recovery-policy-package.json",
     "activationWork": "Enable and verify recurring production jobs, monitoring, independent key/ledger custody and the first healthy capture during authorized cutover."
+  },
+  "providerOutcomeDisposition": {
+    "date": "2026-11-29",
+    "decision": "owner_accepted_unverified_assumption",
+    "scope": "Saving with Google or GitHub on one device and restoring the same owned slot on another.",
+    "observedPasses": 4,
+    "totalMatrixCells": 28,
+    "assumedCells": 2,
+    "remaining": "Single-device sign-in, consent, saved-slot return, provider isolation, conflict behavior, fresh reauthentication and disposable deletion remain separate."
   }
 }

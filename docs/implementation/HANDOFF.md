@@ -1,9 +1,6 @@
 # Network Quest implementation handoff
 
-The owner initiated implementation on 2026-11-25 and authorized continuous work
-through Spec001 acceptance, reviewed GitHub publication and accepted arcade
-release. Use one task per fresh worker, durable notes and the existing 200-loop
-cap. **Do not restart, reset the counter or discard dirty work.**
+The owner authorized continuous Spec001 implementation, private staging and scoped reviewed GitHub work. The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. Preserve each original loop assignment and the 200-loop cap.
 
 ## Resume procedure
 
@@ -28,7 +25,7 @@ cap. **Do not restart, reset the counter or discard dirty work.**
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4`. Verified recovery controller and Settings disclosure source. Release repackaging and the T165 evidence join are in progress.
+Latest reviewed GitHub checkpoint: `1395714d6919be239030813d64e9e81877218890`. 163/170 verified. Recovery operations passed on GoDaddy and the Mac. The new standalone policy package reproduced in two independent builds.
 <!-- end current public checkpoint -->
 
 **187 loops started; 163/170 tasks accepted; no production activation.** Thirteen loops remain available. Sixteen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision and the recovery policy. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -43,11 +40,13 @@ November 29 GoDaddy recovery verified a 15-second scheduled recovery point and 8
 
 The protected GoDaddy game passed 83 HTTP checks, an ordinary browser trip from the Arrival Lift to the Workshop, and rollback with both acknowledged saves intact. A separate 20-session sample made 152 requests and acknowledged all 24 mixed-workload saves at 463.44 ms p95. The website handoff adds one game detail and changes one catalog page. Production remains unlisted. [Hosted game](../evidence/spec001/staging.md) · [Release handoff](../evidence/spec001/release-readiness.md)
 
-T004 passed under its original assignment after separate real production and staging registrations were verified for both providers. Both Web clients and both GitHub apps have their exact callbacks, with the expected least-privilege controls. Protected staging now uses both genuine registrations. Four of 28 provider checks passed. Closing sign-in and blocking the popup preserved the guest for both providers. The explicit separate-tab fallback also reached each signed-out provider after a per-site browser change. Actual consent, saved slots and two-device return still require consenting identities. [Registration evidence](../evidence/spec001/provider-preflight.md#t004-accepted-on-november-29) · [Two-device matrix](../evidence/spec001/real-providers.md)
+T004 passed under its original assignment after separate real production and staging registrations were verified for both providers. Both Web clients and both GitHub apps have their exact callbacks, with the expected least-privilege controls. Protected staging now uses both genuine registrations. Four of 28 provider checks passed. Closing sign-in and blocking the popup preserved the guest for both providers. The explicit separate-tab fallback also reached each signed-out provider after a per-site browser change. Actual single-device consent, saved slots, account isolation and reauthentication still require designated test identities. The cross-device restore outcome for each provider is owner-assumed. [Registration evidence](../evidence/spec001/provider-preflight.md#t004-accepted-on-november-29) · [Two-device matrix](../evidence/spec001/real-providers.md)
 
-G0 and G1 passed after the authenticated hosting dashboard verified the current one-day backup plan and actual account resource limits, and a read-only job inventory confirmed the existing website backup uses public paths. The original guest and packet slice already passed all local criteria. G2 awaits actual provider consent and two-device saves. [Current gates](../evidence/spec001/gates.md) · [Host observations](../evidence/spec001/host.md)
+G0 and G1 passed after the authenticated hosting dashboard verified the current one-day backup plan and actual account resource limits, and a read-only job inventory confirmed the existing website backup uses public paths. The original guest and packet slice already passed all local criteria. G2 awaits the remaining single-device provider and account checks. [Current gates](../evidence/spec001/gates.md) · [Host observations](../evidence/spec001/host.md)
 
-T165 passed at its original loop 180. Seven operator tests and a two-machine hosted drill verified the original 24-hour case deadline, expiry, deletion replay and cleanup. The release and backup policy are in public source `869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4`. Two independent builds reproduced the 67,784,478-byte archive, SHA-256 `435c0fea635986fac0de0ce90bd2e769e5b7d5be9f7be4e9967f96aaf4dfd892`. All 39,164 payload checksums, 38,708 private service files and 424 media files verified. The settings change passed the eleven account Settings browser cases. [Recovery](../evidence/spec001/host-recovery-policy.json) · [Package](../evidence/spec001/recovery-policy-package.json)
+T165 passed at its original loop 180. Seven operator tests and a two-machine hosted drill verified the original 24-hour case deadline, expiry, deletion replay and cleanup. The release and backup policy are in public source `869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4`. Two independent builds reproduced the 67,784,478-byte archive, SHA-256 `435c0fea635986fac0de0ce90bd2e769e5b7d5be9f7be4e9967f96aaf4dfd892`. All 39,164 payload checksums, 38,708 private service files and 424 media files verified. The updated client passed all 198 registered browser cases, including the eleven account Settings cases. [Recovery](../evidence/spec001/host-recovery-policy.json) · [Package](../evidence/spec001/recovery-policy-package.json)
+
+The November 29 owner decision accepts the two cross-device restore outcomes as unverified assumptions and suspends all live website work. Four provider observations passed. Two more have this scoped disposition. T169 and the public-only parts of T170 stay held through Spec 001a and require fresh release direction. [Owner direction](../evidence/spec001/owner-direction-preproduction-2026-11-29.md)
 
 ### Earlier implementation checkpoints
 
@@ -414,11 +413,7 @@ needed. The owner accepted the complete episode, room art, full sound library an
 
 ## Publication and release
 
-Owner authorization covers scoped reviewed pushes to automateyournetwork/Network-Quest
-and finished accepted release deployment at
-https://automateyournetwork.com/arcade/play/network-quest/ with its arcade listing.
-Git push and host activation are separate operations. Never call a scaffold or
-text-only increment the completed episode. Preserve required owner reviews.
+The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. Scoped reviewed GitHub pushes remain authorized. The prior hyphenated paths occur in the private rehearsal and historical evidence.
 
 Read ignored `.local/operator-records/README.md` for existing private website and
 operator resource pointers. Production OAuth is external private data: parse it,

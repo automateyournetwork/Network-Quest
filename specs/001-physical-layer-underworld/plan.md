@@ -6,6 +6,8 @@
 
 The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](../../docs/evidence/spec001/owner-disposition-2026-11-29.md)
 
+The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. The cross-device restore outcome is owner-assumed for both providers in preproduction. [Owner direction](../../docs/evidence/spec001/owner-direction-preproduction-2026-11-29.md)
+
 ## Summary
 
 Deliver the complete first Network Quest episode as a standalone browser adventure: TypeScript, semantic HTML and interchangeable Three.js, layered-image and sprite presentations over one deterministic state engine. A dedicated PHP service on the existing GoDaddy host supplies Google/GitHub identity and one server-owned save per account. Media AI operates during production; gameplay consumes reviewed files.

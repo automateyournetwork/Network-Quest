@@ -20,6 +20,8 @@ SPDX-License-Identifier: CC-BY-4.0.
 
 The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](../../docs/evidence/spec001/owner-disposition-2026-11-29.md)
 
+For Spec001 preproduction, the owner accepts as an unverified assumption that a Google or GitHub player can save on one device and restore the same owned slot on another. This disposes of that cross-device outcome for each provider. Real single-device sign-in, save and return, provider isolation, conflict handling, reauthentication and deletion retain their own evidence requirements. [Owner direction](../../docs/evidence/spec001/owner-direction-preproduction-2026-11-29.md)
+
 ## Clarifications
 
 ### Session 2026-11-25

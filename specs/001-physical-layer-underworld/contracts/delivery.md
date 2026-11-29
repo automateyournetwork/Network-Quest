@@ -4,6 +4,8 @@ This document selects implementation policies for Spec001; no host configuration
 
 The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](../../../docs/evidence/spec001/owner-disposition-2026-11-29.md)
 
+The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. For Spec001 preproduction, the owner accepts as an unverified assumption that a Google or GitHub player can save on one device and restore the same owned slot on another. This disposes of that cross-device outcome for each provider. Real single-device sign-in, save and return, provider isolation, conflict handling, reauthentication and deletion retain their own evidence requirements. [Owner direction](../../../docs/evidence/spec001/owner-direction-preproduction-2026-11-29.md)
+
 ## Media production and acceptance
 
 | Deliverable | Minimum and counting rule |

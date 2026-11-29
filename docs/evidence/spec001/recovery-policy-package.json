@@ -71,5 +71,11 @@
   "previousNativeCellsSource": "15abb7bed50b80807215cd2f2e046e49fe9a9dd5",
   "anonymousSourceRetrieval": "Commit and Git blob identities for seven public source, recipe and source-index inputs verified.",
   "settingsBaseline": "The prior build failed the new disclosure check at the seven-day retention text. The updated build passed keyboard, narrow/200% text, focus and axe checks.",
-  "initialPHPAttempt": "The first PHP rerun omitted the explicit pinned Node binary and 18 tests errored. With the recorded runtime environment the full suite passed."
+  "initialPHPAttempt": "The first PHP rerun omitted the explicit pinned Node binary and 18 tests errored. With the recorded runtime environment the full suite passed.",
+  "registeredEndToEnd": {
+    "passed": 198,
+    "durationMinutes": 15.7,
+    "audibleOutput": "muted at browser output",
+    "scope": "Full registered suite on the revised policy client."
+  }
 }

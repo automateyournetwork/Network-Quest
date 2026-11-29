@@ -27,11 +27,7 @@ Do not stop to repeat unchanged external checks while independent work is ready.
 
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.
 
-The later explicit continuation/release instruction reaffirms independent work
-while resolving capability-specific blockers, authorizes scoped reviewed GitHub
-commits/pushes and the accepted release deployment, and preserves required owner
-reviews. No further generic publication permission is needed after those specified
-conditions are met; exact staged/release contents must still be reviewed.
+The November 25 release instruction historically permitted an accepted deployment. The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. Current permission covers protected preproduction and scoped reviewed GitHub feature-branch work. [Owner direction](../evidence/spec001/owner-direction-preproduction-2026-11-29.md)
 
 ## Approved representative direction and overnight continuation — 2026-11-26
 

@@ -71,7 +71,7 @@ function object(value: unknown): Value {
   return value as Value;
 }
 
-// The Nov 29 amendment changes how human review was accepted. The T092
+// The Nov 29 decisions record human acceptance, scoped provider assumptions and the live-release hold. The T092
 // authoring fixtures still identify the original published documents at eaf004b4.
 // Keep both seals so edits to either the fixture or the current teaching contract fail.
 const reviewedDocumentRevisions: Record<string, readonly [string, string]> = {
@@ -81,15 +81,15 @@ const reviewedDocumentRevisions: Record<string, readonly [string, string]> = {
   ],
   'SPEC.md': [
     '67fecc690bad020b8a3aa0590e6d394ff3a3a3bece14001efb1d5955a3bd448c',
-    'fe8c14202d05c62c45f23148f52bcd1c3f8835a825e368095df837c7995c95cf',
+    'c21fc5af9dd14b2d2a8a78ab69c8628e4f3f71823f12c9a093c3374d7f20a60e',
   ],
   'PLAN.md': [
     'fa3ef64053d72f51402bd5e637b91c5ddf6853430e114e64ec2b3c0df7773302',
-    'ef6e93d27f9b64ee4bb0f28ae8b6921df84c5994d680a2535c260313c84c860d',
+    'e06a1597816227e8e7db2d82af3f428128656ed0ca6419da1456356d3876c4b3',
   ],
   'specs/001-physical-layer-underworld/spec.md': [
     '8500b835c59eb7a7ee11b89b14121e84b27385fe3a837f23511fbe7f35d145d7',
-    '5997db7e30a94a559b70ea6dc894365908b9f20f983a04ffd8b07952e3f614c9',
+    '2156298eb21b46914537d49b2779e1eff79ca7ecabedc8edabdc6b4bcccc3334',
   ],
   'specs/001-physical-layer-underworld/contracts/gameplay.md': [
     'afb6314a9519446ec6d296eb4d27827f82b99e1c0adad6e5bc45082cb0033bb2',
