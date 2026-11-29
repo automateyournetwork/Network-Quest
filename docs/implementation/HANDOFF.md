@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `a0c092dcddfe30a4f40772afb66d0b0114114869`. The owner notification is pending until all 168 private preproduction tasks pass. The two public tasks remain expressly held.
+Latest reviewed GitHub checkpoint: `735eedb6359aeeb75d13b81edc482668b9fb6b1c`. Both providers passed real save conflicts and dirty logout recovery. The GitHub idle check stopped before Save while the Mac was locked. The original trial remains open.
 <!-- end current public checkpoint -->
 
 **188 loops started; 164/170 tasks accepted; no production activation.** Twelve loops remain available. Seventeen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision, recovery policy and protected staging. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -50,7 +50,7 @@ The November 29 owner decision accepts the two cross-device restore outcomes as 
 
 The revised protected stage accepted a fresh guest and kept an existing guest interactive across the atomic exchange. Both release archives passed every checksum on the private host. The configured stage uses the reviewed retention policy and preserved its session, game database and external deletion ledger. The production site, live assets and arcade listing remained untouched. [Staging evidence](../evidence/spec001/staging.md)
 
-At 14:54 Toronto time on November 29, 97.42 hours had elapsed since kickoff. Active time was approximately 31.51 hours after merging overlapping intervals. The run recorded 3,161,900,766 tokens including cached input. [Usage snapshot](state.json)
+At 15:13 Toronto time on November 29, 97.74 hours had elapsed since kickoff. Active time was approximately 31.84 hours after merging overlapping intervals. The run recorded 3,178,562,202 tokens including cached input. [Usage snapshot](state.json)
 
 The owner designated the existing Mac Google and GitHub identities for the protected single-device run. The real-provider staging database held zero accounts and zero slots at 16:40:47 UTC before the operator's first sign-in. Only new disposable game data from this run may be overwritten or deleted. The operator uses the normal browser controls. Worker 186 records UI outcomes and worker 184 corroborates first-party persistence without copying sessions. The private readiness target is 168 of 168 preproduction tasks. T169 and the public-only T170 work stay held.
 
@@ -62,7 +62,7 @@ T167 passed its own same-host staging and provider/save smoke criteria. Both rea
 
 The GitHub Workshop session began its idle interval at 17:49:47.951 UTC with a deliberate local edit and autosave off. At 19:49:58 UTC the scheduled check ran. The original browser control could not identify the pinned game tab, and the runner stopped before pressing Save. Both operators confirmed that the Mac was locked and Chrome was running with no accessible windows. The owner was asked to unlock the Mac. The coordinator and original worker 186 hold the first Save for the same identifiable document after unlock. The expiry and subsequent recovery remain open. [Provider ledger](../evidence/spec001/real-providers.md)
 
-Ordinary Safari authenticated Google and restored the original revision-4 Arrival Lift game. A separate verified supervisor owns its 20:12:19 UTC (15:12:19 Toronto) retry after a 2-hour idle. The initial Safari game held an unsaved local marker. Its expiry and provider return still require observation. [Real provider evidence](../evidence/spec001/real-providers.md)
+Ordinary Safari authenticated Google, restored the original revision-4 Arrival Lift game and held an unsaved note with autosave off. The 20:12:19 UTC check stopped before pressing Save. The Mac was locked and two process checks found no Safari main process. Original worker 186 holds the post-unlock inspection. If Safari exited, a fresh protected session with its own two-hour interval is required for Google. [Real provider evidence](../evidence/spec001/real-providers.md)
 
 The owner requested a direct notice in the original conversation when the run can be cleared. Send **Ready for Spec 001a** after T057, T058, T163 and T168 pass, all 168 preproduction tasks are checked, and staging has no remaining preproduction work. Record delivery in the state ledger. Until then, report any indispensable owner action. The public release and its smoke checks remain held for later direction.
 
@@ -304,7 +304,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-186/T057 is verifying the remaining real provider cases. The original 184/T167 worker continues read-only support after acceptance of its staging task.
+186/T057 holds the remaining real provider cases. The T167 verifier stopped its remote reads at 19:56 UTC and can rejoin after a genuine browser response.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).

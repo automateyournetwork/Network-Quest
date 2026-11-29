@@ -650,7 +650,7 @@
         "provider": "google",
         "case": "Genuine two-hour idle in ordinary Safari",
         "source": "Coordinator native Safari game and local one-shot scheduler",
-        "status": "IN PROGRESS",
+        "status": "INTERRUPTED before Save · original Safari process unavailable",
         "anchorUTC": "2026-11-29T18:12:08.208433Z",
         "earliestUTC": "2026-11-29T20:12:19Z",
         "confirmedStateBeforeIdle": {
@@ -671,7 +671,25 @@
           "Ordinary Save result demonstrates expiry while unsaved edit remains",
           "Normal same-provider sign-in and explicit restore of the acknowledged slot"
         ],
-        "providerPassesAdded": 0
+        "providerPassesAdded": 0,
+        "scheduledAttempt": {
+          "dispatchedUTC": "2026-11-29T20:12:19.047903+00:00",
+          "returnedUTC": "2026-11-29T20:12:19.403057+00:00",
+          "elapsedSecondsFromAnchorToDispatch": 7210.839,
+          "runnerExitCode": 1,
+          "nativeSaveAttemptRecorded": false,
+          "expiredSessionResponseObserved": false,
+          "guardResult": "Native lookup exited 3 with no exposed Safari application. The coordinator independently checked the process list twice and found no ordinary Safari main process; the Chrome process used in the other trial remained alive.",
+          "screenLockedAtDeadline": true
+        },
+        "endedWithoutGameSave": {
+          "status": "INTERRUPTED",
+          "conditionalRecoveryStoppedUTC": "2026-11-29T20:13:34.784030+00:00",
+          "conditionalRecoveryDispatched": false,
+          "nativeSaveClaimExists": false,
+          "needsFreshAuthenticatedIdleTrial": true,
+          "reason": "The original Safari process and its unsaved in-memory game were unavailable. Reopening Safari cannot recover document continuity for this idle trial."
+        }
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",

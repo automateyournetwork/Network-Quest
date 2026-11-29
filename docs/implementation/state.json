@@ -3,7 +3,7 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 188,
-  "activeTask": "186/T057 is verifying the remaining real provider cases. 184/T167 is accepted and continues read-only host evidence support for T057.",
+  "activeTask": "186/T057 holds the remaining real provider cases. T167 is accepted and its read-only verifier can rejoin for the next observed account action.",
   "status": "running",
   "completedTasks": [
     "T001",
@@ -175,19 +175,11 @@
   "lastLoopNote": "docs/implementation/loops/186-T057.md",
   "activeLoops": [
     {
-      "loop": 184,
-      "task": "T167",
-      "agent": "/root/loop184_t167",
-      "scope": "Verify the protected staged package, service continuity and real provider persistence.",
-      "status": "T167 accepted. The original worker supports T057 with read-only verification of this run\u2019s new slots and receipts.",
-      "note": "docs/implementation/loops/184-T167.md"
-    },
-    {
       "loop": 186,
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "The Google refusal and first saved slot at revision 1 passed. Capturing same-device return, GitHub and subsequent account checks.",
+      "status": "Fifteen real provider observations passed. Original worker 186 owns the passive GitHub recovery after unlock. The Google idle attempt stopped before Save and requires a newly authenticated trial if Safari exited.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -220,8 +212,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "a0c092dcddfe30a4f40772afb66d0b0114114869",
-    "scope": "The owner notification is pending until all 168 private preproduction tasks pass. The two public tasks remain expressly held.",
+    "lastPushedCommit": "735eedb6359aeeb75d13b81edc482668b9fb6b1c",
+    "scope": "Both providers passed real save conflicts and dirty logout recovery. The GitHub idle check stopped before Save while the Mac was locked. The original trial remains open.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -692,15 +684,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T14:54:15.226797-05:00",
+    "asOfToronto": "2026-11-29T15:13:38.685572-05:00",
     "acceptedTasks": 164,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
-    "activeWorkerLoops": 2,
-    "hoursSinceRunStart": 97.416,
-    "approximateActiveHoursWithOverlapsRemoved": 31.513,
-    "recordedTokensIncludingCachedInput": 3161900766,
+    "activeWorkerLoops": 1,
+    "hoursSinceRunStart": 97.739,
+    "approximateActiveHoursWithOverlapsRemoved": 31.837,
+    "recordedTokensIncludingCachedInput": 3178562202,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -735,11 +727,16 @@
     },
     "independentGoogle": "The controlled browser was refused. An owner-managed ordinary Safari sign-in then succeeded. The original game restored Google\u2019s revision-4 G-lift slot from its independently authenticated session.",
     "googleIdleTrial": {
-      "status": "in progress",
+      "status": "inconclusive; waiting for Mac unlock to verify browser continuity",
       "lastActionUTC": "2026-11-29T18:12:08.208433Z",
       "earliestConservativeRetryUTC": "2026-11-29T20:12:19Z",
       "startingCondition": "Ordinary Safari restored the original Google revision-4 Arrival Lift game, then retained a deliberate unsaved G-lift-2 edit with autosave off.",
-      "custody": "Separate exclusive, hash-pinned job under the coordinator and original loop 186. The regular Chrome GitHub job has independent custody data, lock and deadline."
+      "custody": "Original worker 186 stopped the recovery before dispatch after confirming Safari was absent. The coordinator and 186 retain the post-unlock inspection and any new protected trial.",
+      "scheduledDispatchUTC": "2026-11-29T20:12:19.047903Z",
+      "scheduledReturnUTC": "2026-11-29T20:12:19.403057Z",
+      "nativeSaveClaimExists": false,
+      "expiryResponseObserved": false,
+      "afterDeadline": "Native lookup did not find the Safari application. Two process checks also found no Safari main process on the locked Mac. A new browser process cannot continue the previous idle interval."
     }
   },
   "protectedStagingAcceptance": {
