@@ -1,6 +1,11 @@
 # Network Quest game directory only. SPDX-License-Identifier: Apache-2.0
 Options -Indexes -MultiViews
 DirectoryIndex index.html
+# Keep the application revision ETag stable for every negotiated API response.
+<Files "index.php">
+  SetEnv no-gzip 1
+  SetEnv no-brotli 1
+</Files>
 RewriteEngine On
 RewriteRule ^api/v1(?:/.*)?$ api/v1/index.php [END]
 <IfModule mod_headers.c>
