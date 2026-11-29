@@ -12,7 +12,8 @@ import Ajv2020 from 'ajv/dist/2020.js';
 
 const project = fileURLToPath(new URL('..', import.meta.url));
 const schemaFile = 'release/manifest.schema.json';
-const recipeFiles = ['tools/package-release.mjs', 'tools/release-archive.py', schemaFile, 'release/INTEGRATION.md', 'release/game.htaccess'];
+const recoveryCaseTool = 'tools/operations/recovery-case.py';
+const recipeFiles = ['tools/package-release.mjs', 'tools/release-archive.py', recoveryCaseTool, schemaFile, 'release/INTEGRATION.md', 'release/game.htaccess'];
 const checkSchema = new Ajv2020().compile(JSON.parse(readFileSync(path.join(project, schemaFile), 'utf8')));
 const contracts = 'specs/001-physical-layer-underworld/contracts';
 const mediaPath = /^public\/assets\/(?:audio|models|portraits|sprites|images|illustrations)\/(?:[\w.-]+\/)*[\w.-]+\.(?:glb|mp3|png|webp)$/;
@@ -184,7 +185,7 @@ async function main() {
     await installService(source, stage, env, process.env.NQ_PHP_BIN ?? 'php', process.env.NQ_COMPOSER_PHAR);
     for (const name of ['LICENSE', 'LICENSE-ASSETS', 'NOTICE', 'assets-src/source-index.json', 'tools/fetch-sources.mjs',
       'docs/source-retrieval.md', 'docs/operations.md']) await copyRegular(source, name, path.join(stage, name));
-    for (const name of [schemaFile, 'tools/release-archive.py', 'release/INTEGRATION.md']) await copyRegular(project, name, path.join(stage, name));
+    for (const name of [schemaFile, 'tools/release-archive.py', recoveryCaseTool, 'release/INTEGRATION.md']) await copyRegular(project, name, path.join(stage, name));
     await copyRegular(project, 'release/game.htaccess', path.join(game, '.htaccess'));
     const depth = gamePath.split('/').filter(Boolean).length + 3;
     const front = `<?php\n// SPDX-License-Identifier: Apache-2.0\n// Fixed service entry. NQ_PACKAGE_ROOT is supplied only by the operator's SAPI configuration.\n$root = getenv('NQ_PACKAGE_ROOT') ?: dirname(__DIR__, ${depth});\nrequire $root . '/private/server/public/index.php';\n`;

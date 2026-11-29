@@ -1,6 +1,6 @@
 # Spec001 backup and recovery operations
 
-The PHP commands protect the dedicated Network Quest SQLite database and its independent deletion ledger. The local and GoDaddy drills used disposable accounts. The host ran a one-shot scheduled game backup and recovered it using separately stored Mac escrow. Production still needs the actual external-copy retention policy, operating schedule, monitoring, key custody and latest-intent coverage. [Measured host recovery](evidence/spec001/host-recovery.md) · [Local results](implementation/loops/180-T165.md)
+The PHP commands protect the dedicated Network Quest SQLite database and its independent deletion ledger. The local and GoDaddy drills used disposable accounts. The host ran a one-shot scheduled game backup and recovered it using separately stored Mac escrow. The owner confirmed one day of GoDaddy account backup. Treat the entire home as covered. Production activation installs the operating schedule, monitoring, key custody and latest-intent controls described below. [Measured host recovery](evidence/spec001/host-recovery.md) · [Local results](implementation/loops/180-T165.md)
 
 ## Provision private storage
 
@@ -21,9 +21,7 @@ Supply a private flat JSON configuration to both commands. It contains storage s
 | `restorationSeconds`, `retentionEvidence` | Positive restoration-handling window in seconds and a reference to reviewed retention evidence. These three retention inputs must match the live ledger policy. |
 | `logDir` | Optional private directory for bounded request metadata. Set the same directory as `NQ_REQUEST_LOG_DIR` in the web runtime and supply it here for scheduled expiry. |
 
-Keep the game, ledger, game archive, ledger archive, restore and log directories disjoint. Reserve filenames starting with `.nq-` there for these tools. Validate actual maximum retention against the hosting account and every other copy owner. The 30-day maximum in the synthetic tests is fixture input. Unknown coverage leaves host retention and the public deletion explanation open. Preserve the existing policy and markers during investigation.
-
-Keep the [public account policy](../src/app/account-backup-policy.ts) set to `unverified` until the operator confirms coverage for every eligible copy and the deletion ledger. After review, set its status to `verified` and supply two complete player-facing statements. `backupExpiry` explains when the last recoverable copy can expire. `deletionMarkerRetention` explains how long deletion protection persists, including restoration handling and any longer-lived markers. Keep private evidence in the operations record. Rebuild the release and open **Settings → Account data and backup policy** over HTTPS to check both statements on the packaged candidate.
+Keep the game, ledger, game archive, ledger archive, restore and log directories disjoint. Reserve filenames starting with `.nq-` there for these tools. The 30-day maximum in earlier fixtures was synthetic. Use the production policy below for new Spec001 runtime inputs. The public statements must match the adopted operator policy and the release's actual activation evidence. [Account policy](../src/app/account-backup-policy.ts)
 
 For initial provisioning, create each new key exclusively under umask 0077. PHP's `sodium_crypto_secretstream_xchacha20poly1305_keygen()` generates the raw bytes. Write them directly to the file. Keep recovery access to every still-eligible archive's original key. A key change requires a tested key recovery or re-encryption plan for those archives.
 
@@ -73,4 +71,61 @@ Use the current release's compatibility manifest and the [delivery contract](../
 
 The local exercise used PHP 8.4.28, SQLite 3.54.1 and libsodium 1.0.22 on the development Mac. One synthetic account received two successful save acknowledgements around one backup. A simulated volume loss recovered the first revision and its exact payload. The second acknowledgement followed the capture. Planned rollback rejected that stale copy and preserved the newer revision using a fresh drained capture.
 
-The engineering objectives are a recovery point and recovery time of at most 24 hours. Measure actual capture age and full time to usable authenticated service on the intended storage, data size and host, including alerting, key access, deletion-ledger continuity, cutover and post-restore verification. Record hosting retention and operator handling before publishing the deletion policy. [Local timings and test results](implementation/loops/180-T165.md)
+The engineering objectives are a recovery point and recovery time of at most 24 hours. Measure actual capture age and full time to usable authenticated service on the intended storage, data size and host, including alerting, key access, deletion-ledger continuity, cutover and post-restore verification. Use the subscribed hosting retention and controlled-copy handling below when building the account policy. [Local timings and test results](implementation/loops/180-T165.md)
+
+## Controlled copies and expiry policy
+
+The account owner confirmed one day of GoDaddy account backup on November 29. Assume each provider snapshot may cover the entire home, including an application archive, key or temporary restore file. The deployment review found 4,699 relative website manifest paths. The 36 changed files and their originals were confined to the public document root and resolved without symlinks. That activation and its rollback contain zero game runtime files. The current user crontab had zero scheduled entries. These observations describe the reviewed jobs. Third parties can have different backup arrangements. [Scope and rehearsal evidence](evidence/spec001/host-recovery.md)
+
+Give the game's live DB, ledger, keys, archives, logs and restore workspaces dedicated private locations. Ordinary website staging, release backups, downloads, developer syncs and manual full-home transfers must exclude them. Restrict website rollback to the reviewed public-file allowlist. Before enabling a new backup or transfer job, resolve every source root and link against the private game locations. Any overlap requires a narrower allowlist. Keep the signing authority, its latest verified registry and the current deletion ledger outside game rollback sets. A provider-wide restore can affect all these host locations, so establish the authoritative independent state before serving accounts.
+
+The project authorizes encrypted game and ledger rotation, their designated independent encrypted replicas, separately protected keys, and time-limited recovery cases. Every replica preserves the authenticated original basename and capture time. Use dedicated escrow outside ordinary workstation sync and backups. On a Mac, apply the directory-scoped Time Machine exclusion to every escrow, signing and case root before the first transfer. Verify the exclusion on setup and in monitoring. The controller refuses included Mac locations. Other backup agents require their own verified exclusions before a location can accept game data. Temporary drills on November 29 left zero host or Mac recovery directories.
+
+| Controlled interval | Operational rule |
+| --- | --- |
+| Application and designated encrypted replicas | Rotate after a verified replacement at seven days from original capture. Budget at most 24 hours from eligibility through reclamation. Alert on an eight-day-old file, a missing daily capture or failed rotation. |
+| Original game archive admission | Seven days plus 24 hours for reclamation plus one provider day gives nine days. A new signed recovery case requires the original capture to be at most nine days old and strictly later than its issuing authority's commissioning second. |
+| Open case | At most 24 hours from first issuance. Every retry and receiving machine uses the same signed deadline. Close replicas immediately after verification or cutover. Allow up to one hour for failed/noisy cleanup to be detected, retried and independently confirmed. |
+| Downstream provider copy | A one-day whole-home snapshot could capture temporary work near that last cleanup, giving a normal model of 11 days plus one hour after the original capture. A provider restore or artifact transfer inherits the original eligibility and case deadlines. |
+| Production ledger policy | Configure `backupSeconds = 1036800` (12 days, rounded up from the modeled holding window) and `restorationSeconds = 86400` (one day). The resulting recorded marker minimum is 1,123,200 seconds (13 days). Current code keeps the minimal deletion markers indefinitely. The operation-confirmation binding still expires after 24 hours. |
+
+Counted from the last eligible copy containing a confirmed-deleted account, these are operational retention and access rules. An unsuccessful backup deliberately preserves the previous known-good copy. An unreachable disk, missed deletion or failed provider operation can delay physical reclamation beyond the modeled window. Suspend affected restores, preserve deletion protection, alert the operator, reclaim the overdue material when possible and record closure. A schedule or file unlink alone cannot certify physical erasure. Independently held copies outside the verified policy require their actual scope and lifetime before they can be trusted for recovery.
+
+## Recovery case controller
+
+Use the version-matched [operator controller](../tools/operations/recovery-case.py) with a POSIX Python interpreter and OpenSSL. Install it in a non-public tools directory. Configure private absolute paths. The single issuer runs on the independent custodian machine, with a current registry and a separate protected signing-key directory. Each recovery machine keeps its own worker registry and verifier public key. All stores begin as empty mode-0700 directories. Key and ticket files have mode 0600. Issuer and worker directories on the Mac, the signing-key parent and the source archive directory must already be excluded from Time Machine.
+
+Commission the issuer **before the first backup**. Setup creates a fresh RSA-3072 key pair and refuses existing key files. Send only the public verification key to workers. Recover a lost issuer using its original key and verified current registry. When that state is unavailable, keep earlier captures closed. A replacement authority rejects captures at or before its commissioning time, including captures already handled by the lost authority. Protect the issuer's original registry from rollback and verify its last issuance on recovery. Keep system clocks synchronized.
+
+~~~sh
+python3 "$CASE_TOOL" init-issuer "$ISSUER" "$NEW_PUBLIC_KEY" "$NEW_SIGNING_KEY"
+python3 "$CASE_TOOL" init-worker "$WORKER" "$PUBLIC_KEY"
+
+python3 "$CASE_TOOL" issue "$ISSUER" "$PUBLIC_KEY" "$SIGNING_KEY" "$ORIGINAL_GAME_ARCHIVE" "$TICKET"
+python3 "$CASE_TOOL" admit "$WORKER" "$PUBLIC_KEY" "$TICKET"
+python3 "$CASE_TOOL" check "$WORKER" "$PUBLIC_KEY" "$CASE_ID"
+~~~
+
+The issuer returns a case ID and an absolute deadline. Issuing the same signed archive again returns its original ticket. Transfer that ticket, its exact game archive, and the independently verified ledger/escrow inputs through the private channel. The recipient verifies the signature and returns the same ID and deadline. Put all case-specific copies under `$WORKER/$CASE_ID`, including any staged keys, transfer scratch, inspected ledger and an empty private output directory. Shared authoritative live stores, escrow keys and source archives stay in their designated locations. Check eligibility before each retrieval, ledger inspection, transfer and operator access. Close every admitted worker when the case finishes.
+
+Run the packaged game restore through the guard. Set `NQ_DOCUMENT_ROOTS_JSON` and point the job configuration's `restoreDir` at a private subdirectory of the enrolled case. The guard checks the archive's signed basename and SHA-256, restricts the destination to that case, and terminates an over-deadline process. The PHP service authenticates and validates the encrypted archive and replays the current ledger. Its internal age check is an additional backstop. Normal release cutover still uses the independent ingress/drain and ledger-continuity procedures above.
+
+~~~sh
+python3 "$CASE_TOOL" restore "$WORKER" "$PUBLIC_KEY" "$CASE_ID" \
+  "$PHP84" "$RELEASE" "$OPS" disaster reviewed.sqlite --load-sodium
+python3 "$CASE_TOOL" close "$WORKER" "$PUBLIC_KEY" "$CASE_ID"
+~~~
+
+Use `rollback` in place of `disaster` for planned release rollback. A closed workspace cannot be re-admitted. Only the registry-backed case directory and its verified owned subtree may be reclaimed. The controller rejects symlinks, unexpected entries and replacement directories. If a registry, verifier or signing identity is unavailable, suspend the operation. Maintain an independent missed-run alarm and notify the operator on any nonzero monitor or sweep exit.
+
+At activation, run `sweep` and `monitor` on **each** receiving machine every five minutes. Independently run `audit-escrow` for each game/ledger archive mirror and the designated two-key escrow directory at least hourly and after copy/rotation. This read-only audit checks private modes, allowed file kinds, original-name capture ages and the Mac backup exclusion. It expects raw key files named `game` and `ledger` in the separately protected key escrow. Capture verification still requires authenticated archive readback. Restore, transfer and audit failures retain their fixed redacted statuses.
+
+~~~sh
+python3 "$CASE_TOOL" sweep "$WORKER" "$PUBLIC_KEY"
+python3 "$CASE_TOOL" monitor "$WORKER" "$PUBLIC_KEY"
+python3 "$CASE_TOOL" audit-escrow "$GAME_ESCROW" game
+python3 "$CASE_TOOL" audit-escrow "$LEDGER_ESCROW" ledger
+python3 "$CASE_TOOL" audit-escrow "$KEY_ESCROW" keys
+~~~
+
+The case deadline controls admission and supervised execution. Unlinking a file, host-managed backup expiry and underlying storage erasure are separate events. No recurring production job was installed during rehearsal.

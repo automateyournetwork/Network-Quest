@@ -70,10 +70,15 @@ test.describe('T052 native account settings and isolated account service', () =>
     await clickButton(page, 'Close settings'); await notes('unsaved after opt out'); await clickButton(page, "Walk to The Titan's Workshop");
     expect((await local.inspect())?.revision).toBe(2); expect(mutations.filter(m => m.method === 'PUT').length).toBe(2);
   });
-  test('settings remain keyboard accessible at 390px/200% text and disclose unverified backup retention', async () => {
+  test('settings remain keyboard accessible at 390px/200% text and disclose backup and deletion-marker retention', async () => {
     await start(); await page.setViewportSize({ width: 390, height: 844 }); await page.addStyleTag({ content: ':root { font-size: 200%; }' });
     await pressButton(page, 'Settings', 'Enter'); await expect(settings().getByRole('heading', { name: 'Account settings', exact: true })).toBeFocused();
-    await expect(settings()).toContainText('has not been verified'); await expect(settings()).not.toContainText('30 days');
+    await expect(settings()).toContainText('7 days');
+    await expect(settings()).toContainText('previous day');
+    await expect(settings()).toContainText('eligible copy for up to 24 hours');
+    await expect(settings()).toContainText('11 days and 1 hour');
+    await expect(settings()).toContainText('missed cleanup');
+    await expect(settings()).toContainText('indefinitely');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
     await page.screenshot({ path: '.local/T052-settings-390px-200text.png', fullPage: true }); await page.keyboard.press('Escape'); await expect(button('Settings')).toBeFocused();
