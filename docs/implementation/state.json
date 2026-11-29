@@ -179,7 +179,7 @@
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "Eighteen real provider observations passed, including both full-browser returns and GitHub\u2019s separate-tab return. Two independent idle trials are running. The remaining switching and Google-fallback checks are underway.",
+      "status": "Twenty-one real provider observations passed. The two fresh idle trials are active. The two run-created game-account deletion checks follow the slot recoveries. GitHub refusal awaits a genuine denial opportunity.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -199,7 +199,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Continue the independent-profile switching and Google fallback, preserve both distinct two-hour trials, and complete genuine same-provider deletion only for the verified run-created game records after the needed save/restore observations. Record actual GitHub refusal when the provider offers it. Join T057/T058/T163/T168 after the required observations, then send the owner readiness notice. Public T169/T170 remain held.",
+  "nextAction": "Verify the two native idle returns, then exercise and corroborate purpose-specific deletion of each run-created game account in order. Preserve the remaining GitHub refusal as open until genuine consent refusal or explicit owner disposition. Reconcile T057, T058, T163 and T168 after all required results, then notify the owner. Public T169/T170 remain held.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -212,8 +212,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "61264fdf1a7b30d11a44f2f54bf5d2a9c6996df7",
-    "scope": "Google passed the full Safari exit, relaunch and title Continue case. Sixteen provider observations have passed. Both new idle trials are in progress.",
+    "lastPushedCommit": "9e225ddf8e896d782fb5bc143e118a5c85fbb82b",
+    "scope": "GitHub preserved the guest through a blocked-popup fallback and restored its saved Workshop after a verified full browser exit. Eighteen of 28 real provider observations have passed.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -684,15 +684,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T15:57:57.611233-05:00",
+    "asOfToronto": "2026-11-29T16:25:12.950337-05:00",
     "acceptedTasks": 164,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
     "activeWorkerLoops": 1,
-    "hoursSinceRunStart": 98.477,
-    "approximateActiveHoursWithOverlapsRemoved": 32.572,
-    "recordedTokensIncludingCachedInput": 3210018287,
+    "hoursSinceRunStart": 98.932,
+    "approximateActiveHoursWithOverlapsRemoved": 33.028,
+    "recordedTokensIncludingCachedInput": 3252508738,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -703,7 +703,7 @@
     "operator": "Operator signs in using normal provider controls. No profile, credentials or session are copied."
   },
   "protectedProviderProgress": {
-    "observedPass": 18,
+    "observedPass": 21,
     "matrixCells": 28,
     "assumedCrossDevice": 2,
     "sourceRevision": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
@@ -755,7 +755,9 @@
       "custody": "Original worker 186 holds the single native attempt in this newly pinned regular Chrome document.",
       "observedExpiry": false
     },
-    "githubFallback": "A native popup block led to the separate sign-in tab and back to the same retained Workshop document. The local H-fallback note, kit and Photon evidence survived; the separate server slot retained H-kit. No save writes were made. The first attempt had an authenticated callback but the original tab could not be verified."
+    "githubFallback": "A native popup block led to the separate sign-in tab and back to the same retained Workshop document. The local H-fallback note, kit and Photon evidence survived; the separate server slot retained H-kit. No save writes were made. The first attempt had an authenticated callback but the original tab could not be verified.",
+    "independentSwitches": "In the second ordinary browser profile, confirmed logout and genuine authentication restored only the selected provider slot in both directions. Google returned Arrival Lift, G-lift and an empty inventory and evidence list. GitHub returned the Workshop, H-kit, the reusable kit and Photon evidence. Both reviewed saves were at revision 4.",
+    "googleFallback": "The ordinary second Chrome profile blocked the popup, opened the separate Google sign-in tab and returned authenticated to its original guest document. Cancel kept G-fallback, the empty inventory and absence of Photon evidence. The profile\u2019s temporary site permission was restored."
   },
   "protectedStagingAcceptance": {
     "task": "T167",
