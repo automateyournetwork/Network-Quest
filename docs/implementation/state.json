@@ -179,7 +179,7 @@
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "Fifteen real provider observations passed. Original worker 186 owns the passive GitHub recovery after unlock. The Google idle attempt stopped before Save and requires a newly authenticated trial if Safari exited.",
+      "status": "Sixteen provider observations passed. Two ordinary browser sessions are in separate two-hour idle trials. A third isolated session reached the real GitHub credential prompt through the game\u2019s separate-tab fallback.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -212,8 +212,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "735eedb6359aeeb75d13b81edc482668b9fb6b1c",
-    "scope": "Both providers passed real save conflicts and dirty logout recovery. The GitHub idle check stopped before Save while the Mac was locked. The original trial remains open.",
+    "lastPushedCommit": "1cc73c36fb477eb84a012f188a557a46b4951374",
+    "scope": "Both scheduled expiry checks stopped before a native Save. The original GitHub session has a guarded continuation after unlock. The Google trial was interrupted.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -684,15 +684,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T15:13:38.685572-05:00",
+    "asOfToronto": "2026-11-29T15:57:57.611233-05:00",
     "acceptedTasks": 164,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
     "activeWorkerLoops": 1,
-    "hoursSinceRunStart": 97.739,
-    "approximateActiveHoursWithOverlapsRemoved": 31.837,
-    "recordedTokensIncludingCachedInput": 3178562202,
+    "hoursSinceRunStart": 98.477,
+    "approximateActiveHoursWithOverlapsRemoved": 32.572,
+    "recordedTokensIncludingCachedInput": 3210018287,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -703,40 +703,57 @@
     "operator": "Operator signs in using normal provider controls. No profile, credentials or session are copied."
   },
   "protectedProviderProgress": {
-    "observedPass": 15,
+    "observedPass": 16,
     "matrixCells": 28,
     "assumedCrossDevice": 2,
     "sourceRevision": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
     "acceptedSave": "Google and GitHub each retain one run-created slot at revision 4 with the original expected adventure. Both providers passed stale-write conflict recovery and reviewed replacement, with canceled replacement preserved.",
-    "returnFinding": "Both fresh-tab Continue journeys passed on the corrected protected API. Full-browser quit remains pending for both providers.",
+    "returnFinding": "After the original Safari process exited, a fresh launch showed Guest with Continue disabled. The designated Google account signed in again. Title Continue restored the original revision-4 Arrival Lift save with G-lift, empty inventory and empty Notebook evidence. The GitHub full-browser return remains open.",
     "evidence": "docs/evidence/spec001/real-providers.md",
     "currentStagingRevision": "863e570b52831024d387972d7c152672832b090d",
     "logout": "Both canceled dirty logouts preserved the local note. Both confirmed logouts returned to Guest. Genuine same-provider returns restored only the acknowledged revision-4 marker.",
     "githubIdleTrial": {
-      "status": "waiting for the Mac to unlock after its scheduled control stopped before Save",
+      "status": "inconclusive; original document inaccessible after unlock",
       "lastActionUTC": "2026-11-29T17:49:47.951Z",
       "earliestConservativeRetryUTC": "2026-11-29T19:49:58Z",
       "startingCondition": "Confirmed H-kit at revision 4 in the Workshop, local H-kit-2 edit unsaved, autosave off. Same regular Chrome profile remains idle.",
       "evidenceLimitation": "The native Network row count did not establish a full request baseline. Real expiry and recovery must still be observed.",
-      "custody": "Coordinator and original worker 186 own one recovery of the first native Save. Verify the original pinned browser document after unlock, then use the existing marker and provider checks.",
+      "custody": "Original worker 186 holds the separate fresh GitHub trial. The historical job stopped before a Save.",
       "scheduledDispatchUTC": "2026-11-29T19:49:58.016939Z",
       "scheduledReturnUTC": "2026-11-29T19:49:58.549566Z",
       "nativeSaveClaimExists": false,
       "expiryResponseObserved": false,
-      "screenLockFinding": "The Mac was locked. The original native operator saw no accessible windows for the still-running browser. The evidence leaves the original game document unconfirmed."
+      "screenLockFinding": "The Mac was locked. The original native operator saw no accessible windows for the still-running browser. The evidence leaves the original game document unconfirmed.",
+      "recoveryStoppedUTC": "2026-11-29T20:43:04.925795Z"
     },
     "independentGoogle": "The controlled browser was refused. An owner-managed ordinary Safari sign-in then succeeded. The original game restored Google\u2019s revision-4 G-lift slot from its independently authenticated session.",
     "googleIdleTrial": {
-      "status": "inconclusive; waiting for Mac unlock to verify browser continuity",
+      "status": "interrupted before Save; original Safari process exited",
       "lastActionUTC": "2026-11-29T18:12:08.208433Z",
       "earliestConservativeRetryUTC": "2026-11-29T20:12:19Z",
       "startingCondition": "Ordinary Safari restored the original Google revision-4 Arrival Lift game, then retained a deliberate unsaved G-lift-2 edit with autosave off.",
-      "custody": "Original worker 186 stopped the recovery before dispatch after confirming Safari was absent. The coordinator and 186 retain the post-unlock inspection and any new protected trial.",
+      "custody": "Historical trial ended. A separate ordinary Safari launch and a fresh two-hour trial follow.",
       "scheduledDispatchUTC": "2026-11-29T20:12:19.047903Z",
       "scheduledReturnUTC": "2026-11-29T20:12:19.403057Z",
       "nativeSaveClaimExists": false,
       "expiryResponseObserved": false,
       "afterDeadline": "Native lookup did not find the Safari application. Two process checks also found no Safari main process on the locked Mac. A new browser process cannot continue the previous idle interval."
+    },
+    "googleFreshIdleTrial": {
+      "status": "waiting for deadline",
+      "lastActionUTC": "2026-11-29T20:48:49.599499Z",
+      "earliestRetryUTC": "2026-11-29T22:49:01.599499Z",
+      "start": "Genuine Google reauthentication and normal title Continue restored G-lift at revision 4. The player edited the note to G-lift-2 in memory, verified autosave off and returned to Arrival Lift with unsaved changes.",
+      "custody": "Coordinator and original loop 186, using the original document of this new Safari process. Wait for the deadline and an unlocked desktop before the first native Save.",
+      "observedExpiry": false
+    },
+    "githubFreshIdleTrial": {
+      "status": "waiting for deadline",
+      "lastActionUTC": "2026-11-29T20:55:34.545832Z",
+      "earliestRetryUTC": "2026-11-29T22:55:46.545832Z",
+      "start": "A new ordinary Chrome window authenticated the original GitHub account and restored Workshop revision 4. Notebook H-kit, reusable inspection kit and Photon evidence matched. Autosave was off and the uncommitted H-kit-2 note remained in the original document.",
+      "custody": "Original worker 186 holds the single native attempt in this newly pinned regular Chrome document.",
+      "observedExpiry": false
     }
   },
   "protectedStagingAcceptance": {

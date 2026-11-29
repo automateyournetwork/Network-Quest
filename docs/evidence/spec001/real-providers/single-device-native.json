@@ -568,7 +568,7 @@
         "provider": "github",
         "case": "Genuine two-hour idle in the regular profile",
         "source": "Coordinator in the designated native Chrome profile",
-        "status": "BLOCKED at scheduled check · coordinator recovery pending",
+        "status": "INTERRUPTED before Save · original Chrome window and game tab unavailable after unlock",
         "anchorUTC": "2026-11-29T17:49:47.951Z",
         "earliestConservativeRetryUTC": "2026-11-29T19:49:57.951Z",
         "sameDeviceRegularProfile": true,
@@ -617,10 +617,16 @@
           }
         },
         "authorizedRecovery": {
-          "status": "waiting for the owner to unlock",
+          "status": "terminal",
           "utcArmed": "2026-11-29T19:56:01Z",
           "actualSaveClaimAbsentAtArming": true,
-          "actionScope": "One first normal Save on the original sealed in-memory Workshop tab only after the console unlocks and its native guards pass."
+          "actionScope": "One first normal Save on the original sealed in-memory Workshop tab only after the console unlocks and its native guards pass.",
+          "firstNormalUnlockObservedUTC": "2026-11-29T20:41:30.534199Z",
+          "terminalUTC": "2026-11-29T20:43:04.925795+00:00",
+          "result": "After normal unlock, the original sealed game tab remained inaccessible throughout the recovery window. No native Save claim or expiry response was produced.",
+          "recoveryDispatched": false,
+          "nativeSaveClaimPresent": false,
+          "freshGitHubIdleTrialRequired": true
         }
       },
       {
@@ -690,6 +696,87 @@
           "needsFreshAuthenticatedIdleTrial": true,
           "reason": "The original Safari process and its unsaved in-memory game were unavailable. Reopening Safari cannot recover document continuity for this idle trial."
         }
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Full browser process exit, normal sign-in, title Continue and stored fields",
+        "status": "PASS",
+        "source": "Coordinator operated ordinary Safari. T167 made one independent read-only controlled-store comparison.",
+        "originalProcessExitPreviouslyConfirmed": true,
+        "newOrdinaryProcess": true,
+        "initialTitle": "Guest, Continue disabled",
+        "genuineSameProviderLogin": true,
+        "existingSlot": {
+          "room": "R01",
+          "revision": 4,
+          "savedAtUTC": "17:40:16Z"
+        },
+        "titleAfterReload": "Google, Continue enabled",
+        "continueUTC": "20:47:39.581008Z",
+        "verifiedByUTC": "20:48:34.072760Z",
+        "restored": {
+          "room": "Arrival Lift",
+          "notes": "G-lift",
+          "inventoryEmpty": true,
+          "notebookEvidenceEmpty": true
+        },
+        "storeCheckpoint": {
+          "utc": "20:49:24.795532Z",
+          "bothOriginalAccountsAndFirstReceiptsMatch": true,
+          "bothReceiptChains": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "googleRoomNoteInventoryAndEmptyNotebookMatch": true,
+          "githubWorkshopMarkerKitAndPhotonMatch": true,
+          "gameHTTPRequests": 0
+        },
+        "providerPassesAdded": 1
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Second idle trial in ordinary Safari after full process return",
+        "status": "IN PROGRESS",
+        "anchorUTC": "20:48:49.599499Z",
+        "earliestUTC": "22:49:01.599499Z",
+        "room": "R01",
+        "confirmedRevision": 4,
+        "durableNote": "G-lift",
+        "unsavedNote": "G-lift-2",
+        "autosave": false,
+        "trialUsesOriginalOpenDocument": true,
+        "providerPassesAdded": 0
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Second idle trial in new task-owned ordinary Chrome window",
+        "status": "IN PROGRESS",
+        "source": "Ordinary protected game and designated GitHub sign-in, after previous tab became unavailable. Chrome main process was continuous.",
+        "newGuestStart": true,
+        "reviewedSlot": {
+          "room": "R02",
+          "revision": 4,
+          "savedAtUTC": "17:31:46Z"
+        },
+        "nativeReturn": {
+          "explicitLoadAndDiscard": true,
+          "workshop": true,
+          "notes": "H-kit",
+          "kitInspected": true,
+          "photonEvidenceInspected": true
+        },
+        "autosaveConfirmedOff": true,
+        "dirtyNoteAfterClosingAndReopeningNotebook": "H-kit-2",
+        "workshopReportedUnsaved": true,
+        "anchorUTC": "20:55:34.545832Z",
+        "earliestUTC": "22:55:46.545832Z",
+        "fullProcessExit": false,
+        "providerPassesAdded": 0
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
