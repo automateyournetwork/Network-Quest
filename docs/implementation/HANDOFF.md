@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `aa0fc2cbef6e163bd79f9b35be9716cff1ee0b44`. All public website actions held until Spec 001a and later owner direction. Two cross-device outcomes owner-assumed. 163/170 verified, 187/200 loops.
+Latest reviewed GitHub checkpoint: `2a5421e4cf236538a382bd352c520bfe1439df06`. Protected staging passed the session-preserving cutover. 163/170 tasks, 187/200 loops. Four provider observations passed, two cross-device outcomes assumed. Live website release is held.
 <!-- end current public checkpoint -->
 
 **187 loops started; 163/170 tasks accepted; no production activation.** Thirteen loops remain available. Sixteen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision and the recovery policy. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -49,6 +49,8 @@ T165 passed at its original loop 180. Seven operator tests and a two-machine hos
 The November 29 owner decision accepts the two cross-device restore outcomes as unverified assumptions and suspends all live website work. Four provider observations passed. Two more have this scoped disposition. T169 and the public-only parts of T170 stay held through Spec 001a and require fresh release direction. [Owner direction](../evidence/spec001/owner-direction-preproduction-2026-11-29.md)
 
 The revised protected stage accepted a fresh guest and kept an existing guest interactive across the atomic exchange. Both release archives passed every checksum on the private host. The configured stage uses the reviewed retention policy and preserved its session, game database and external deletion ledger. The production site, live assets and arcade listing remained untouched. [Staging evidence](../evidence/spec001/staging.md)
+
+At 2026-11-29 11:30 Toronto time the run had used 94.03 elapsed hours and approximately 28.39 active hours after merging overlapping intervals. The original snapshot and post-handoff session counters total 2,860,735,865 tokens including cached input. All logical worker assignments have returned. [Usage snapshot](state.json)
 
 ### Earlier implementation checkpoints
 

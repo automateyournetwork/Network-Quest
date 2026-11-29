@@ -202,8 +202,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "aa0fc2cbef6e163bd79f9b35be9716cff1ee0b44",
-    "scope": "All public website actions held until Spec 001a and later owner direction. Two cross-device outcomes owner-assumed. 163/170 verified, 187/200 loops.",
+    "lastPushedCommit": "2a5421e4cf236538a382bd352c520bfe1439df06",
+    "scope": "Protected staging passed the session-preserving cutover. 163/170 tasks, 187/200 loops. Four provider observations passed, two cross-device outcomes assumed. Live website release is held.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -688,5 +688,17 @@
     "freshPolicyBothParagraphs": true,
     "productionAuthorized": false,
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
+  },
+  "usageSnapshot": {
+    "asOfToronto": "2026-11-29T11:30:58.212145-05:00",
+    "acceptedTasks": 163,
+    "totalTasks": 170,
+    "loopsStarted": 187,
+    "loopCap": 200,
+    "activeWorkerLoops": 0,
+    "hoursSinceRunStart": 94.028,
+    "approximateActiveHoursWithOverlapsRemoved": 28.393,
+    "recordedTokensIncludingCachedInput": 2860735865,
+    "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   }
 }
