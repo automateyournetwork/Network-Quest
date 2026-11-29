@@ -135,5 +135,39 @@
       "dedicatedProcessExitVerified": true
     },
     "matrixPassesAdded": 0
+  },
+  "visibleIsolatedGoogleFallbackAttempt1": {
+    "sourceRevision": "863e570b52831024d387972d7c152672832b090d",
+    "startUTC": "2026-11-29T17:59:53.210Z",
+    "actualNativePopupInitiallyBlocked": true,
+    "separateTabOfficialProviderReachedUTC": "2026-11-29T18:00:10.175Z",
+    "safePromptLabelObservedUTC": "2026-11-29T18:01:31Z",
+    "visiblePrompt": "Sign in – Google Accounts, Email or phone",
+    "lastSameDocumentGuestUTC": "2026-11-29T18:03:42.373Z",
+    "noGameTabOrVisibleWindowAtUTC": "2026-11-29T18:06:34.195Z",
+    "whoClosedWindow": "unknown",
+    "callbackObservations": 0,
+    "acknowledgedSaveWrites": 0,
+    "testSettingRestoredToDefault": true,
+    "dedicatedBrowserProcessExited": true,
+    "result": "Incomplete. The window and original game document were gone before an authenticated return could be observed.",
+    "matrixPassesAdded": 0
+  },
+  "visibleIsolatedGoogleFallbackAttempt2": {
+    "sourceRevision": "863e570b52831024d387972d7c152672832b090d",
+    "dayUTC": "2026-11-29",
+    "actualBrowser": "Branded Chrome in the separately controlled test profile",
+    "distinctGuestMarker": "G-fallback",
+    "guestRoom": "spec001:R01",
+    "nativePopupInitiallyBlockedAtUTC": "2026-11-29T18:07:45.147Z",
+    "separateTabReachedOfficialGoogleUTC": "2026-11-29T18:07:52.802Z",
+    "designatedIdentifierOnlySubmittedInPreviouslyEmptyFieldUTC": "2026-11-29T18:07:52.847Z",
+    "providerMessageUTC": "2026-11-29T18:07:59.566Z",
+    "providerMessage": "This browser or app may not be secure.",
+    "passwordOrPasskeyEnteredByTester": false,
+    "callbackObservedAtRefusal": false,
+    "authenticatedGameObservedAtRefusal": false,
+    "result": "Provider refused this browser before a password, passkey or consent decision. Authenticated separate-tab recovery remains partial.",
+    "matrixPassesAdded": 0
   }
 }

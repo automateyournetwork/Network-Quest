@@ -562,6 +562,90 @@
           "implicitSaveWrites": 0
         },
         "disposition": "PASS · Cancel retained the live unsaved Workshop marker, confirmed logout cleared the game, and a fresh same-provider return restored only the acknowledged revision-4 slot."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Genuine two-hour idle in the regular profile",
+        "source": "Coordinator in the designated native Chrome profile",
+        "status": "IN PROGRESS",
+        "anchorUTC": "2026-11-29T17:49:47.951Z",
+        "earliestConservativeRetryUTC": "2026-11-29T19:49:57.951Z",
+        "sameDeviceRegularProfile": true,
+        "confirmedStateBeforeIdle": {
+          "provider": "github",
+          "slotRevision": 4,
+          "room": "spec001:R02",
+          "marker": "H-kit",
+          "autosaveEnabled": false
+        },
+        "localUnsavedMarker": "H-kit-2",
+        "workshopReportedUnsaved": true,
+        "observationLimit": "The active DevTools view missed the initial game read. Zero visible rows cannot independently establish uninterrupted service silence. The operator keeps the same game open without using the shared profile, records actual elapsed time and checks the ordinary game response.",
+        "requiredBeforePass": [
+          "Elapsed interval and original open game document verified, with any observed game service activity accounted for",
+          "Normal app Save reports actual expired or unauthorized session",
+          "The unsaved local marker remains available before a deliberate discard",
+          "Fresh same-provider authentication and explicit return retrieve the previous acknowledged slot"
+        ],
+        "providerPassesAdded": 0,
+        "oneShotNativeCheckScheduled": {
+          "earliestUTC": "2026-11-29T19:49:58Z",
+          "localCustodyVerifiedUTC": "2026-11-29T17:56:05Z",
+          "waitHasNoBrowserOrServiceTraffic": true,
+          "followsTheOriginalGameTab": true,
+          "approvalScope": "A single ordinary Save action after the deadline. Same-provider return is a subsequent coordinator action."
+        }
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Independent ordinary Safari login",
+        "source": "Owner and coordinator using the protected game in ordinary Safari on the same Mac",
+        "independentBrowserSession": true,
+        "normalPopup": true,
+        "gameCallbackHeading": "Sign-in completed",
+        "retainedOriginalGameSawGoogleSlot": true,
+        "reviewedRevision": 4,
+        "reviewedRoom": "spec001:R01",
+        "reviewedSavedAtUTC": "2026-11-29T17:40:16Z",
+        "separateTabAfterPopupBlock": false,
+        "fullBrowserQuit": false,
+        "disposition": "Genuine independent login and existing-slot restoration. The regular popup preceded the explicit load. Other Safari windows remained open.",
+        "existingSlotExplicitlyLoaded": {
+          "source": "Native coordinator using ordinary Safari",
+          "room": "spec001:R01",
+          "notebookMarker": "G-lift",
+          "revision": 4
+        }
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Genuine two-hour idle in ordinary Safari",
+        "source": "Coordinator native Safari game and local one-shot scheduler",
+        "status": "IN PROGRESS",
+        "anchorUTC": "2026-11-29T18:12:08.208433Z",
+        "earliestUTC": "2026-11-29T20:12:19Z",
+        "confirmedStateBeforeIdle": {
+          "provider": "google",
+          "slotRevision": 4,
+          "room": "spec001:R01",
+          "marker": "G-lift",
+          "inventoryEmpty": true,
+          "autosaveEnabled": false
+        },
+        "observedUnsavedMarker": "G-lift-2",
+        "browserRemainsOpen": true,
+        "otherSafariWindowsOpen": true,
+        "nativeSchedulerIndependentOfGitHub": true,
+        "oneShotNativeAttemptArmedUTC": "2026-11-29T18:13:40Z",
+        "requiredBeforePass": [
+          "Same original game and elapsed idle interval",
+          "Ordinary Save result demonstrates expiry while unsaved edit remains",
+          "Normal same-provider sign-in and explicit restore of the acknowledged slot"
+        ],
+        "providerPassesAdded": 0
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",

@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `e0b92cbc1989b7bcbf8732ac292685d16bcac62c`. Twelve provider observations passed. Both original game accounts retain their own revision-4 save after verified conflict recovery and reviewed replacement.
+Latest reviewed GitHub checkpoint: `01a805830c4c06d7f38114e901b6a0e2b5aa6ce6`. T167 is accepted, with both real provider saves, native Continue and scoped neighboring-site controls verified. Fifteen of 28 extended provider checks have observed passes.
 <!-- end current public checkpoint -->
 
 **188 loops started; 164/170 tasks accepted; no production activation.** Twelve loops remain available. Seventeen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision, recovery policy and protected staging. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -50,7 +50,7 @@ The November 29 owner decision accepts the two cross-device restore outcomes as 
 
 The revised protected stage accepted a fresh guest and kept an existing guest interactive across the atomic exchange. Both release archives passed every checksum on the private host. The configured stage uses the reviewed retention policy and preserved its session, game database and external deletion ledger. The production site, live assets and arcade listing remained untouched. [Staging evidence](../evidence/spec001/staging.md)
 
-At 12:48 Toronto time on November 29, the run had used 95.32 elapsed hours and about 29.41 active hours after merging overlapping intervals. Recorded usage was 3,049,332,260 tokens including cached input. Two workers were active. [Usage snapshot](state.json)
+At 13:19 Toronto time on November 29, the run had used 95.83 elapsed hours and about 29.92 active hours after merging overlapping intervals. Recorded usage was 3,110,369,010 tokens including cached input. Two workers were active. [Usage snapshot](state.json)
 
 The owner designated the existing Mac Google and GitHub identities for the protected single-device run. The real-provider staging database held zero accounts and zero slots at 16:40:47 UTC before the operator's first sign-in. Only new disposable game data from this run may be overwritten or deleted. The operator uses the normal browser controls. Worker 186 records UI outcomes and worker 184 corroborates first-party persistence without copying sessions. The private readiness target is 168 of 168 preproduction tasks. T169 and the public-only T170 work stay held.
 
@@ -59,6 +59,10 @@ Both designated providers returned a grant to the registered protected callback.
 Google’s first Continue exposed a host-compressed revision tag. The game API now preserves the tag across normal encodings, conditional writes and preference updates. The 863e570 protected package passed all 39,164 checksums on the host. The two designated providers saved distinct revision-1 adventures. Fresh authenticated title tabs restored both adventures. Both providers passed real stale-write conflicts and reviewed replacement. Both original adventures now have distinct, corroborated revision-4 slots. Both switches in the regular profile and both dirty logout/return journeys passed. Full browser-quit and the remaining account checks are in progress. [Staging verification](../evidence/spec001/staging.md) · [Candidate packages](../evidence/spec001/provider-correction-package.json)
 
 T167 passed its own same-host staging and provider/save smoke criteria. Both real providers saved and restored separate adventures. The original rollback and final protected-only rehearsal preserved the neighboring site controls. The public arcade index grew by 44 bytes between sampled windows for an unverified reason. Its bytes stayed identical through the final rehearsal, including all 31 arcade links and 33 first-party asset references. Network Quest remained unlisted. Four preproduction tasks remain: T057, T058, T163 and T168. T169 and the public T170 checks stay held. [Staging decision](../evidence/spec001/staging.md)
+
+The genuine GitHub idle trial started at 17:49:47.951 UTC. The coordinator and original worker 186 hold exclusive retry custody. One detached supervisor is armed for 19:49:58 UTC (14:49:58 Toronto), with the native game control and target pinned to the prepared test. The existing Workshop game holds a deliberately unsaved local edit and has autosave off. The elapsed interval alone cannot accept the case. The browser must actually report expiry, retain the local edit and restore the confirmed slot after real sign-in. [Provider ledger](../evidence/spec001/real-providers.md)
+
+Ordinary Safari authenticated Google and restored the original revision-4 Arrival Lift game. A separate verified supervisor owns its 20:12:19 UTC (15:12:19 Toronto) retry after a 2-hour idle. Both browser games retain an unsaved local marker. Each expiry remains pending until its live behavior and subsequent provider return are observed. [Real provider evidence](../evidence/spec001/real-providers.md)
 
 ### Earlier implementation checkpoints
 
