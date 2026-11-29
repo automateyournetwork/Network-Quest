@@ -3,8 +3,8 @@
 Version 0.1 · Kickoff · 2026-11-24 · Owner: John Capobianco
 
 > Historical kickoff source. The current governing document is the
-> [Spec Kit constitution](.specify/memory/constitution.md), v0.2.0, adopted into Spec Kit on
-> 2026-11-25. The interview decisions and refinement record below are preserved. References to
+> [Spec Kit constitution](.specify/memory/constitution.md), v0.3.0, adopted into Spec Kit on
+> 2026-11-25 and amended on 2026-11-29. The interview decisions and refinement record below are preserved. References to
 > the three-file kickoff describe the original deliverable; the current setup adds Spec Kit
 > governance and templates.
 

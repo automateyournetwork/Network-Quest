@@ -1,6 +1,6 @@
 # Spec001 G0–G7 evidence ledger
 
-Updated November 28, 2026. **G0 is blocked, G5 is partial, and G1–G4 and G6–G7 are pending.** The table records current decisions. The dated entries below preserve earlier findings and their later resolutions.
+Updated November 29, 2026. **G0 is blocked. G1–G7 are pending.** All Spec001 human reviews are accepted. G5 has passed its media checks and awaits G4. The gate table is current. Subsequent dated assessments preserve the evidence available at each checkpoint. [Owner decision](owner-disposition-2026-11-29.md)
 
 Copyright 2026 John Capobianco. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SPDX-License-Identifier: CC-BY-4.0.
 
@@ -15,11 +15,15 @@ Authority: [constitution](../../../.specify/memory/constitution.md#development-w
 | G2 | W03 / T058 | T036–T057 after G1 | PENDING | All twelve rooms, fourteen reversible connections and three endings were verified locally. A fresh Firefox run passed 41 single-slot, migration and full-encounter cases. T057 has 0/28 real Google/GitHub observations, and G0/G1 remain outstanding. [World and save evidence](US4.md) · [Two-device record](real-providers.md#execution-record) |
 | G3 | W04 / T067 | T059 measurement harness, T060–T066 after G2 | PENDING | The owner accepted the corrected representative room. The source, listening, Firefox and native Safari evidence passed T067. Aggregate acceptance awaits the preceding gates. [Representative-room acceptance](presentation/representative-room-acceptance-2026-11-26.md) |
 | G4 | W05/W06 / T105 | T068–T104 after G3, including first route, outcomes, R12 and optional activities | PENDING (upstream aggregate gates) | Local T105 gameplay accepted: three independent native routes,734focused checks,98original-case dispositions; US2/US6/US3/US7 evidence. Finished media/human/provider scope remains separate. |
-| G5 | W07 / T141 | T106–T140 after G4 | PARTIAL | AC08/09 inventory verified. AC10 awaits listening for 109 active audio renditions and their in-game mixes. [T141 audit](media-audit.md) |
-| G6 | W08 / T163 | T142–T158 then T159–T162; G0–G5 | PENDING | The playable candidate and integrated regression findings are available. Whole-episode owner satisfaction, independent technical findings, the timed beginner run, disposition of remaining findings and preceding gate evidence are outstanding. [Owner review](owner-review.md) · [Acceptance matrix](acceptance-matrix.md) |
-| G7 | W09 / T170 | T164–T169 after G6; owner initiation required for T169 live publication | PENDING | Nine isolated T166 recovery and rollback drills passed. T165 implemented encrypted recovery locally. Actual host retention and recovery, standalone packaging, same-host staging, provider smoke and public launch remain open. [Recovery drills](recovery-drill.md) · [Operating procedure](../../operations.md) |
+| G5 | W07 / T141 | T106–T140 after G4 | PENDING (G4) | The release inventory verified all eleven minima, including every one of the 120 active sounds. The owner accepted the integrated media. [Media audit](media-audit.md) · [Owner decision](owner-disposition-2026-11-29.md) |
+| G6 | W08 / T163 | T142–T162 and G0–G5 | PENDING (upstream technical gates) | Human teaching, beginner, usability and whole-episode judgments are accepted. All recorded refinement findings have corrections and retests. Aggregate G6 awaits actual host and provider prerequisites. [Owner review](owner-review.md) · [Acceptance matrix](acceptance-matrix.md) |
+| G7 | W09 / T170 | T164–T169 after G6 | PENDING | The reproducible package and nine local recovery/rollback drills passed. The exact archive passed 39,163 payload checksum checks in a private installation on the actual host. Same-host application checks, operational retention, real providers and activation have separate evidence requirements. [Release readiness](release-readiness.md) |
 
-The coordinator adopted the [T007 sequencing correction](../../implementation/loops/009-T007.md#proposed-sequencing-correction-not-adopted) on 2026-11-25 in the root plan, feature plan and [authoritative task schedule](../../../specs/001-physical-layer-underworld/tasks.md#execution-sequence-and-gate-dependencies): T008 → T009/T010 → T011 supplies local G0 evidence before final T007 reassessment. The owner-directed [continuation clarification](../../implementation/execution-direction.md) now permits independent local foundation and guest implementation on verified local prerequisites; aggregate G0/G1 acceptance remains pending. Missing observations remain PENDING; historical host execution failure is superseded by loops016/019. Remaining retention/provider controls/listening keep aggregate G0 unaccepted. A completed assessment is not a readiness pass.
+The coordinator adopted the [T007 sequencing correction](../../implementation/loops/009-T007.md#proposed-sequencing-correction-not-adopted) on 2026-11-25 in the root plan, feature plan and [authoritative task schedule](../../../specs/001-physical-layer-underworld/tasks.md#execution-sequence-and-gate-dependencies): T008 → T009/T010 → T011 supplies local G0 evidence before final T007 reassessment. The owner-directed [continuation clarification](../../implementation/execution-direction.md) now permits independent local foundation and guest implementation on verified local prerequisites; aggregate G0/G1 acceptance remains pending. Missing observations remain PENDING; historical host execution failure is superseded by loops016/019. Remaining retention and provider controls keep aggregate G0 unaccepted. A completed assessment is not a readiness pass.
+
+## November 25 G0 assessment and subsequent dated checkpoints
+
+The historical assessments below preserve earlier open questions. The current decisions appear in the gate table above. On November 29 the quota was refreshed and the human dispositions were accepted. [Host follow-up](host.md) · [Owner decision](owner-disposition-2026-11-29.md)
 
 ## G0 — feasibility
 
@@ -127,11 +131,17 @@ T089 proves E01 permanent restoration, E02 temporary restoration, E03 unresolved
 
 ## G5 — complete integrated media
 
+**November 29.** T124–T131 and T141 passed. The release inventory has zero findings. G5 awaits G4. [Release audit](media-audit/2026-11-29-release.json)
+
 **Partial on November 27, 2026.** T141 verified all twelve finished rooms, the real-time, layered and rendered sprite modes, 25 modeled characters, 150 distinct placed props, 103 interactive or evidence props, 36 layers, 25 portraits and 24 illustrations. Blender reopened all native projects. Sixty-nine distinct prop interactions were exercised through normal game controls. The release validator credits AC08 and AC09 quantities and the unchanged eight voices and three effects with applicable listening records. [Media audit](media-audit.md) · [Inventory](media-audit/inventory-audit.json)
 
-AC10 and G5 await listening findings for eight full music cues, twelve beds, 37 effects and 52 voices, including the integrated mix. All 120 primary sounds have observed uses. T065’s twelfth reviewed item remains the archived title excerpt. The root checkpoint keeps the original benchmark and listening decisions. The existing packet also supports owner visual feedback across the twelve scenes. C3/C5/C11/C13, FR-002/017/018/024 and NQ-09 are traced in the audit. [Release findings](media-audit/release-audit.json) · [Review packet](media-audit/review.html)
+On November 27, AC10 and G5 awaited listening findings for eight full music cues, twelve beds, 37 effects and 52 voices, including the integrated mix. All 120 primary sounds have observed uses. T065’s twelfth reviewed item remains the archived title excerpt. The root checkpoint keeps the original benchmark and listening decisions. The existing packet also supports owner visual feedback across the twelve scenes. C3/C5/C11/C13, FR-002/017/018/024 and NQ-09 are traced in the audit. [Release findings](media-audit/release-audit.json) · [Review packet](media-audit/review.html)
 
 ## G6 — whole-episode validation and refinement
+
+**November 29.** The owner accepted the human reviews, including the complete episode. T160–T162 and AC18 passed. Actual host and provider dependencies remain for T163. [Decision and candidate](owner-disposition-2026-11-29.md)
+
+### November 28 assessment
 
 The owner reported that the revised direct verb indicators are “MUCH better”. The corrected package includes the tested change. The technical reviewer, beginner and whole-episode owner decision remain outstanding. [Owner review](owner-review.md) · [Verified fixes](refinements.md)
 

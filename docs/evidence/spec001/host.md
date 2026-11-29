@@ -8,7 +8,18 @@ hosting, persistence, privacy and recovery requirements in
 [the plan](../../../specs/001-physical-layer-underworld/plan.md) and
 [delivery contract](../../../specs/001-physical-layer-underworld/contracts/delivery.md).
 
-## Current result — loops 016 and 019
+## November 29 quota and installation
+
+The owner-pinned host returned the account quota cache at 14:25:06 UTC. The
+cache timestamp was 14:13:02 UTC. The six field positions were independently
+verified. Allocation was 107,374,182,400 bytes, with 6,432,960,512 used and
+100,941,221,888 free. The inode limit was 250,000, with 131,049 used and
+118,951 free. The private installation of the exact arcade candidate verified
+39,163 payload checksums. These observations establish storage headroom and
+package integrity. Hosting CPU/process/I/O ceilings and the coverage and maximum
+retention of provider and manual backups remain separate operational questions.
+
+## Prior result — loops 016 and 019
 
 **SSH and web execution now work.** The earlier disabled-shell attempts below
 are retained as history. Loop016 authenticated with the existing SSH agent and

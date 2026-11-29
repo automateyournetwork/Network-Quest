@@ -1,4 +1,16 @@
 <!--
+Sync Impact Report, 2026-11-29
+0.2.0 → 0.3.0 (minor). Added one owner-authorized Spec001 review disposition
+under C5, C11, C14 and C15. Human components of G3, G5 and G6 are in scope.
+FR-018/026, SC-003/015 and AC03/08–10/18 carry the human review scope.
+Gameplay, rooms, media bytes, teaching rules and saved data require no migration.
+Root and feature specifications, plans, task schedule, delivery and gameplay
+contracts, evidence ledger and implementation guidance reflect the decision.
+Spec, plan and task templates now distinguish owner decisions from measurements.
+Other episodes continue under the existing review provisions.
+-->
+
+<!--
 Sync Impact Report
 Version change: 0.1 (kickoff; normalized 0.1.0) → 0.2.0
 Previous Spec Kit constitution: unfilled template; imported from CONSTITUTION.md.
@@ -429,6 +441,20 @@ result. Restating a goal or increasing a counter is not useful progress.
    MUST NOT be certified by automated tests alone. A refinement pass MUST record an assessment,
    concrete improvement, verification result, and remaining issue.
 
+## Spec001 owner review disposition
+
+On November 29, 2026 the owner accepted all human reviews of the presented
+Spec001 candidate. For this episode the decision satisfies the human media,
+technical teaching, beginner, usability and whole-episode judgments in C5, C11,
+C14 and C15. The candidate, collection scope, earlier firsthand observations
+and owner's exact words are in the [decision record](../../docs/evidence/spec001/owner-disposition-2026-11-29.md).
+This entry governs references elsewhere in the project to pending human reviews
+on this candidate. Record judgments as owner decisions and attribute observed
+methods, equipment, identities, times and findings only where the record supplies them.
+The 60–120 minute playtime target has no measured beginner result. Quantities,
+source and use, executable behavior, provider and host checks, recovery and
+release still require evidence from their respective implementations.
+
 ## Governance
 
 This file is the current constitutional authority. `CONSTITUTION.md` preserves the 2026-11-24
@@ -459,4 +485,4 @@ requirement; a conflicting change requires an explicit amendment. Before each ep
 recheck learning accuracy, media provenance and quality, accessibility, persistence/migration
 safety, independent builds, and owner satisfaction.
 
-**Version**: 0.2.0 | **Ratified**: 2026-11-24 | **Last Amended**: 2026-11-25
+**Version**: 0.3.0 | **Ratified**: 2026-11-24 | **Last Amended**: 2026-11-29

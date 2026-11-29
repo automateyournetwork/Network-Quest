@@ -2,10 +2,10 @@
 
 **Feature Branch**: `001-physical-layer-underworld`
 **Created**: 2026-11-25
-**Status**: Draft — specification prepared for planning; game not implemented
+**Status**: Implemented candidate in technical acceptance. See the current [gate ledger](../../docs/evidence/spec001/gates.md).
 **Input**: User description: "now use the SPEC.md to start the project with the first spec"
 
-**Authority**: [Network Quest constitution v0.2.0](../../.specify/memory/constitution.md).
+**Authority**: [Network Quest constitution v0.3.0](../../.specify/memory/constitution.md).
 **Source contract**: [Root SPEC.md](../../SPEC.md), with the [existing build direction](../../PLAN.md).
 
 This is the Spec Kit working view of the complete first episode, derived from the root Spec001
@@ -17,6 +17,8 @@ Spec001 or authorize publication or work on the next realm.
 
 Copyright 2026 John Capobianco. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 SPDX-License-Identifier: CC-BY-4.0.
+
+The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](../../docs/evidence/spec001/owner-disposition-2026-11-29.md)
 
 ## Clarifications
 
@@ -311,7 +313,7 @@ the subsequent FR requirements make the same source contract's detailed behavior
 | FR-015 | Identity and progress MUST be isolated by account. Sign-in, save and deletion actions MUST reject forged, replayed, unauthorized or malformed requests without changing another account. | US4; SAVE10/12; AC17 |
 | FR-016 | Settings MUST provide logout, confirmed account deletion, an explanation of saved data and the backup expiry policy. Logout MUST warn about unsaved progress and allow cancellation; confirmed logout MUST clear the current adventure from memory and return to the title screen without replacing or deleting the saved adventure. Deletion MUST remove live progress and active sessions after recent sign-in. Lost-response deletion MUST remain unconfirmed until operation-specific completion is verified; guest session status alone is insufficient. | US4; SAVE12/13 |
 | FR-017 | Every counted model/prop MUST have stable identity, editable Blender source, usable export, attribution/license and observed in-game placement; recolors and duplicate instances MUST NOT inflate counts. | US8; AC08 |
-| FR-018 | The episode MUST deliver the complete image, portrait, illustration, music, ambience, effect and selected-voice inventory below with honest production records and actual visual/listening review. | US8; AC09/AC10 |
+| FR-018 | The episode MUST deliver the complete image, portrait, illustration, music, ambience, effect and selected-voice inventory below with honest production records and the candidate-specific visual/listening disposition above. | US8; AC09/AC10 |
 | FR-019 | All mandatory actions and evidence MUST be available through labeled keyboard controls and text; color, sound, hover, motion and precise pointing MUST NOT be the only channel. | US5; AC14 |
 | FR-020 | Text scaling, captions, focus, reduced motion, separate audio controls and responsive/touch actions MUST preserve the lesson, including at 200% zoom and specified narrow widths. | US5; AC14/AC15 |
 | FR-021 | Missing media, scene or network services MUST expose recoverable actions and honest state; quiet and low-detail modes MUST retain required observations. | US5; AC20 |
@@ -319,7 +321,7 @@ the subsequent FR requirements make the same source contract's detailed behavior
 | FR-023 | The game MUST build from public sources independently of the private website and integrate through a versioned boundary on the existing GoDaddy host, without using the analytics store for game data. | US8; AC16/AC19 |
 | FR-024 | Credits MUST identify creators, licenses, reused sources and media provenance. Public source/releases MUST exclude credentials, player records, backups and private website material. | US8; AC16/AC17 |
 | FR-025 | Content updates MUST preserve stable episode-qualified identities, achievements and recoverable saves; removed locations and renamed content MUST have explicit migration behavior. | US8; SAVE11; AC13 |
-| FR-026 | Release MUST satisfy AC01–21 with content review, human play, inspected/auditioned media and owner satisfaction; later episodes MUST wait for current-episode acceptance. | US1–US8; AC18 and full release matrix |
+| FR-026 | Release MUST satisfy AC01–21 with documented media and play evidence and the human review disposition above; later episodes MUST wait for current-episode acceptance. | US1–US8; AC18 and full release matrix |
 
 ### Constitutional Scope and Traceability *(mandatory)*
 
@@ -755,7 +757,7 @@ independent learning from a correct guess.
 | SC-012 | The complete core adventure works through keyboard/text controls, muted audio, reduced motion and 200% zoom in the declared desktop browser/viewports; narrow layouts retain all critical actions. | AC14/AC15/AC20 |
 | SC-013 | An older adventure survives a future-door change and safe-location migration with notebook, inventory, recruits, achievements and ending history intact and any relocation explained. | AC13 |
 | SC-014 | A fresh public contributor can retrieve licensed sources and build independently; staged release and recovery preserve saves, other arcade games and analytics. | AC16/AC19 |
-| SC-015 | A beginner playthrough, technical content review, media inspections/listening and owner episode review have recorded findings; release-blocking findings are resolved and the owner accepts the episode before the next realm begins. | AC18 and full matrix |
+| SC-015 | The owner accepted the beginner, technical, media and episode reviews through the November 29 disposition; release-blocking findings are resolved and the owner accepts the episode before the next realm begins. | AC18 and full matrix |
 
 ### Release Evidence *(mandatory)*
 

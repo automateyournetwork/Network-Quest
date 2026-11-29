@@ -1,8 +1,8 @@
-# Spec001 technical review · reviewer packet
+# Spec001 technical review
 
-**Independent human findings pending.** Use playable candidate `15abb7bed50b80807215cd2f2e046e49fe9a9dd5` to review the fictional physical profiles and on-screen teaching. T160 supplies technical-review evidence for AC03 and AC18. AC11 has its own real-provider tests. Reviewers can do this entire exercise as a guest. [Candidate](https://github.com/automateyournetwork/Network-Quest/tree/15abb7bed50b80807215cd2f2e046e49fe9a9dd5) · [Acceptance criteria](../../../SPEC.md#release-acceptance-matrix) · [Human review plan](../../../PLAN.md)
+**T160’s human review was accepted by the owner on November 29, 2026.** The owner’s instruction covers the technical review under AC03 and AC18. The decision supplies no independent reviewer identity, credentials or separately attributed observations. The retained guest route and source worksheet below document the scope of the packet for client `15abb7bed50b80807215cd2f2e046e49fe9a9dd5`. [Owner disposition](owner-disposition-2026-11-29.md) · [Candidate](https://github.com/automateyournetwork/Network-Quest/tree/15abb7bed50b80807215cd2f2e046e49fe9a9dd5) · [Acceptance criteria](../../../SPEC.md#release-acceptance-matrix)
 
-The observations later in this packet were recorded on the earlier candidate. The current version identifies the measured configuration and distinguishes it from a proposed remedy. Record the revision you actually inspected. [Corrections and verified distribution](refinements.md)
+Three automated guest journeys on the earlier candidate exposed two teaching ambiguities. The Prism Vault showed the proposed remedy while omitting the tested 10 dB path. The Shell Market gave the same readout for two different 23 W failures. The correction identifies the measured configuration separately from the proposed remedy and distinguishes PHY/media failure from a failed port check. The original findings and retests remain attributable to the automation. [Guest observations and calculations](../../implementation/loops/177-T160.md) · [Before and after](refinements.md)
 
 ## Open the game
 
@@ -22,7 +22,7 @@ Open the printed loopback address at `/arcade/play/network-quest/`. Choose **New
 
 ## Follow the evidence
 
-Record what you see and your own expected result before opening the reference cases below. Include the control, reading, unit and scope of any misleading wording. Mark which rows you actually played and which you inspected from source.
+The November 28 inspection route covered these playable and source-level questions.
 
 | Stop | What to inspect |
 | --- | --- |
@@ -35,21 +35,17 @@ Record what you see and your own expected result before opening the reference ca
 | **Character and hint language** | In R05 choose **Look → Multimode Hydra**, open **Compendium** and expand its entry. Compare the creature’s depicted heads, technology, ability, limitations and fictional RPG attributes. What does the text allow you to infer about channels, rate and compatibility? Check a second character, such as the Electric Eel in R09 or the Metronome in R10. Quote any sentence or hint that could teach a different mechanism. [Character entries](../../../content/spec001/characters.json) · [Corning optical glossary](https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-resource-center/glossary-of-terms.html) |
 | **R10–R12 Clockworks, Rift and Iron Threshold · T12–13** | Decode the four ordered samples in R10 and explain the physical role. At R11 review and execute your route’s repair plan. At the validation balcony **Look → Follow the test message through the current route**. Compare the recovered highlighted bytes to R01, including frame context, sample order and the six future realms. In **Validate repair**, try classifying before taking a new link measurement, after that reading, and after **Run endpoint test**. What evidence changes the conclusion? [ITU-T X.200 §7.7](https://www.itu.int/rec/T-REC-X.200/en) · [RFC 1122 §1.1.3](https://www.rfc-editor.org/rfc/rfc1122.html#section-1.1.3) |
 
-The test helper lists the exact button sequence from **New Adventure** to each branch and the final balcony if navigation stalls. Record the step that required help. [Route controls](../../../tests/e2e/support/outcome-journey.ts) · [Packet controls and expected screens](../../../tests/e2e/packet-journey.spec.ts)
+The test helper lists the button sequence from **New Adventure** to each branch and the final balcony. [Route controls](../../../tests/e2e/support/outcome-journey.ts) · [Packet controls and expected screens](../../../tests/e2e/packet-journey.spec.ts)
 
 ## Transfer and source checks
 
-Use these as desk exercises. Indicate whether the game presents enough information to reason about them. The source register gives each publisher, section, supported claim and limitation. The project's seven profiles supply the exercise-specific thresholds. [Registered claims and T01–T16](../../../content/spec001/sources.json) · [Playable profiles](../../../content/spec001/profiles.json) · [Source worksheet](rule-source-review.md)
+These were the desk exercises in the review packet. The source register gives each publisher, section, supported claim and limitation. The project's seven profiles supply the exercise-specific thresholds. [Registered claims and T01–T16](../../../content/spec001/sources.json) · [Playable profiles](../../../content/spec001/profiles.json) · [Source worksheet](rule-source-review.md)
 
 - A compatible optical path is changed from 9 to 9.01 dB loss. With −3 dBm transmit, −14 dBm sensitivity, −1 dBm maximum receive and 2 dB required reserve, which boundary decides the result? Separately consider a receiver directly observed at 0 dBm. Which check decides that case?
 - Suppose signal stays at −65 dBm while comparable noise moves from −85 to −84.99 dBm. Does the comparison survive a display rounded to whole dB? Explain how changed settings or an obstructed path affect the inference.
 - A repaired link carries the known NQ pattern, but an independent endpoint request fails. What could the apprentice report? How would that differ from deliberate isolation? Which layer could investigate address resolution or routing?
 - For T14, inspect the missing unit, negative passive loss and unknown authored profile in the fixture. What feedback, progress and attempt consequences should an authoring error produce? This is a fixture inspection. The guest game offers predefined cards. [Independent cases](../../../tests/fixtures/physical-cases.json) · [Executable optical error checks](../../../tests/domain/optics.test.ts)
 
-## Return the review
-
-Please return one account in your own words through the coordinator. Include the name or reviewer handle you authorize for attribution, your relevant networking experience, the revision, date, browser, rooms or sources inspected, and any unexamined areas. For each finding give **where → action → what appeared → what you expected and why → correction or disposition**. Include a scoped confirmation where a claim held up. If a concern came from a particular phrase, quote it. A reviewer name and date attribute the actual observations.
-
-**Human review record.** Awaiting an attributed response from an independent technical reviewer. Previously documented owner listening and Codex source/browser reviews have their own scopes. [Owner listening evidence](audio-coordinator-review.md) · [Prior agent packet review](US3.md) · [Agent preparation, observed ambiguity and baseline results](../../implementation/loops/177-T160.md)
+The technical case results, published source claims and local regression retain their own evidence. Real-provider behavior is tracked under AC11. [Source and packet observations](US3.md) · [Integrated case results](acceptance-matrix.md) · [Actual provider checks](real-providers.md)
 
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.

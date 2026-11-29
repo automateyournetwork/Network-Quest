@@ -1,8 +1,8 @@
 # Spec001 audio listening packets
 
-The 109 active recordings awaiting review total **26 minutes 7 seconds** of solo playback. Playing each once on speakers and once on headphones or earbuds takes about **52 minutes 15 seconds**, before room mixes, loop boundaries, comparisons and notes. This uses the authored durations of the eight music cues, twelve room beds, 37 effects and 52 voices still awaiting listening evidence. The earlier approved recordings retain their existing results. [Integrated asset manifest](../../../../assets-src/manifest.json) · [Owner review](../owner-review.md)
+On November 29, 2026, the project owner accepted the human reviews for all 120 active recordings and the integrated room mixes. Eleven active recordings have earlier individual listening findings. The other 109 are covered by the owner’s collective decision. Device and cue-level details for that decision were unspecified. [Owner decision](../owner-disposition-2026-11-29.md) · [Exact recording identities](../media-audit/owner-media-decision-2026-11-29.json) · [Media audit](../media-audit.md)
 
-Each packet opens locally and plays the files identified in its checksum record. Listen to the complete cues, boundary excerpts and spoken comparisons on ordinary speakers and again on headphones or earbuds. For any change, record the cue or effect number, the output device and what you heard. The earlier T065 approval remains attached to the original twelve audition files.
+The eight packets below preserve the complete recordings, joins and comparisons. The 109 recordings covered by the collective decision total 26 minutes 7 seconds of solo playback. T065’s earlier approval remains attached to its original twelve files, including the archived 20-second title excerpt.
 
 | Packet | What to listen for |
 | --- | --- |

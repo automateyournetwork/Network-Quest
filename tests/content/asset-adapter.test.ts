@@ -11,7 +11,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { assetAllocations } from '../../tools/asset-allocations.ts';
 import { AssetFileReader, auditAssetRepository, extractAuthoredAssetContent, missingRegisteredAssetUses, publicAssetPath } from '../../tools/asset-files.ts';
 import { validateAssetManifest } from '../../tools/validate-assets.ts';
-import { emptyCounts, minimums } from '../../tools/asset-types.ts';
+import { emptyCounts } from '../../tools/asset-types.ts';
 import type { Asset, AssetEvidenceRecord, AssetEvidenceSnapshot, AssetManifest } from '../../tools/asset-types.ts';
 
 const project = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -308,22 +308,14 @@ describe('bounded rooted asset filesystem adapter', () => {
     const binding = { assetId: a.assetId, contentId: 'spec001:R01', use: 'prop-placement', exportPath: 'public/assets/models/one.glb', interactiveOrEvidence: true };
     expect(extractAuthoredAssetContent(world, [{ ...graybox, bindings: [binding] }]).uses).toEqual([binding]);
   });
-  it('reconciles the finished visual inventory and every unmet release quota', async () => {
-    const inventory = await auditAssetRepository(project, 'inventory');
-    expect(inventory.issues).toEqual([]);
-    expect(inventory.valid).toBe(true);
-    expect(inventory.counts).toMatchObject({
-      characterModels: 25, props: 150, roomsWithImageSet: 12,
-      sceneLayers: 36, portraits: 25, illustrations: 24,
-    });
-    expect(inventory.counts.interactiveProps).toBeGreaterThanOrEqual(50);
-    const release = await auditAssetRepository(project, 'release');
-    expect(release.counts).toEqual(inventory.counts);
-    const keys = Object.keys(minimums) as (keyof typeof minimums)[];
-    const shortfalls = keys.filter(key => inventory.counts[key] < minimums[key]).sort();
-    const reported = release.issues.filter(issue => issue.code === 'QUOTA_MINIMUM').map(issue => issue.path).sort();
-    expect(reported).toEqual(shortfalls);
-    if (shortfalls.length) expect(release.valid).toBe(false);
+  it('reconciles all accepted media to the same exact inventory and release totals', async () => {
+    const expected = {
+      characterModels: 25, props: 150, interactiveProps: 103, roomsWithImageSet: 12,
+      sceneLayers: 36, portraits: 25, illustrations: 24, music: 8, ambience: 12, effects: 40, voices: 60,
+    };
+    for (const mode of ['inventory', 'release'] as const) {
+      expect(await auditAssetRepository(project, mode)).toEqual({ valid: true, issues: [], counts: expected });
+    }
   }, 30_000); // Two complete disk audits of the production corpus.
   it('CLI emits structured failure without printing arbitrary private bytes', async () => {
     const root = await sandbox(); await put(root, 'assets-src/manifest.json', JSON.stringify(manifest()));

@@ -3,11 +3,12 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 187,
-  "activeTask": "All 187 loop assignments have returned. All 32 current browser cells and 198 registered browser tests passed. Awaiting actual human, provider and host evidence.",
-  "status": "awaiting_external_evidence",
+  "activeTask": "Active assignments: 180/T165, 184/T167.",
+  "status": "running",
   "completedTasks": [
     "T001",
     "T002",
+    "T005",
     "T006",
     "T008",
     "T009",
@@ -18,99 +19,100 @@
     "T014",
     "T015",
     "T016",
-    "T019",
-    "T020",
     "T017",
     "T018",
+    "T019",
+    "T020",
     "T021",
     "T022",
-    "T024",
     "T023",
-    "T036",
-    "T031",
+    "T024",
     "T025",
-    "T032",
     "T026",
-    "T028",
-    "T033",
     "T027",
+    "T028",
     "T029",
-    "T034",
     "T030",
+    "T031",
+    "T032",
+    "T033",
+    "T034",
+    "T035",
+    "T036",
     "T037",
     "T038",
-    "T042",
     "T039",
-    "T043",
     "T040",
-    "T045",
-    "T044",
     "T041",
+    "T042",
+    "T043",
+    "T044",
+    "T045",
     "T046",
     "T047",
     "T048",
+    "T049",
+    "T050",
+    "T051",
+    "T052",
     "T053",
     "T054",
     "T055",
-    "T049",
-    "T051",
-    "T050",
-    "T052",
-    "T060",
-    "T059",
     "T056",
+    "T059",
+    "T060",
     "T061",
     "T062",
-    "T064",
     "T063",
+    "T064",
     "T065",
-    "T005",
-    "T068",
     "T066",
-    "T069",
     "T067",
+    "T068",
+    "T069",
     "T070",
     "T071",
     "T072",
     "T073",
-    "T035",
     "T074",
     "T075",
     "T076",
-    "T082",
     "T077",
-    "T083",
-    "T092",
     "T078",
     "T079",
     "T080",
     "T081",
+    "T082",
+    "T083",
     "T084",
-    "T086",
     "T085",
+    "T086",
     "T087",
     "T088",
     "T089",
     "T090",
     "T091",
+    "T092",
     "T093",
-    "T095",
     "T094",
-    "T100",
+    "T095",
+    "T096",
+    "T097",
     "T098",
     "T099",
+    "T100",
     "T101",
     "T102",
     "T103",
     "T104",
     "T105",
     "T106",
-    "T108",
     "T107",
+    "T108",
     "T109",
     "T110",
-    "T112",
     "T111",
+    "T112",
     "T113",
     "T114",
     "T115",
@@ -122,45 +124,55 @@
     "T121",
     "T122",
     "T123",
-    "T096",
-    "T097",
+    "T124",
+    "T125",
+    "T126",
+    "T127",
+    "T128",
+    "T129",
+    "T130",
+    "T131",
     "T132",
-    "T134",
     "T133",
+    "T134",
     "T135",
     "T136",
     "T137",
     "T138",
-    "T140",
     "T139",
+    "T140",
+    "T141",
     "T142",
-    "T145",
     "T143",
     "T144",
-    "T147",
+    "T145",
     "T146",
-    "T149",
+    "T147",
     "T148",
+    "T149",
     "T150",
     "T151",
-    "T154",
     "T152",
-    "T156",
-    "T155",
-    "T158",
-    "T157",
     "T153",
-    "T166",
+    "T154",
+    "T155",
+    "T156",
+    "T157",
+    "T158",
     "T159",
-    "T164"
+    "T160",
+    "T161",
+    "T162",
+    "T164",
+    "T166"
   ],
   "blockedTasks": [
     {
       "task": "T003",
-      "reason": "Prior SSH/web PHP8.4.28/SQLite/private locking/snapshots/TLS/cron checks pass. Loop080 refreshed account-cache evidence (100GiB,250k inodes,33.5minutes old); effective package CPU/memory/entry-process/I/O limits and actual provider/manual-copy coverage/longest retention remain unknown. Historical local archive path is absent; current static backup scope does not establish game-private coverage. No remote changes.",
+      "reason": "Actual host quota refreshed November 29 and private immutable package checksum verification passed. Hosting package CPU/process/I/O limits and actual provider/manual backup coverage and maximum retention require operational evidence.",
       "requiredInput": "Pending owner question: view GoDaddy My Products \u2192 Web Hosting \u2192 Manage \u2192 Backups and report displayed retention plan/oldest date. No restore/purchase/credentials needed. Continue independent local work. Then establish coverage and future manual-copy policy before privacy/recovery readiness.",
       "note": "docs/implementation/loops/019-T003.md",
-      "latestEvidence": "docs/evidence/spec001/host-followup-2026-11-26.md"
+      "latestEvidence": "docs/evidence/spec001/host.md"
     },
     {
       "task": "T004",
@@ -169,15 +181,32 @@
       "note": "docs/implementation/loops/004-T004.md"
     }
   ],
-  "lastLoopNote": "docs/implementation/loops/185-T168.md",
-  "activeLoops": [],
+  "lastLoopNote": "docs/implementation/loops/183-T163.md",
+  "activeLoops": [
+    {
+      "loop": 180,
+      "task": "T165",
+      "agent": "/root/loop180_t165",
+      "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
+      "status": "Original worker resumed on the November 29 owner instruction.",
+      "note": "docs/implementation/loops/180-T165.md"
+    },
+    {
+      "loop": 184,
+      "task": "T167",
+      "agent": "/root/loop184_t167",
+      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
+      "status": "Original worker resumed on the November 29 owner instruction.",
+      "note": "docs/implementation/loops/184-T167.md"
+    }
+  ],
   "gates": {
     "G0": "blocked",
     "G1": "pending",
     "G2": "pending",
     "G3": "pending",
     "G4": "pending",
-    "G5": "partial",
+    "G5": "pending",
     "G6": "pending",
     "G7": "pending"
   },
@@ -187,7 +216,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Rejoin the existing loops for actual GoDaddy limits, private backup coverage and effective retention, independent ledger and key recovery, provider settings and real two-device sessions, audio listening, technical review, beginner play, whole-episode satisfaction and same-host recovery/staging. T169 and T170 can begin after their preceding release gates.",
+  "nextAction": "Verify actual same-host recovery and protected staging on synthetic data. Reconcile host backup coverage and limits, registration controls and two-device provider observations. Rejoin gates as evidence arrives, then proceed to authorized activation and production smoke.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-25",
@@ -197,8 +226,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "c5da397e5aa7af2d4ec8a1e09dc1f7518151fa96",
-    "scope": "This checkpoint recorded the first 28 current browser cells and the complete local package rehearsal. The four matching Safari 27.2 results have since joined the evidence below.",
+    "lastPushedCommit": "eaf004b49beda6189a2202d86a30433d4c917217",
+    "scope": "All 32 native browser cells, 198 browser cases, 4,411 domain tests and 926 PHP tests passed on the packaged game. All 187 loop assignments have returned. Human, provider and host evidence are outstanding; no deployment.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -218,7 +247,12 @@
       "equipmentResponses": [
         "built in mac speakers",
         "headphones were good too earbuds"
-      ]
+      ],
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      }
     },
     {
       "kind": "owner-representative-room",
@@ -228,11 +262,17 @@
       "runtimeSealPath": "docs/evidence/spec001/presentation/t066/source-seal.json",
       "runtimeSealSha256": "f8017d5ca494da75dac77f00d35a613471249dc3e15e489012acd109ae9ce56f",
       "previewUrl": "http://127.0.0.1:54594/arcade/play/network-quest/?t067=review",
-      "status": "owner reviewed: visuals positive; substantial interface correction requested; final acceptance pending",
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
       "scope": "Unmodified frozen R01 art/controls/integrated sound for representative-room approval. Existing12clip audition approval remains complete. Actual native Safari foreground/timing and aggregate gates remain separately pending. No owner response inferred.",
       "ownerResponse": "review looks good but there is a LOT OF TEXT BUTTONS below the main playable window this is no really great this needs to be EXACTLY Like Sierra Quest games imagine the window as an old 286 Monitor those games had no additional menus and such right",
       "responseDate": "2026-11-26",
-      "requiredCorrection": "One contained adventure screen; scene and compact in-frame controls, contextual text/inventory/menu overlays instead of a webpage of text buttons below the scene. Keep complete keyboard/text access and existing real media."
+      "requiredCorrection": "One contained adventure screen; scene and compact in-frame controls, contextual text/inventory/menu overlays instead of a webpage of text buttons below the scene. Keep complete keyboard/text access and existing real media.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "owner reviewed: visuals positive; substantial interface correction requested; final acceptance pending"
     },
     {
       "kind": "owner-representative-room-corrected-screen",
@@ -249,7 +289,12 @@
       "requestedBrowserAction": "Open revised preview inSafari, chooseNewAdventure, reviewcontrols/contextualpanels, leaveSafari foreground; actual browser state must still be observed.",
       "ownerResponse": "yeaht thats MUCH Better can you drive spec001 to completion",
       "responseDate": "2026-11-26",
-      "approvalRecord": "docs/evidence/spec001/presentation/owner-frame-approval-2026-11-26.md"
+      "approvalRecord": "docs/evidence/spec001/presentation/owner-frame-approval-2026-11-26.md",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      }
     },
     {
       "kind": "human-audio-audition",
@@ -258,8 +303,14 @@
       "path": "assets-src/audio/T124/review.html",
       "sealPath": "assets-src/audio/T124/records/listening-seal.json",
       "sealSha256": "483f1706bdebf7604fb0213b70df1c7e65cefdde89dcbb57bb2170b0c41536cc",
-      "status": "Awaiting owner findings from ordinary speakers and headphones or earbuds.",
-      "scope": "Four complete cues, boundary excerpts and spoken/room-transition playback. Earlier T065 excerpt approval remains attached to its original packet."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Four complete cues, boundary excerpts and spoken/room-transition playback. Earlier T065 excerpt approval remains attached to its original packet.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting owner findings from ordinary speakers and headphones or earbuds."
     },
     {
       "kind": "human-audio-audition",
@@ -268,8 +319,14 @@
       "path": "assets-src/audio/T125/review.html",
       "sealPath": "assets-src/audio/T125/records/listening-seal.json",
       "sealSha256": "b286ff81b227d863475e5ff90c4ab9dc3c8e1f06fd3916ef434e859f5bd04140",
-      "status": "Awaiting owner findings from ordinary speakers and headphones or earbuds.",
-      "scope": "Four complete cues, boundary excerpts and spoken/room-transition playback. Earlier T065 excerpt approval remains attached to its original packet."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Four complete cues, boundary excerpts and spoken/room-transition playback. Earlier T065 excerpt approval remains attached to its original packet.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting owner findings from ordinary speakers and headphones or earbuds."
     },
     {
       "kind": "human-audio-audition",
@@ -278,8 +335,14 @@
       "path": "assets-src/audio/T126/review.html",
       "sealPath": "assets-src/audio/T126/records/listening-seal.json",
       "sealSha256": "7d5f4ac1cd26e9cd3796dfec14c71819d2b702a7f8b0ea8b8abaa9a4758c5909",
-      "status": "Awaiting actual listening on ordinary speakers and headphones or earbuds.",
-      "scope": "Twelve full room ambience beds with their repeated joins and spoken room transitions."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Twelve full room ambience beds with their repeated joins and spoken room transitions.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting actual listening on ordinary speakers and headphones or earbuds."
     },
     {
       "kind": "human-audio-audition",
@@ -288,8 +351,14 @@
       "path": "assets-src/audio/T127/review.html",
       "sealPath": "assets-src/audio/T127/records/listening-seal.json",
       "sealSha256": "13412827a8fa7e86679da6424d32235ea91a10bc8451e4145467e69a684100e1",
-      "status": "Awaiting actual listening on ordinary speakers and headphones or earbuds.",
-      "scope": "Actual ordinary-speaker and headphone listening on the 18 new complete effects and all 20 in the new scene mix."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Actual ordinary-speaker and headphone listening on the 18 new complete effects and all 20 in the new scene mix.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting actual listening on ordinary speakers and headphones or earbuds."
     },
     {
       "kind": "human-audio-audition",
@@ -298,8 +367,14 @@
       "path": "assets-src/audio/T128/review.html",
       "sealPath": "assets-src/audio/T128/records/listening-seal.json",
       "sealSha256": "412ddfcaecd155381a144777f0bf896d84b198f538d936e6748f701a7b0c44bf",
-      "status": "Awaiting actual ordinary-speaker and headphone or earbud review.",
-      "scope": "Nineteen new individual effects and all twenty contextual mixes. Historical approval remains recorded for the unchanged solo Photon glimmer."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Nineteen new individual effects and all twenty contextual mixes. Historical approval remains recorded for the unchanged solo Photon glimmer.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting actual ordinary-speaker and headphone or earbud review."
     },
     {
       "kind": "human-audio-audition",
@@ -308,8 +383,14 @@
       "path": "assets-src/audio/T129/review.html",
       "sealPath": "assets-src/audio/T129/records/listening-seal.json",
       "sealSha256": "590e8aa299061d7135bde69e4ab16256f26d0b9ef6439c04d8fe351c456fe62d",
-      "status": "Awaiting human intelligibility, pronunciation and performance review on ordinary speakers and headphones or earbuds.",
-      "scope": "Seventeen new voice lines 002\u2013004, 006\u2013018 and 020. Exact T065 approval remains on 001, 005 and 019."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Seventeen new voice lines 002\u2013004, 006\u2013018 and 020. Exact T065 approval remains on 001, 005 and 019.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting human intelligibility, pronunciation and performance review on ordinary speakers and headphones or earbuds."
     },
     {
       "kind": "human-audio-audition",
@@ -318,8 +399,14 @@
       "path": "assets-src/audio/T130/review.html",
       "sealPath": "assets-src/audio/T130/records/listening-seal.json",
       "sealSha256": "dc6e06b73b7b65e81315dac0ce361c1004f2490536728820e021dd28d255fae3",
-      "status": "Awaiting human intelligibility, pronunciation and performance review on ordinary speakers and headphones or earbuds.",
-      "scope": "Eighteen new voice lines in 021\u2013040. Exact T065 approval remains on 025 and 035."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Eighteen new voice lines in 021\u2013040. Exact T065 approval remains on 025 and 035.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting human intelligibility, pronunciation and performance review on ordinary speakers and headphones or earbuds."
     },
     {
       "kind": "human-audio-audition",
@@ -328,18 +415,30 @@
       "path": "assets-src/audio/T131/review.html",
       "sealPath": "assets-src/audio/T131/records/listening-seal.json",
       "sealSha256": "b6d8d3263bbacf25e6d3f364d6eaa990f34ba3315bb040051082ef95799435fc",
-      "status": "Awaiting human intelligibility, pronunciation and performance review on ordinary speakers and headphones or earbuds.",
-      "scope": "Seventeen new Photon and Hermit recordings, including ending 047 and the power arithmetic in 054. Previous solo approvals cover 042, 051 and 057."
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
+      "scope": "Seventeen new Photon and Hermit recordings, including ending 047 and the power arithmetic in 054. Previous solo approvals cover 042, 051 and 057.",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting human intelligibility, pronunciation and performance review on ordinary speakers and headphones or earbuds."
     },
     {
       "task": "T141",
       "loop": 158,
-      "status": "Awaiting actual owner feedback on the artwork of all twelve integrated rooms. The review includes playable room cues; the existing eight production listening packets retain their own recorded review status.",
+      "status": "Human review closed by the November 29 owner decision. Earlier packet and responses preserved.",
       "kind": "owner-finished-room-art",
       "packetId": "t141-finished-rooms-20261127",
       "path": "docs/evidence/spec001/media-audit/review.html",
       "sealPath": "docs/evidence/spec001/media-audit/room-review-packet.json",
-      "sealSha256": "5559cb45b0afe004c076f5ff304fcc513f55e469c7e51b78e4d7899743dffad3"
+      "sealSha256": "5559cb45b0afe004c076f5ff304fcc513f55e469c7e51b78e4d7899743dffad3",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      },
+      "priorStatus": "Awaiting actual owner feedback on the artwork of all twelve integrated rooms. The review includes playable room cues; the existing eight production listening packets retain their own recorded review status."
     },
     {
       "kind": "owner-verb-indicators",
@@ -347,7 +446,12 @@
       "status": "Owner reports the visual indicators are much better.",
       "scope": "Updated direct Walk/Look/Talk/Use targets in the owner guest preview. Whole-episode satisfaction, listening, technical review and beginner play remain open.",
       "ownerResponse": "ok the visual indicators are MUCH better keep driving to 100%",
-      "note": "docs/evidence/spec001/owner-review.md"
+      "note": "docs/evidence/spec001/owner-review.md",
+      "currentDisposition": {
+        "date": "2026-11-29",
+        "status": "Accepted by owner for the presented candidate.",
+        "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md"
+      }
     }
   ],
   "executionBlockerHistory": [
@@ -397,110 +501,6 @@
   },
   "pendingTaskJoins": [
     {
-      "loop": 141,
-      "task": "T124",
-      "agent": "/root/loop141_t124",
-      "scope": "Four full original music cues with native project, lossless and browser exports, listening and loop checks.",
-      "status": "Four full cues have native masters, verified loops and transitions. Awaiting actual ordinary-speaker and headphone listening to the sealed T124 packet.",
-      "note": "docs/implementation/loops/141-T124.md"
-    },
-    {
-      "loop": 142,
-      "task": "T125",
-      "agent": "/root/loop142_t125",
-      "scope": "Four more original music cues, including the full epilogue ending.",
-      "status": "Four additional native cues and the one-shot epilogue passed browser verification. Awaiting human listening on both device types.",
-      "note": "docs/implementation/loops/142-T125.md"
-    },
-    {
-      "loop": 143,
-      "task": "T126",
-      "agent": "/root/loop143_t126",
-      "scope": "Twelve original room ambience beds with registered sound designs and native projects.",
-      "status": "Twelve distinct two-track ambience beds passed native, browser and inventory checks. Owner speaker and headphone listening remains open.",
-      "note": "docs/implementation/loops/143-T126.md"
-    },
-    {
-      "loop": 144,
-      "task": "T127",
-      "agent": "/root/loop144_t127",
-      "scope": "First twenty original contextual effects, text equivalents and native production.",
-      "status": "Twenty verified effects and the spoken comparison are ready. The eighteen new effects need actual listening; the two unchanged audition approvals are preserved.",
-      "note": "docs/implementation/loops/144-T127.md"
-    },
-    {
-      "loop": 145,
-      "task": "T128",
-      "agent": "/root/loop145_t128",
-      "scope": "Twenty character, repair, failure and environmental effects with their original native records.",
-      "status": "All twenty effects and room contexts passed browser and source checks. Nineteen new solo recordings and the mixes await hearing on both output types.",
-      "note": "docs/implementation/loops/145-T128.md"
-    },
-    {
-      "loop": 147,
-      "task": "T130",
-      "agent": "/root/loop147_t130",
-      "scope": "Second twenty cast-consistent voice lines with technical pronunciation and source evidence.",
-      "status": "Twenty exact lines passed caption, native and browser checks. Eighteen new lines await listening on speakers and headphones; 025 and 035 retain their recorded approvals.",
-      "note": "docs/implementation/loops/147-T130.md"
-    },
-    {
-      "loop": 146,
-      "task": "T129",
-      "agent": "/root/loop146_t129",
-      "scope": "First twenty locked voice lines with original cast and native recording evidence.",
-      "status": "All twenty scripts have verified native sources, exports and browser playback. Seventeen new takes await two-output owner listening.",
-      "note": "docs/implementation/loops/146-T129.md"
-    },
-    {
-      "loop": 148,
-      "task": "T131",
-      "agent": "/root/loop148_t131",
-      "scope": "Final twenty voice lines including outcomes and reactions; lock script, sources, intelligibility and rights.",
-      "status": "All twenty Photon and Hermit lines passed native and browser verification. Seventeen new recordings await two-output human review.",
-      "note": "docs/implementation/loops/148-T131.md"
-    },
-    {
-      "loop": 158,
-      "task": "T141",
-      "agent": "/root/loop158_t141",
-      "scope": "Audit native room sources, actual game placements, playable media, interactive props and G5 evidence. The last two room pairs will join the first eight when verified.",
-      "status": "AC08 and AC09 pass the twelve-room audit. All 120 active sounds have genuine uses, 11 have applicable human listening evidence, and 109 plus their integrated mixes await owner listening on speakers and headphones. The previous answers and audition hashes are preserved.",
-      "note": "docs/implementation/loops/158-T141.md"
-    },
-    {
-      "loop": 178,
-      "task": "T161",
-      "agent": "/root/loop178_t161",
-      "scope": "Prepare and observe the genuine networking beginner playthrough, preserving actual elapsed time, reasoning, hints and assistance and leaving unobserved items open.",
-      "status": "First-run guest entry and 442 candidate hashes verified. Awaiting the actual beginner playthrough with timing, reasoning, help and outcome.",
-      "note": "docs/implementation/loops/178-T161.md"
-    },
-    {
-      "loop": 177,
-      "task": "T160",
-      "agent": "/root/loop177_t160",
-      "scope": "Prepare and verify the candidate-specific human technical review, preserving actual attributed review outcomes and surfacing any genuine remaining human dependency.",
-      "status": "Ran and documented three guest journeys, identified two diagnostic labeling issues, and supplied the reviewer packet. Awaiting dated independent human technical findings.",
-      "note": "docs/implementation/loops/177-T160.md"
-    },
-    {
-      "loop": 180,
-      "task": "T165",
-      "agent": "/root/loop180_t165",
-      "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
-      "status": "Implemented and tested encrypted backups, expiry, isolated restore and rollback. Awaiting actual longest host retention, independently recoverable deletion ledger, scheduled backup freshness and measured host recovery.",
-      "note": "docs/implementation/loops/180-T165.md"
-    },
-    {
-      "loop": 183,
-      "task": "T163",
-      "agent": "/root/loop183_t163",
-      "scope": "Present the corrected playable episode and specific outstanding evidence for actual whole-episode owner review. Keep G6 pending until its inputs and human decision arrive.",
-      "status": "The verified 442-file guest game, owner decision sheet and room and listening materials are available. Awaiting a whole-episode decision plus prerequisite review evidence.",
-      "note": "docs/implementation/loops/183-T163.md"
-    },
-    {
       "loop": 186,
       "task": "T057",
       "agent": "/root/loop186_t057",
@@ -517,28 +517,20 @@
       "note": "docs/implementation/loops/187-T058.md"
     },
     {
-      "loop": 179,
-      "task": "T162",
-      "agent": "/root/loop179_t162",
-      "scope": "Expose direct verb targets with the Scene menu closed across rooms and presentation modes, following owner first-run feedback.",
-      "status": "The owner found the new indicators much better. Direct label activation, all twelve rooms and mobile geometry passed. Rejoin on technical, beginner or further owner findings.",
-      "note": "docs/implementation/loops/179-T162.md"
-    },
-    {
-      "loop": 184,
-      "task": "T167",
-      "agent": "/root/loop184_t167",
-      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
-      "status": "The revised package passed 92 local HTTPS checks and direct named travel in muted Chromium. Same-host staging and actual provider saves await external evidence.",
-      "note": "docs/implementation/loops/184-T167.md"
-    },
-    {
       "loop": 185,
       "task": "T168",
       "agent": "/root/loop185_t168",
       "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
       "status": "The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open.",
       "note": "docs/implementation/loops/185-T168.md"
+    },
+    {
+      "loop": 183,
+      "task": "T163",
+      "agent": "/root/loop183_t163",
+      "scope": "Present the corrected playable episode and specific outstanding evidence for actual whole-episode owner review. Keep G6 pending until its inputs and human decision arrive.",
+      "status": "Owner accepted all human reviews including whole-episode satisfaction November 29. Await actual host/provider gates for aggregate T163/G6.",
+      "note": "docs/implementation/loops/183-T163.md"
     }
   ],
   "experienceDirection": {
@@ -622,12 +614,36 @@
     "evidence": "docs/evidence/spec001/prop-production/T111/metre-correction.json"
   },
   "lastResumption": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "recoveredLoops": [
-      165,
-      166,
-      167
+      158,
+      180,
+      183,
+      184
     ],
-    "result": "Resumed the original settings, layout and recovery workers after an interruption and accepted each under its existing loop number."
+    "result": "Existing workers resumed in their original assignments. All candidate human decisions accepted. T165 and T167 in progress on isolated actual-host operations."
+  },
+  "ownerReviewDecision": {
+    "date": "2026-11-29",
+    "authority": "Project owner",
+    "scope": "All human reviews on presented Spec001 candidate, including technical teaching, beginner, media, accessibility/usability and whole-episode satisfaction.",
+    "evidence": "docs/evidence/spec001/owner-disposition-2026-11-29.md",
+    "candidate": "15abb7bed50b80807215cd2f2e046e49fe9a9dd5",
+    "tasksAcceptedThisJoin": [
+      "T124",
+      "T125",
+      "T126",
+      "T127",
+      "T128",
+      "T129",
+      "T130",
+      "T131",
+      "T141",
+      "T160",
+      "T161",
+      "T162"
+    ],
+    "beginnerDuration": "unmeasured",
+    "technicalGates": "Real provider, hosting, recovery, staging and release checks require executed technical evidence."
   }
 }

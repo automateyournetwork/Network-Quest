@@ -1,0 +1,93 @@
+{
+  "scope": "One isolated, disposable copy of the full candidate with the exact owner record. Five intentional technical mutations were introduced before running the real release validator.",
+  "mutations": [
+    {
+      "assetId": "spec001:ASSET-MUSIC-title",
+      "change": "budget review removed",
+      "expected": "REVIEW_REQUIRED"
+    },
+    {
+      "assetId": "spec001:ASSET-AMBIENCE-R01",
+      "change": "rights review removed",
+      "expected": "REVIEW_REQUIRED"
+    },
+    {
+      "assetId": "spec001:ASSET-EFFECT-002",
+      "change": "one byte changed in the packaged MP3",
+      "expected": "FILE_HASH_MISMATCH"
+    },
+    {
+      "assetId": "spec001:ASSET-VOICE-003",
+      "change": "native source reopening review removed",
+      "expected": "REVIEW_REQUIRED"
+    },
+    {
+      "assetId": "spec001:ASSET-VOICE-004",
+      "change": "active in-game use evidence marked unobserved",
+      "expected": "USE_NOT_MEANINGFUL"
+    }
+  ],
+  "releaseResult": {
+    "mode": "release",
+    "valid": false,
+    "issues": [
+      {
+        "code": "REVIEW_REQUIRED",
+        "assetId": "spec001:ASSET-MUSIC-title"
+      },
+      {
+        "code": "REVIEW_REQUIRED",
+        "assetId": "spec001:ASSET-AMBIENCE-R01"
+      },
+      {
+        "code": "FILE_HASH_MISMATCH",
+        "assetId": "spec001:ASSET-EFFECT-002",
+        "path": "public/assets/audio/effects/fx-002.mp3"
+      },
+      {
+        "code": "REVIEW_REQUIRED",
+        "assetId": "spec001:ASSET-VOICE-003"
+      },
+      {
+        "code": "USE_NOT_MEANINGFUL",
+        "assetId": "spec001:ASSET-VOICE-004"
+      },
+      {
+        "code": "QUOTA_MINIMUM",
+        "path": "music"
+      },
+      {
+        "code": "QUOTA_MINIMUM",
+        "path": "ambience"
+      },
+      {
+        "code": "QUOTA_MINIMUM",
+        "path": "effects"
+      },
+      {
+        "code": "QUOTA_MINIMUM",
+        "path": "voices"
+      },
+      {
+        "code": "MUSIC_COVERAGE"
+      },
+      {
+        "code": "AMBIENCE_COVERAGE"
+      }
+    ],
+    "counts": {
+      "characterModels": 25,
+      "props": 150,
+      "interactiveProps": 103,
+      "roomsWithImageSet": 12,
+      "sceneLayers": 36,
+      "portraits": 25,
+      "illustrations": 24,
+      "music": 7,
+      "ambience": 11,
+      "effects": 39,
+      "voices": 58
+    },
+    "scope": "Offline audit of source files, release quantities and recorded reviews. Listening and owner decisions come from the cited evidence."
+  }
+}

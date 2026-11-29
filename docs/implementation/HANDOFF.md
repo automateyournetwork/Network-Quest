@@ -25,19 +25,21 @@ cap. **Do not restart, reset the counter or discard dirty work.**
    hooks remain disabled. Workers do not change counters, publish or spawn workers.
 6. Keep automated playback silent at the output layer. Use a muted test browser or a no-audio VM and preserve the owner's guest tab and foreground. Audio controls and captions can still be tested through the running application.
 
-## Current position — 2026-11-28
+## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `c5da397e5aa7af2d4ec8a1e09dc1f7518151fa96`. This checkpoint recorded the first 28 current browser cells and the complete local package rehearsal. The four matching Safari 27.2 results have since joined the evidence below.
+Latest reviewed GitHub checkpoint: `eaf004b49beda6189a2202d86a30433d4c917217`. All 32 native browser cells, 198 browser cases, 4,411 domain tests and 926 PHP tests passed on the packaged game. All 187 loop assignments have returned. Human, provider and host evidence are outstanding; no deployment.
 <!-- end current public checkpoint -->
 
-**187 loops started; 147/170 tasks accepted; no deployment.** No fresh task assignment is due. The current game is `15abb7bed50b80807215cd2f2e046e49fe9a9dd5`. Selecting a verb reveals relevant click or tap targets in the scene. The owner reported that the indicators are “MUCH better”. The original T162 loop disposed of this finding and remains available for the remaining reviews. [First-run feedback](../evidence/spec001/owner-review.md) · [Reproducible 442-file build](../evidence/spec001/refinements/verb-targets-production.json)
+**187 loops started; 159/170 tasks accepted; no production activation.** Thirteen loops remain available. Twelve tasks closed under their original assignments: the eight audio production tasks, the integrated media audit, technical review, beginner review and disposition of refinement findings. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
 
 All 4,411 executable domain cases passed at two workers. The complete run also passed all 198 registered browser cases and 926 PHP tests with 19,918 assertions. The independent G2 run passed 548 client tests, 207 PHP tests and 41 native Firefox cases, including all three endings. All 32 current browser and viewport cells passed full twelve-room journeys on the same client, including Safari 26 and 27 in separate no-audio Mac guests. [Current browser evidence](../evidence/spec001/browser-matrix.md) · [World and save assessment](loops/187-T058.md)
 
 The final local rehearsal archive is 67,775,959 bytes, SHA-256 `3f51ddf808da4b02311ce311c1a6e4f59c82ff5df3ad025415f7dbe033c8616b`. Its 39,163 payload checksums, 42 first-party service and contract files, 20 locked dependencies and 2,067 sources verified. The game passed 92 local HTTPS checks and direct travel in muted Chromium. T169 and T170 have no assigned loop. Resume their work after the preceding evidence permits actual publication. [Release and rollback handoff](../evidence/spec001/release-readiness.md) · [Host staging](../evidence/spec001/staging.md)
 
-Outstanding evidence includes the host's limits, backup coverage and restoration policy, minimized provider settings, real two-device sign-in and saves, 109 audio recordings and mixes, independent technical review, a timed beginner playthrough and whole-episode owner satisfaction. Rejoin the original loops when the relevant evidence arrives. The two production registrations and the earlier listening, representative-screen and new indicator findings are already recorded. [Provider session sheet](../evidence/spec001/real-providers.md) · [Listening packets](../evidence/spec001/audio-production/listening.md) · [Human review](../evidence/spec001/owner-review.md)
+The actual host verified the private package and 39,163 payload checksums. Current work covers staged application behavior, synthetic recovery and measured backup handling. Open external evidence covers hosting limits and maximum provider/manual retention, minimized provider configuration, and a live two-device sign-in/save/Continue run for each provider. Production activation and smoke follow passing gates. [Host](../evidence/spec001/host.md) · [Real provider session](../evidence/spec001/real-providers.md) · [Release readiness](../evidence/spec001/release-readiness.md)
+
+### Earlier implementation checkpoints
 
 All twelve rooms passed their local technical checks and reached the remote at `59768bf788f9c8609b8687235ca21a2b7942f871`. The coordinator repeated eight ordinary Firefox journeys covering every room, including the three Rift endings. The combined run passed 4,350 executable tests across 117 suites. The inventory covers 396 primary records, two alternate renditions and 471 observed uses. The media audit subsequently observed all fifteen conditional uses. [Twelve-room verification](../evidence/spec001/final-rooms/twelve-room-join.json)
 
@@ -275,7 +277,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-All 187 loop assignments have returned. All 32 current browser cells and 198 registered browser tests passed. Awaiting actual human, provider and host evidence.
+Active assignments: 180/T165, 184/T167.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).
@@ -371,7 +373,7 @@ SSH with pinned verification and web/CLI PHP8.4.28/PDO SQLite3.54.1 passed. Priv
 permissions, two-process locking/rollback/interruption, consistent snapshot,
 outbound provider TLS and actual cron passed. All temporary helpers/data/cron
 were removed; cleanup and original crontab/modes independently verified. See
-host-probes.md. Dated disk/inode quota cache is recorded; actual longest provider/
+host-probes.md. The November 29 cache established available bytes and inodes. Actual longest provider/
 manual-copy backup retention and fresh adjusted package limits remain open.
 Historical header attempts in hosting-header-admission.md include5 uploaded
 helpers removed with SFTPabsence/parent-metadata checks, a challenge page and2SSH
@@ -398,7 +400,7 @@ GitHub CLI authentication with OAuth app administration.
 Audacity4 roundtrips and owner-approved Kokoro/ACE/effect auditions on both Mac
 speakers and earbuds. Historical smoke files/attempts stay unchanged; no listening
 to the older two smoke clips is claimed. No further unchanged audition question is
-needed. Full room, library and release reviews remain pending.
+needed. The owner accepted the complete episode, room art, full sound library and integrated mixes on November 29.
 
 ## Publication and release
 

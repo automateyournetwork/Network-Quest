@@ -55,6 +55,8 @@ tests passed. Resolve failures before dependent implementation; N/A cannot waive
 
 ## Verification and Delivery Evidence
 
+Record any explicit, governed owner decision separately from firsthand reviewer observations, equipment and measurements. Identify the candidate and exact scope for each.
+
 - **Traceability**: [C/interview IDs → requirement IDs → work packages → acceptance checks]
 - **Teaching**: [Source records, model limitations and independent rule fixtures]
 - **State and persistence**: [Relevant SAVE01–13, real-provider, ownership, conflict and migration checks]

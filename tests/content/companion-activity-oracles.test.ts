@@ -71,6 +71,32 @@ function object(value: unknown): Value {
   return value as Value;
 }
 
+// The Nov 29 amendment changes how human review was accepted. The T092
+// authoring fixtures still identify the original published documents at eaf004b4.
+// Keep both seals so edits to either the fixture or the current teaching contract fail.
+const reviewedDocumentRevisions: Record<string, readonly [string, string]> = {
+  '.specify/memory/constitution.md': [
+    '6d576e5b66eda15325b80f0dd6342cbc826804b3f6f10a81edd824656a56c39a',
+    '0eb0fcdc7e49c4630acdfe8630ce37e0f382ce4931d29a135e70a2a46bb56329',
+  ],
+  'SPEC.md': [
+    '67fecc690bad020b8a3aa0590e6d394ff3a3a3bece14001efb1d5955a3bd448c',
+    'fe8c14202d05c62c45f23148f52bcd1c3f8835a825e368095df837c7995c95cf',
+  ],
+  'PLAN.md': [
+    'fa3ef64053d72f51402bd5e637b91c5ddf6853430e114e64ec2b3c0df7773302',
+    'ef6e93d27f9b64ee4bb0f28ae8b6921df84c5994d680a2535c260313c84c860d',
+  ],
+  'specs/001-physical-layer-underworld/spec.md': [
+    '8500b835c59eb7a7ee11b89b14121e84b27385fe3a837f23511fbe7f35d145d7',
+    '5997db7e30a94a559b70ea6dc894365908b9f20f983a04ffd8b07952e3f614c9',
+  ],
+  'specs/001-physical-layer-underworld/contracts/gameplay.md': [
+    'afb6314a9519446ec6d296eb4d27827f82b99e1c0adad6e5bc45082cb0033bb2',
+    'efbe3b3e2b34adb7a7e0896629223716d48d37a8863064999fcaaf12e852521b',
+  ],
+};
+
 describe('T092 frozen oracle inputs — no application execution', () => {
   it('pins the pre-existing independent physical oracles and shared authority', () => {
     expect(companions.frozenArtifacts).toEqual(activities.frozenArtifacts);
@@ -80,15 +106,17 @@ describe('T092 frozen oracle inputs — no application execution', () => {
     expect(Object.keys(companions.frozenArtifacts)).toHaveLength(11);
     expect(physicalById.size).toBe(83);
   });
-  it.each(Object.entries(companions.frozenArtifacts))('%s retains its sealed bytes', (path, hash) => {
+  it.each(Object.entries(companions.frozenArtifacts))('%s matches its reviewed source revision', (path, hash) => {
     expect(hash).toMatch(/^[a-f0-9]{64}$/);
     // T093 extends only character authoring. Preserve the exact T092 schema
     // used to author these independent expectations; never refresh its hash.
     // The dedicated characters suite validates the additive live schema and
-    // production roster. All ten other frozen inputs still check current bytes.
+    // production roster. The November 29 review also has an explicit revision pair.
     const authoringInput = path === 'content/schemas/content.schema.json'
       ? 'docs/evidence/spec001/characters/content-schema-before-T093.json' : path;
-    expect(createHash('sha256').update(read(authoringInput)).digest('hex')).toBe(hash);
+    const revision = reviewedDocumentRevisions[path];
+    if (revision) expect(hash).toBe(revision[0]);
+    expect(createHash('sha256').update(read(authoringInput)).digest('hex')).toBe(revision?.[1] ?? hash);
   });
   it.each([companions, activities])('keeps authoring checks separate from runtime claims', fixture => {
     expect(fixture.fixtureVersion).toBe(1);

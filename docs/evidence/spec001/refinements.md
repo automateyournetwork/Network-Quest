@@ -1,6 +1,6 @@
 # Spec001 G6 refinements
 
-November 28, 2026 · T162 · C9, C10, C12 and C14 · FR-004, FR-005 and FR-026 · AC03 and AC18.
+**T162’s recorded findings are resolved.** The team corrected and retested the diagnostic labels, Copper Warrens touch selection and the owner’s November 28 report about finding exits. The owner accepted the revised indicators and on November 29 accepted all human reviews. The recorded decision specifies no further change. C9, C10, C12 and C14 apply, with FR-004, FR-005, FR-026, AC03 and AC18. [Owner disposition](owner-disposition-2026-11-29.md) · [Integrated regression](acceptance-matrix.md)
 
 ## Findings and retests
 
@@ -46,12 +46,12 @@ The normal build produced 442 files. The SHA-256 of its UTF-8 path-sorted digest
 
 A 390 × 844 reduced-motion Chromium guest visited all 12 rooms, reached the permanent-restoration ending and continued to the safe balcony. Across 50 room and verb selections, all 243 visible markers and 37 captions were inside the viewport. All 111 hit tests, taken across the captions' widths, resolved to their own registered targets. The run exercised the committed balcony's permitted Walk and Look controls, then all four verbs after Continue. It recorded zero external requests, API writes or page errors. Separate 390 px and 1366 px guests exercised label activation in the Arrival Lift and the sprite-rendered Echo Cavern.
 
-## Remaining review
+## Integrated retest and disposition
 
 T159 separately owns the Copper Warrens touch finding. The original Chromium tap on an overlapping pair cutaway left the bench card selected. The first repair passed the ordinary touch and Firefox keyboard journeys. The combined candidate passed the expanded room 3 case in native Chromium and Firefox, including cancellation, a late click after blur, dragging across a choice, an unavailable action and ordinary touch and keyboard activation. The first combined Chromium attempt timed out during room 2 setup under concurrent load. The final case kept the same action checks and batched its read-only layout measurements. Chromium finished in 69.567 seconds and Firefox in 7.725 seconds. [Room 3 case](../../../tests/e2e/layered-room.spec.ts)
 
 The independent public build and extracted package matched every file in the component-sorted ledger, SHA-256 `a6b70a1d5e7496950ef728f5bf4ead62083ecc7a2dbc737e3234e121cd0fca38`. Mouse, touch and keyboard verb selection followed by clicks on the printed captions reached the intended targets in Chromium and Firefox. Sixteen WCAG A/AA checks on the Arrival Lift and Workshop found zero automated violations. Seventy visible text measurements had a minimum contrast of 7.52:1 and no obscured words. A transient media caption disappeared during one measurement. Fourteen other samples captured that caption style successfully. The owner reported that the revised visual indicators were “MUCH better”. [Native inputs and contrast](refinements/verb-target-checks.json) · [Desktop frame](refinements/verb-targets-desktop.png) · [Phone frame](refinements/verb-targets-phone.png) · [Current build](refinements/verb-targets-production.json)
 
-Independent human technical findings, the timed networking-beginner playthrough and actual owner review remain open. New findings from those reviews or T159 require disposition against the exact candidate. T162 remains open for that work. [Technical review](technical-review.md) · [Beginner playthrough](beginner-playthrough.md) · [Acceptance gates](gates.md)
+The November 29 owner decision closes the human review follow-up to these corrections. T159 tracks its integrated regression and the service correction for concurrent reads. Host, provider and operational checks retain their technical acceptance requirements. [Technical review](technical-review.md) · [Beginner playthrough](beginner-playthrough.md) · [Acceptance gates](gates.md)
 
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.

@@ -24,6 +24,8 @@ change; use document checks for documentation-only work, not irrelevant runtime 
 
 ## Constitutional Coverage
 
+Record any explicit, governed owner decision separately from firsthand reviewer observations, equipment and measurements. Identify the candidate and exact scope for each.
+
 Map tasks to C/requirement/acceptance IDs and exact evidence paths. Preserve root Spec001
 `SPEC.md` and `PLAN.md` commitments. A story increment does not replace 12 finished rooms,
 25 character models, 150 distinct props, AC01–21, or the owner's episode review. Use the

@@ -69,4 +69,5 @@ prepared SQL, typed units and explicit state transitions.
 - No next episode, installation, publication or provider registration is implied by planning artifacts. Follow the current user-authorized stage.
 - Audacity 4 sources are .aup4, with no legacy scripting pipe. Preserve genuine Blender/OpenAI/audio sources and actual human review evidence.
 - Owner authorization on 2026-11-25 includes scoped reviewed GitHub commits/pushes and deployment/arcade listing of the finished accepted release after required owner reviews. These are separate operations. Preserve dirty work and inspect staging; exclude private website/operator/credential/player/backup data. Optional Git auto-commit hooks remain disabled; coordinator owns publication.
+- The November 29 owner decision accepts every human review of the presented Spec001 candidate. See `docs/evidence/spec001/owner-disposition-2026-11-29.md` for its scope and attribution. Use the technical ledger for outstanding operational evidence.
 <!-- MANUAL ADDITIONS END -->

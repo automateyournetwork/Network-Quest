@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { validateContent } from '../src/content/registry.ts';
 import { emptyCounts, manifestRenditions } from './asset-types.ts';
 import type { AssetEvidenceSnapshot, AssetFileDigest, AssetEntity, AssetIssue, AssetUse, ConditionalBinding, AssetManifest, AssetValidationResult } from './asset-types.ts';
+import { ownerMediaContextPaths, ownerMediaDecisionPath } from './owner-media-disposition.ts';
 import { isAssetManifest, isEvidenceRecord, validateAssetObservations } from './validate-assets.ts';
 
 const jsonLimit = 4_194_304, fileLimit = 268_435_456, totalLimit = 1_073_741_824;
@@ -219,6 +220,7 @@ function manifestPaths(manifest: AssetManifest): { files: Set<string>; records: 
     if (a.image) { files.add(a.image.cameraRecordPath); files.add(a.image.registrationPath); }
     if (a.audio) { files.add(a.audio.nativeProjectPath); files.add(a.audio.masterPath); if (a.audio.voiceRecordPath) files.add(a.audio.voiceRecordPath); }
   }
+  if (records.has(ownerMediaDecisionPath)) for (const path of ownerMediaContextPaths) files.add(path);
   return { files, records };
 }
 
@@ -309,6 +311,6 @@ export async function runAssetCli(args: string[]): Promise<number> {
     }
   }
   const result = await auditAssetRepository(root, mode, manifest);
-  process.stdout.write(`${JSON.stringify({ mode, ...result, scope: 'Offline source/evidence consistency; no human audition, owner approval, finished-room or gate certification.' }, null, 2)}\n`);
+  process.stdout.write(`${JSON.stringify({ mode, ...result, scope: 'Offline audit of source files, release quantities and recorded reviews. Listening and owner decisions come from the cited evidence.' }, null, 2)}\n`);
   return result.valid ? 0 : 1;
 }

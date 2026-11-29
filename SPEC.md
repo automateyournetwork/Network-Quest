@@ -1,6 +1,6 @@
 # Network Quest — Spec001: The Underworld
 
-Version 0.1 · Kickoff specification · 2026-11-24 · Status: specified, not implemented
+Version 0.1 · Kickoff specification · 2026-11-24 · Current candidate in technical acceptance
 
 Copyright 2026 John Capobianco. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SPDX-License-Identifier: CC-BY-4.0.
 
@@ -11,6 +11,8 @@ same episode into player stories, requirements and success criteria. This file r
 detailed source contract; both views must preserve the same scope and IDs. Its
 [quality checklist](specs/001-physical-layer-underworld/checklists/requirements.md) records
 document readiness separately from game acceptance.
+
+The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](docs/evidence/spec001/owner-disposition-2026-11-29.md)
 
 ## The adventure
 

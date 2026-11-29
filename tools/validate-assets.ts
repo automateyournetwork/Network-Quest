@@ -6,6 +6,7 @@ import { pathToFileURL } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import schema from '../specs/001-physical-layer-underworld/contracts/asset-manifest.schema.json' with { type: 'json' };
+import { ownerMediaApprovals, ownerMediaDecisionPath } from './owner-media-disposition.ts';
 import { observedSpriteSubject } from './sprite-subject-use.ts';
 import { emptyCounts, manifestRenditions, minimums } from './asset-types.ts';
 import type { Asset, AssetCounts, AssetEvidenceRecord, AssetEvidenceSnapshot, AssetFileDigest, AssetManifest, AssetValidationResult } from './asset-types.ts';
@@ -101,6 +102,7 @@ export function validateAssetObservations(manifest: unknown, evidence: AssetEvid
   const recordAt = (path: string) => Object.hasOwn(evidence.records, path) ? evidence.records[path] : undefined;
   const bytesHash = new Map<string, string>();
   const hashAt = (path: string) => { const bytes = fileAt(path); if (!bytes) return media.get(path)?.sha256; if (!bytesHash.has(path)) bytesHash.set(path, digest(bytes)); return bytesHash.get(path); };
+  const ownerApprovals = ownerMediaApprovals(manifest, fileAt(ownerMediaDecisionPath), hashAt);
   const records = Object.entries(evidence.records);
   const recordsByAsset = new Map<string, typeof records>();
   for (const [path, record] of records) {
@@ -264,7 +266,10 @@ export function validateAssetObservations(manifest: unknown, evidence: AssetEvid
         if (external.length && (!rights.inputPermissionPaths.length || !covers(d['referenceHashes'], external))) add('REFERENCE_RIGHTS_MISSING', a.assetId);
       } else if (references.length && !rights.inputPermissionPaths.length) add('REFERENCE_RIGHTS_MISSING', a.assetId);
     }
-    const required = accepted ? ['structure', 'source-reopen', audio ? 'listening' : 'visual', 'browser-comparison', 'rights', 'budget'] : [];
+    const ownerApproved = audio && byId.get(a.assetId) === a && ownerApprovals.has(a.assetId)
+      && a.verification.some(v => v.check === 'owner' && v.evidencePath === ownerMediaDecisionPath);
+    const qualityCheck = ownerApproved ? 'owner' : audio ? 'listening' : 'visual';
+    const required = accepted ? ['structure', 'source-reopen', qualityCheck, 'browser-comparison', 'rights', 'budget'] : [];
     for (const check of required) if (!a.verification.some(v => v.check === check)) add('REVIEW_REQUIRED', a.assetId);
     for (const v of a.verification) {
       // Honest nonquota work may record a pending/failed review; it cannot claim
@@ -272,9 +277,11 @@ export function validateAssetObservations(manifest: unknown, evidence: AssetEvid
       if (!accepted && v.status !== 'passed') continue;
       const r = get(v.evidencePath, a, v.check === 'rights' ? 'RIGHTS_EVIDENCE_MISSING' : 'REVIEW_EVIDENCE_MISSING');
       if (!r) continue;
-      if (r.assetId !== a.assetId || r.check !== v.check || r.type !== (v.check === 'rights' ? 'rights' : 'review')) add('REVIEW_ASSET_MISMATCH', a.assetId);
+      const collectiveOwner = ownerApproved && v.check === 'owner' && v.evidencePath === ownerMediaDecisionPath;
+      if ((!collectiveOwner && r.assetId !== a.assetId) || r.check !== v.check || r.type !== (v.check === 'rights' ? 'rights' : 'review')) add('REVIEW_ASSET_MISMATCH', a.assetId);
       if (v.status !== 'passed' || r.status !== 'passed') add('REVIEW_NOT_PASSED', a.assetId);
-      if (!covers(r.hashes, hashes) || !covers(v.hashes, hashes)) add('REVIEW_HASH_MISMATCH', a.assetId);
+      const reviewedHashes = collectiveOwner ? a.exports.map(e => e.file.sha256) : hashes;
+      if (!covers(r.hashes, reviewedHashes) || !covers(v.hashes, hashes)) add('REVIEW_HASH_MISMATCH', a.assetId);
       if (r.reviewer !== v.reviewer || r.date !== v.date || r.environment !== v.environment) add('REVIEW_IDENTITY_MISMATCH', a.assetId);
       if (['listening', 'owner'].includes(v.check) && r.actor !== 'human') add('REVIEW_HUMAN_REQUIRED', a.assetId);
       if (v.check === 'listening' && !covers(r.details['methods'], ['headphones', 'ordinary-speakers'])) add('LISTENING_METHODS_REQUIRED', a.assetId);

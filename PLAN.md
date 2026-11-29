@@ -10,6 +10,8 @@ The detailed implementation plan is now [specs/001-physical-layer-underworld/pla
 
 Owner continuation on 2026-11-25 explicitly authorizes scoped reviewed GitHub commits/pushes and deployment/arcade listing of the finished accepted release after required owner reviews and acceptance checks. GitHub publication and GoDaddy activation are separate operations; no repeated generic permission is needed once those conditions are met. Preserve existing work and use current private operator practices, never an old manifest.
 
+The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](docs/evidence/spec001/owner-disposition-2026-11-29.md)
+
 ## Starting evidence (kickoff observations)
 
 - The separate public Network-Quest repository exists; the website repository is closed source and remains independent.

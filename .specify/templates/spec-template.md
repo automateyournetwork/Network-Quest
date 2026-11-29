@@ -158,6 +158,8 @@ independent of reflex skill or optional minigame scores.
 
 ### Release Evidence *(mandatory)*
 
+Record any explicit, governed owner decision separately from firsthand reviewer observations, equipment and measurements. Identify the candidate and exact scope for each.
+
 Map applicable AC01–21 and any new acceptance IDs to automated checks, technical content review,
 source/visual/listening inspections, human play and owner review. Record each as planned,
 executed, passed, failed or unverified. No milestone count substitutes for episode acceptance.

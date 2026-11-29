@@ -2,6 +2,8 @@
 
 This contract implements [spec.md](../spec.md), including FR-010/016 and SAVE13. It defines behavior, not a second game specification.
 
+The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](../../../docs/evidence/spec001/owner-disposition-2026-11-29.md)
+
 ## Action and rule interfaces
 
 The four verbs are Walk, Look, Talk and Use. Inventory combinations and recruited abilities use the same validated command path as ordinary tools. A semantic list exposes every required object/exit/action/evidence; keyboard W/L/T/U, I/N/C, Tab/Enter/Escape and arrow navigation have visible equivalents. Shortcuts never fire while typing. Touch requires no hover.
