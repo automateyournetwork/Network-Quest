@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `2a5421e4cf236538a382bd352c520bfe1439df06`. Protected staging passed the session-preserving cutover. 163/170 tasks, 187/200 loops. Four provider observations passed, two cross-device outcomes assumed. Live website release is held.
+Latest reviewed GitHub checkpoint: `a4131471ae4019caaa3f417910c5943083b3ecdd`. Recovered original run usage and verified 163/170 accepted, 187/200 loops, no active workers. Protected staging only.
 <!-- end current public checkpoint -->
 
 **187 loops started; 163/170 tasks accepted; no production activation.** Thirteen loops remain available. Sixteen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision and the recovery policy. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -51,6 +51,8 @@ The November 29 owner decision accepts the two cross-device restore outcomes as 
 The revised protected stage accepted a fresh guest and kept an existing guest interactive across the atomic exchange. Both release archives passed every checksum on the private host. The configured stage uses the reviewed retention policy and preserved its session, game database and external deletion ledger. The production site, live assets and arcade listing remained untouched. [Staging evidence](../evidence/spec001/staging.md)
 
 At 2026-11-29 11:30 Toronto time the run had used 94.03 elapsed hours and approximately 28.39 active hours after merging overlapping intervals. The original snapshot and post-handoff session counters total 2,860,735,865 tokens including cached input. All logical worker assignments have returned. [Usage snapshot](state.json)
+
+The owner designated the existing Mac Google and GitHub identities for the protected single-device run. The real-provider staging database held zero accounts and zero slots at 16:40:47 UTC before the operator's first sign-in. Only new disposable game data from this run may be overwritten or deleted. The operator uses the normal browser controls. Worker 186 records UI outcomes and worker 184 corroborates first-party persistence without copying sessions. The private readiness target is 168 of 168 preproduction tasks. T169 and the public-only T170 work stay held.
 
 ### Earlier implementation checkpoints
 
@@ -290,7 +292,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-All assigned workers have returned their current evidence.
+Active assignments: 184/T167, 186/T057.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).

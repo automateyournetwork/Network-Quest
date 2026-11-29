@@ -3,8 +3,8 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 187,
-  "activeTask": "All assigned workers have returned their current evidence.",
-  "status": "awaiting-external-input",
+  "activeTask": "Active assignments: 184/T167, 186/T057.",
+  "status": "running",
   "completedTasks": [
     "T001",
     "T002",
@@ -172,7 +172,24 @@
   ],
   "blockedTasks": [],
   "lastLoopNote": "docs/implementation/loops/184-T167.md",
-  "activeLoops": [],
+  "activeLoops": [
+    {
+      "loop": 184,
+      "task": "T167",
+      "agent": "/root/loop184_t167",
+      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
+      "status": "Obtaining a read-only baseline and redacted protected-stage account/slot evidence for the newly authorized operator journeys.",
+      "note": "docs/implementation/loops/184-T167.md"
+    },
+    {
+      "loop": 186,
+      "task": "T057",
+      "agent": "/root/loop186_t057",
+      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
+      "status": "Preparing and recording the authorized single-device provider matrix. Native sign-in is operated by the designated tester.",
+      "note": "docs/implementation/loops/186-T057.md"
+    }
+  ],
   "gates": {
     "G0": "passed",
     "G1": "passed",
@@ -189,7 +206,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Resume original T057/T167 when designated consenting single-device provider sessions are available. Verify the independent authenticated returns, saves, isolation, conflicts and reauthentication. The two cross-device restore outcomes are owner-assumed. All production site actions remain held pending Spec 001a and fresh owner direction.",
+  "nextAction": "Observe the normal Google and GitHub single-device provider journeys through the protected app. Compare redacted first-party baseline and save/restore receipts; join each qualifying task. All public website activity stays held.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -202,8 +219,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "2a5421e4cf236538a382bd352c520bfe1439df06",
-    "scope": "Protected staging passed the session-preserving cutover. 163/170 tasks, 187/200 loops. Four provider observations passed, two cross-device outcomes assumed. Live website release is held.",
+    "lastPushedCommit": "a4131471ae4019caaa3f417910c5943083b3ecdd",
+    "scope": "Recovered original run usage and verified 163/170 accepted, 187/200 loops, no active workers. Protected staging only.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -499,22 +516,6 @@
       "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
       "status": "Preproduction packaging and recovery verified. Finish independent protected-stage checks. Public activation, assets and listing held on all routes pending Spec 001a and fresh owner direction.",
       "note": "docs/implementation/loops/185-T168.md"
-    },
-    {
-      "loop": 186,
-      "task": "T057",
-      "agent": "/root/loop186_t057",
-      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
-      "status": "4/28 observed. Cross-device save/restore accepted as two unverified assumptions. Remaining single-device auth, save, consent, account isolation, conflict and reauthentication require evidence.",
-      "note": "docs/implementation/loops/186-T057.md"
-    },
-    {
-      "loop": 184,
-      "task": "T167",
-      "agent": "/root/loop184_t167",
-      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
-      "status": "Verified both current private archives, admitted the protected retention policy without a session reset, and preserved the old and new clients across atomic exchange. Await single-device authenticated provider checks. Every public-site action remains held.",
-      "note": "docs/implementation/loops/184-T167.md"
     }
   ],
   "experienceDirection": {
@@ -700,5 +701,12 @@
     "approximateActiveHoursWithOverlapsRemoved": 28.393,
     "recordedTokensIncludingCachedInput": 2860735865,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
+  },
+  "providerTestAuthorization": {
+    "date": "2026-11-29",
+    "target": "Protected real-provider staging store on the existing host",
+    "designatedIdentities": "Operator-designated Google and GitHub accounts already signed in on the Mac. No public identifiers recorded.",
+    "allowedData": "Only new disposable staging game data created by this run. Verify the empty-slot baseline and run ownership before changing or deleting any slot. New-account provenance is required before account deletion.",
+    "operator": "Operator signs in using normal provider controls. No profile, credentials or session are copied."
   }
 }

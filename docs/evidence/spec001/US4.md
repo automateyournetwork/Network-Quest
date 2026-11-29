@@ -2,6 +2,10 @@
 
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.
 
+## Current G2 decision
+
+G0 and G1 passed. T058’s world graph, the three endings and one-slot implementation have passed their local checks. On protected staging, four Google/GitHub observations passed. The owner accepted the two second-device restore outcomes as unverified assumptions. G2 awaits the remaining authenticated checks for both providers using a single device and independent browser sessions. These cover consent and denial, acknowledged saves and same-provider return, account isolation, conflict handling, expiry/logout, and purpose-specific reauthentication and deletion. [Provider matrix](real-providers.md#execution-record) · [Owner direction](owner-direction-preproduction-2026-11-29.md) · [Gate ledger](gates.md)
+
 ## G2 decision on November 28, 2026
 
 **Pending real Google and GitHub evidence.** The authored game reaches all twelve rooms and supports E01 permanent restoration, E02 temporary restoration, and E03 deliberate safe shutdown. Each controlled local account owns one revisioned save. T057 still has zero completed provider observations out of 28. G0 remains blocked and G1 awaits G0. [Gate ledger](gates.md#g2--identity-one-save-and-world-structure) · [Two-device session](real-providers.md#execution-record)
@@ -15,7 +19,7 @@ Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.
 
 The T159 service-correction inventory contains 33 individually recorded Firefox passes, including all three finished-room endings and the returning migrated player. The loop 187 rerun uses the published `b1d3c4bc` sources. Its commands, counts and historical digest checks are in the loop record. [Post-correction case inventory](regression/schema-browser.json) · [Loop 187](../../implementation/loops/187-T058.md)
 
-To finish T057, the operator needs two controlled identities, two physical devices, separate test registrations and a configured reachable HTTPS test service. The two-device sheet records refusal and blocked-popup recovery, close/reopen, same-account restore on device B, account switching, concurrency, expiry and deletion reauthorization for each provider. The owner has already confirmed the production registrations and exact callbacks. Actual consent, account isolation across devices and callback results remain unverified. Hosted backup retention and release recovery have separate evidence at T003/T165–T167. [Provider session and remaining inputs](real-providers.md) · [Current SAVE01–13 results](acceptance-matrix.md#one-slot-regression)
+At the November 28 assessment the staged registrations, service and two-device procedure were outstanding. The current G2 decision above records the verified stage and the owner’s later disposition. [Execution record](real-providers.md#execution-record)
 
 ## Original T056 prepared-state run on November 26
 
