@@ -8,9 +8,11 @@
   "completedTasks": [
     "T001",
     "T002",
+    "T003",
     "T004",
     "T005",
     "T006",
+    "T007",
     "T008",
     "T009",
     "T010",
@@ -167,16 +169,8 @@
     "T164",
     "T166"
   ],
-  "blockedTasks": [
-    {
-      "task": "T003",
-      "reason": "Actual GoDaddy account backup is one day. Daily managed game archives rotate after seven days. Effective host limits, compound backup/transfer coverage, independently operated copies and recovery handling are being reconciled.",
-      "requiredInput": "Establish any independently managed eligible copy and account-specific limits that project jobs cannot observe. Project-controlled future exclusions and recovery handling can be established under the existing delegation.",
-      "note": "docs/implementation/loops/019-T003.md",
-      "latestEvidence": "docs/evidence/spec001/host.md"
-    }
-  ],
-  "lastLoopNote": "docs/implementation/loops/186-T057.md",
+  "blockedTasks": [],
+  "lastLoopNote": "docs/implementation/loops/014-T007.md",
   "activeLoops": [
     {
       "loop": 180,
@@ -188,8 +182,8 @@
     }
   ],
   "gates": {
-    "G0": "blocked",
-    "G1": "pending",
+    "G0": "passed",
+    "G1": "passed",
     "G2": "pending",
     "G3": "pending",
     "G4": "pending",
@@ -203,7 +197,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Establish game-controlled prospective backup exclusion and recovery handling, verify the host limits and account backup scope, and run authorized authenticated provider saves on two physical devices.",
+  "nextAction": "Finish and verify T165 production backup/recovery case controls and player-facing retention policy, and complete actual provider consent, save and two-device return. The site handoff is prepared for the eventual gated release.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-25",
@@ -213,8 +207,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "9be4436da604b43d0380f28f6a2b4e4e07dacc48",
-    "scope": "159/170 accepted, 187/200 loops, all assigned workers returned. Protected GoDaddy staging passed 83 HTTPS checks and a 20-session trial with 463.44 ms save p95. Hosting rollback preserved both saves and neighboring services. The site listing handoff is rehearsed. Actual provider journeys, host policy and activation remain pending.",
+    "lastPushedCommit": "1e2b7c8f5b1a3664cbc5c761e65e77b5458c4591",
+    "scope": "160/170 tasks accepted and 187/200 loops used. Dedicated provider registration passed. Both real staging clients verified four signed-out matrix cells and two partial separate-tab recoveries. The subscribed GoDaddy backup window is one day. Protected hosting policy and authenticated two-device saves remain in progress.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -492,7 +486,7 @@
       "task": "T058",
       "agent": "/root/loop187_t058",
       "scope": "Verify the twelve-room graph, endings and local single-slot behavior and reconcile G2 with the external real-provider joins.",
-      "status": "All twelve rooms, fourteen connections, three endings and isolated one-slot cases passed. G2 still needs G0/G1 and 28 real-provider observations.",
+      "status": "G0 and G1 passed. All local world/save checks passed. G2 awaits T057 real-provider account and two-device saved-slot flows.",
       "note": "docs/implementation/loops/187-T058.md"
     },
     {
@@ -649,5 +643,18 @@
     "task": "T004",
     "result": "Registration prerequisites accepted. Two genuine test clients active on protected staging and dedicated production pairs selected in private custody.",
     "evidence": "docs/evidence/spec001/provider-preflight.md"
+  },
+  "hostFeasibilityJoin": {
+    "date": "2026-11-29",
+    "tasksAccepted": [
+      "T003",
+      "T007"
+    ],
+    "gatesPassed": [
+      "G0",
+      "G1"
+    ],
+    "evidence": "docs/evidence/spec001/host.md",
+    "operationalFollowup": "T165"
   }
 }

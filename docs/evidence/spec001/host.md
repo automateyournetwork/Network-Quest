@@ -19,14 +19,15 @@ verified. Allocation was 107,374,182,400 bytes, with 6,432,960,512 used and
 package integrity. Hosting CPU/process/I/O ceilings and the coverage and maximum
 retention of provider and manual backups remain separate operational questions.
 
-The owner's GoDaddy Products page identifies the hosting product as Web Hosting
-Economy. Published Economy limits are one CPU core, 512 MB memory, 20 entry
-processes and 35 processes. The published 10,240 KB/s I/O limit applies to
-purchases after May 2021. The observed 100 GiB account allocation differs from
-the current published 25 GB plan figure. The account's resource view is still
-needed to establish applicable adjustments. The SSH process exposed resource
-group membership but no mounted limit controllers for reading account values.
-[GoDaddy resource limits](https://www.godaddy.com/en/help/resource-limits-12001)
+The owner’s GoDaddy Products page identifies the plan as Web Hosting Economy.
+The authenticated cPanel Statistics panel reported CPU 100%, physical memory
+512 MB, 100 entry processes, 115 processes, 10,240 IOPS and 10 MB/s I/O.
+Current usage in this later account view was 171,568 of 250,000 inodes and
+6.48 of 100 GB disk. The separate database display read 16.81 MB of 93.54 GB.
+These are the account’s displayed limits and readings. The earlier SSH cache
+above was captured before staging installed its private tree. In particular the
+live entry-process and process ceilings exceed the current advertised Economy
+tier figures. [Provider plan reference](https://www.godaddy.com/en/help/resource-limits-12001)
 
 The live authenticated GoDaddy backup-plan panel identified **1 Day** as the
 current subscription, with access to the previous day’s backup. The 7-, 14-
@@ -36,13 +37,32 @@ that recovery point. GoDaddy includes the account home in full account exports
 by default, so the private game path is in the documented scope unless excluded.
 No restoration, download or purchase was performed. [GoDaddy account export](https://www.godaddy.com/help/download-a-cpanel-account-using-daily-backups-41157) · [Plan options](https://www.godaddy.com/en-ca/help/upgrade-daily-backups-on-web-hosting-cpanel-42579)
 
-The game’s application archives rotate after seven days. On the actual host,
-a scheduled test capture was 15 seconds old at simulated loss and an authenticated
-read returned the expected save after 8.88 seconds with separate Mac-held keys
-and ledger. The production game has never held a player save. The remaining
-retention question is which manual, downloaded or replicated copies may include
-future production data, their maximum lifetime, and the time allowed to complete
-a controlled restore. [Account recovery drill](host-recovery.md)
+The game manages seven days of encrypted captures. Rotation runs after a
+successful scheduled capture. The current hosting account crontab had zero jobs
+at the 15:59 UTC inspection. The existing website backup reads generated public
+files. All 36 changed or rollback originals in its 4,699-path manifest were
+regular files under the public root. Its scope excludes private game databases,
+the independent deletion ledger, keys, staging and recovery workspaces. The
+visible subscription and job inventory identified no additional active full-home
+or offsite copy service covering the game’s private storage.
+
+Under the owner's operating delegation, general website and manual exports
+must exclude those private paths. Designated encrypted game/ledger archives
+and their protected recovery copies are the supported recovery sources alongside
+the subscribed hosting facility. Project-controlled restore work has a 24-hour
+case deadline. Old independently held files predate production player accounts.
+The scope of this inventory is the accessible account and project jobs.
+T165 owns the operating controls, failure behavior, compound capture windows
+and player-facing policy verification before public accounts.
+
+**T003 passed for hosting feasibility.** The host verified actual nested HTTPS,
+PHP and SQLite, private paths, locking, scheduler, live quota/resource limits,
+the subscribed backup window and a game-only recovery path. A scheduled test
+capture was 15 seconds old at simulated loss and an authenticated read returned
+the expected save after 8.88 seconds. The control panel also indicated that the
+shared account reached a resource limit during the preceding day. The panel
+gave no evidence attributing that condition to this game.
+[Host staging](staging.md) · [Private recovery drill](host-recovery.md)
 
 ## Prior result — loops 016 and 019
 
