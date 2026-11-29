@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `01a805830c4c06d7f38114e901b6a0e2b5aa6ce6`. T167 is accepted, with both real provider saves, native Continue and scoped neighboring-site controls verified. Fifteen of 28 extended provider checks have observed passes.
+Latest reviewed GitHub checkpoint: `0f1032b787cf6003487f8bd488b0833b19d1cc1d`. Ordinary Safari restored the Google account independently. Native Google and GitHub idle trials are armed separately, with neither result counted before observation.
 <!-- end current public checkpoint -->
 
 **188 loops started; 164/170 tasks accepted; no production activation.** Twelve loops remain available. Seventeen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision, recovery policy and protected staging. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -63,6 +63,8 @@ T167 passed its own same-host staging and provider/save smoke criteria. Both rea
 The genuine GitHub idle trial started at 17:49:47.951 UTC. The coordinator and original worker 186 hold exclusive retry custody. One detached supervisor is armed for 19:49:58 UTC (14:49:58 Toronto), with the native game control and target pinned to the prepared test. The existing Workshop game holds a deliberately unsaved local edit and has autosave off. The elapsed interval alone cannot accept the case. The browser must actually report expiry, retain the local edit and restore the confirmed slot after real sign-in. [Provider ledger](../evidence/spec001/real-providers.md)
 
 Ordinary Safari authenticated Google and restored the original revision-4 Arrival Lift game. A separate verified supervisor owns its 20:12:19 UTC (15:12:19 Toronto) retry after a 2-hour idle. Both browser games retain an unsaved local marker. Each expiry remains pending until its live behavior and subsequent provider return are observed. [Real provider evidence](../evidence/spec001/real-providers.md)
+
+The owner requested a direct notice in the original conversation when the run can be cleared. Send **Ready for Spec 001a** after T057, T058, T163 and T168 pass, all 168 preproduction tasks are checked, and staging has no remaining preproduction work. Record delivery in the state ledger. Until then, report any indispensable owner action. The public release and its smoke checks remain held for later direction.
 
 ### Earlier implementation checkpoints
 

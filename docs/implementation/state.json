@@ -220,8 +220,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "01a805830c4c06d7f38114e901b6a0e2b5aa6ce6",
-    "scope": "T167 is accepted, with both real provider saves, native Continue and scoped neighboring-site controls verified. Fifteen of 28 extended provider checks have observed passes.",
+    "lastPushedCommit": "0f1032b787cf6003487f8bd488b0833b19d1cc1d",
+    "scope": "Ordinary Safari restored the Google account independently. Native Google and GitHub idle trials are armed separately, with neither result counted before observation.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -747,5 +747,25 @@
     "realProviderSmoke": "Both designated providers acknowledged distinct saves and restored those saves through native Continue.",
     "siteControls": "Unchanged through the original staged rollback and final scoped rehearsal. The public index changed by 44 bytes between historical samples. The cause is unverified. No Network Quest link appeared.",
     "evidence": "docs/evidence/spec001/staging.md"
+  },
+  "spec001aReadinessNotification": {
+    "requestedBy": "Project owner",
+    "dateUTC": "2026-11-29",
+    "status": "pending",
+    "recipient": "Original owner conversation",
+    "message": "Ready for Spec 001a",
+    "requiredTasks": [
+      "T057",
+      "T058",
+      "T163",
+      "T168"
+    ],
+    "requiredPreproductionTaskCount": 168,
+    "requiresNoOutstandingStagingWork": true,
+    "heldTasks": [
+      "T169",
+      "T170"
+    ],
+    "evidence": "docs/implementation/HANDOFF.md"
   }
 }
