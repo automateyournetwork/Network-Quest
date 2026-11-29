@@ -3,7 +3,7 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 187,
-  "activeTask": "Active assignments: 180/T165, 184/T167.",
+  "activeTask": "Active assignments: 184/T167, 185/T168, 186/T057.",
   "status": "running",
   "completedTasks": [
     "T001",
@@ -176,21 +176,13 @@
     },
     {
       "task": "T004",
-      "reason": "Production app existence/environment/callback inputs and private pair readiness are resolved by owner confirmation and private checks. Remaining Google basic identity and GitHub wildcard/device-flow/token-expiry controls need sanitized confirmation; host TLS shares T003. Separate test registrations are due before G2.",
-      "requiredInput": "Answer pending remaining-settings question; do not resend production IDs/secrets/callbacks. Future test configuration is separate G2 preparation.",
+      "reason": "Production Google Web/External, active project and callback verified. Its Data Access table had no non-sensitive rows. GitHub exact production callback, wildcard off and device flow off verified. Actual scope declaration and existing OAuth app token expiry are unresolved.",
+      "requiredInput": "Remaining production Google scope evidence and GitHub optional-feature expiry disposition. Dedicated test registrations and two consenting test identities on two devices are required for T057.",
       "note": "docs/implementation/loops/004-T004.md"
     }
   ],
   "lastLoopNote": "docs/implementation/loops/183-T163.md",
   "activeLoops": [
-    {
-      "loop": 180,
-      "task": "T165",
-      "agent": "/root/loop180_t165",
-      "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
-      "status": "Original worker resumed on the November 29 owner instruction.",
-      "note": "docs/implementation/loops/180-T165.md"
-    },
     {
       "loop": 184,
       "task": "T167",
@@ -198,6 +190,22 @@
       "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
       "status": "Original worker resumed on the November 29 owner instruction.",
       "note": "docs/implementation/loops/184-T167.md"
+    },
+    {
+      "loop": 185,
+      "task": "T168",
+      "agent": "/root/loop185_t168",
+      "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
+      "status": "Original worker resumed on the November 29 owner instruction.",
+      "note": "docs/implementation/loops/185-T168.md"
+    },
+    {
+      "loop": 186,
+      "task": "T057",
+      "agent": "/root/loop186_t057",
+      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
+      "status": "Original worker resumed on the November 29 owner instruction.",
+      "note": "docs/implementation/loops/186-T057.md"
     }
   ],
   "gates": {
@@ -216,7 +224,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Verify actual same-host recovery and protected staging on synthetic data. Reconcile host backup coverage and limits, registration controls and two-device provider observations. Rejoin gates as evidence arrives, then proceed to authorized activation and production smoke.",
+  "nextAction": "Finish same-host transport and smoke, prepare game-only listing and rollback, verify minimized registrations and two-device returns. Recover actual GoDaddy/private-copy expiry and set the deletion policy before production.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-25",
@@ -226,8 +234,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "eaf004b49beda6189a2202d86a30433d4c917217",
-    "scope": "All 32 native browser cells, 198 browser cases, 4,411 domain tests and 926 PHP tests passed on the packaged game. All 187 loop assignments have returned. Human, provider and host evidence are outstanding; no deployment.",
+    "lastPushedCommit": "a4420cd062d960445c8cc6caff69d959cea8d033",
+    "scope": "159 of 170 tasks accepted under the original 187 assignments. The owner accepted all candidate human reviews. The release media audit passed with zero findings, all 442 client files matched and 4,420 executable domain tests passed. Protected hosting and real-provider work continues before production activation.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -501,14 +509,6 @@
   },
   "pendingTaskJoins": [
     {
-      "loop": 186,
-      "task": "T057",
-      "agent": "/root/loop186_t057",
-      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
-      "status": "Prepared both real two-device provider runs. The 28 observations await controlled identities, devices, test registrations and a configured HTTPS service.",
-      "note": "docs/implementation/loops/186-T057.md"
-    },
-    {
       "loop": 187,
       "task": "T058",
       "agent": "/root/loop187_t058",
@@ -517,20 +517,20 @@
       "note": "docs/implementation/loops/187-T058.md"
     },
     {
-      "loop": 185,
-      "task": "T168",
-      "agent": "/root/loop185_t168",
-      "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
-      "status": "The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open.",
-      "note": "docs/implementation/loops/185-T168.md"
-    },
-    {
       "loop": 183,
       "task": "T163",
       "agent": "/root/loop183_t163",
       "scope": "Present the corrected playable episode and specific outstanding evidence for actual whole-episode owner review. Keep G6 pending until its inputs and human decision arrive.",
       "status": "Owner accepted all human reviews including whole-episode satisfaction November 29. Await actual host/provider gates for aggregate T163/G6.",
       "note": "docs/implementation/loops/183-T163.md"
+    },
+    {
+      "loop": 180,
+      "task": "T165",
+      "agent": "/root/loop180_t165",
+      "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
+      "status": "Verified two host drills, real scheduler, production PHP CLI path, archive rotation and independent Mac escrow. Await actual provider/manual maximum retention and restoration-handling policy before accepting T165.",
+      "note": "docs/implementation/loops/180-T165.md"
     }
   ],
   "experienceDirection": {
@@ -619,9 +619,11 @@
       158,
       180,
       183,
-      184
+      184,
+      185,
+      186
     ],
-    "result": "Existing workers resumed in their original assignments. All candidate human decisions accepted. T165 and T167 in progress on isolated actual-host operations."
+    "result": "The human/media review closures and real host recovery checks are complete. Protected staging, release handoff and separately registered two-provider verification continue."
   },
   "ownerReviewDecision": {
     "date": "2026-11-29",

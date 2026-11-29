@@ -1,6 +1,6 @@
 # Spec001 backup and recovery operations
 
-The PHP commands protect the dedicated Network Quest SQLite database and its independent deletion ledger. The local drill used disposable accounts. Host scheduling, private recovery storage, independently recoverable keys and the longest retention of provider and manual copies still need operator evidence before public accounts. [Measured local results](implementation/loops/180-T165.md)
+The PHP commands protect the dedicated Network Quest SQLite database and its independent deletion ledger. The local and GoDaddy drills used disposable accounts. The host ran a one-shot scheduled game backup and recovered it using separately stored Mac escrow. Production still needs the actual external-copy retention policy, operating schedule, monitoring, key custody and latest-intent coverage. [Measured host recovery](evidence/spec001/host-recovery.md) · [Local results](implementation/loops/180-T165.md)
 
 ## Provision private storage
 
@@ -28,6 +28,8 @@ Keep the [public account policy](../src/app/account-backup-policy.ts) set to `un
 For initial provisioning, create each new key exclusively under umask 0077. PHP's `sodium_crypto_secretstream_xchacha20poly1305_keygen()` generates the raw bytes. Write them directly to the file. Keep recovery access to every still-eligible archive's original key. A key change requires a tested key recovery or re-encryption plan for those archives.
 
 ## Schedule and monitor the jobs
+
+The verified GoDaddy maintenance invocation uses the installed PHP 8.4 binary directly with `-d extension=sodium`. This activates the packaged secretstream extension for each command. The hosting launcher produced a cache-directory diagnostic in the stripped maintenance environment. Select the direct binary and include that PHP option in each job on this host. [Host verification](evidence/spec001/host-recovery.md)
 
 This cron example assumes the scheduler uses UTC. Substitute the configured PHP binary, private job configuration and release paths. Route nonzero job exits through the operator's private monitoring. A missed job also needs an independent timer alarm in case the scheduler itself stops.
 

@@ -1,0 +1,421 @@
+{
+  "episode": "Spec001",
+  "task": "T165",
+  "originalLoop": 180,
+  "date": "2026-11-29",
+  "codeRevision": "15abb7bed50b80807215cd2f2e046e49fe9a9dd5",
+  "environment": "GoDaddy private CLI and Mac recovery copy. Normal packaged PHP request handlers with synthetic server-issued sessions.",
+  "earlyHostAttempts": {
+    "count": 4,
+    "result": "PHP launcher emitted an EasyApache cache diagnostic in the stripped maintenance environment. Strict stderr checks stopped before backup. Direct installed PHP 8.4 plus its bundled sodium extension provided clean operation output.",
+    "eachOwnedPrivateFixtureRemovedAndAbsenceChecked": true
+  },
+  "directHostDrills": [
+    {
+      "ranFromPinnedSSH": true,
+      "privateOutsideDocumentRoot": true,
+      "separateFromStagedService": true,
+      "privateDirectoryMode": "0700",
+      "beganUtc": "2026-11-29T14:34:12.801723+00:00",
+      "sshTerminalDiagnostics": 1,
+      "observation": {
+        "checks": {
+          "after-backup": {
+            "deleteStatus": 204,
+            "survivingRevision": 2
+          },
+          "after-cleanup": {
+            "expiredDeletionBindings": 1,
+            "expiredSaveReceipts": 1,
+            "historicalMarkersRetained": 1,
+            "writeReceiptsRetained": 3
+          },
+          "init": {
+            "initialSaveAcknowledgements": 3,
+            "php": "8.4.28",
+            "sodium": "1.0.18",
+            "sqlite": "3.54.1",
+            "syntheticAccounts": 3
+          },
+          "ledger-inspection": {
+            "earlierLedgerMarkers": 1,
+            "laterLedgerMarkers": 3
+          },
+          "negativeControls": {
+            "newBackupFailedWithKeyUnavailable": true,
+            "noFailedDestination": true,
+            "priorArchiveChecksumPreserved": true,
+            "truncatedArchiveRejected": true
+          },
+          "pending": {
+            "interruptedAfterDurableIntent": true,
+            "reportedPendingBeforeRestore": true
+          },
+          "read": {
+            "byteExactAuthenticatedGet": true,
+            "getStatus": 200,
+            "pendingCompletedOnlyOnRecoveryAccess": true,
+            "postCaptureDeletedAccountsExcluded": 2,
+            "preDisasterCookieStatus": 401,
+            "restoredSurvivingRevision": 1,
+            "revokedSessionsRetained": 0
+          },
+          "rollback-check": {
+            "plannedSurvivingBytesExact": true,
+            "plannedSurvivingRevision": 2
+          },
+          "status": {
+            "drained": false,
+            "gameAgeSeconds": 1,
+            "ledgerAgeSeconds": 0
+          }
+        },
+        "disaster": {
+          "captureUtc": "2026-11-29T14:34:14+00:00",
+          "earlierLedgerArchiveBytes": 45129,
+          "encryptedGameArchiveBytes": 139379,
+          "laterLedgerArchiveBytes": 45129,
+          "restoreCommandMs": 56,
+          "restoreWallMs": 134.43,
+          "rpoSecondsWholeClock": 4,
+          "rtoMsThroughAuthenticatedGet": 352.23,
+          "simulatedLossUtc": "2026-11-29T14:34:18.981019+00:00",
+          "sourceGameBytes": 139264,
+          "survivorLiveRevision": 2,
+          "survivorRecoveredRevision": 1
+        },
+        "evidenceVersion": 1,
+        "expectedOperationalFailures": 3,
+        "harnessSha256": {
+          "drill.py": "79f598fa5594f49b8f82cf717d1103cfc5fe5fac80f30423be540d86b4ab52c8",
+          "fixture.php": "79446a8f20fed22c92a6097867f8e5d96716a5c8c0f531559aa1e076a27bc423",
+          "save-v1.json": "efb80c379b7f9da755b3581b72eed141a89301662f88e574b55bb7f5761825de"
+        },
+        "noninteractiveTerminalDiagnostics": 0,
+        "operationalInvocations": 15,
+        "operations": [
+          {
+            "command": "cleanup",
+            "durationMs": 23,
+            "succeeded": true
+          },
+          {
+            "command": "game",
+            "durationMs": 57,
+            "succeeded": true
+          },
+          {
+            "command": "ledger",
+            "durationMs": 23,
+            "succeeded": true
+          },
+          {
+            "command": "status",
+            "durationMs": 6,
+            "succeeded": true
+          },
+          {
+            "command": "disaster",
+            "succeeded": false
+          },
+          {
+            "command": "game",
+            "succeeded": false
+          },
+          {
+            "command": "drain",
+            "durationMs": 8,
+            "succeeded": true
+          },
+          {
+            "command": "rollback",
+            "succeeded": false
+          },
+          {
+            "command": "game",
+            "durationMs": 65,
+            "succeeded": true
+          },
+          {
+            "command": "rollback",
+            "durationMs": 75,
+            "succeeded": true
+          },
+          {
+            "command": "resume",
+            "durationMs": 6,
+            "succeeded": true
+          },
+          {
+            "command": "ledger",
+            "durationMs": 26,
+            "succeeded": true
+          },
+          {
+            "command": "ledger-inspect",
+            "durationMs": 10,
+            "succeeded": true
+          },
+          {
+            "command": "ledger-inspect",
+            "durationMs": 9,
+            "succeeded": true
+          },
+          {
+            "command": "disaster",
+            "durationMs": 56,
+            "succeeded": true
+          }
+        ],
+        "releaseArchiveSha256": "3f51ddf808da4b02311ce311c1a6e4f59c82ff5df3ad025415f7dbe033c8616b",
+        "releaseManifestSha256": "d8fdbc45d20e76d2d9eb0b795762e082a4ee55012c1f539dbf2d126bb47c4180"
+      },
+      "privateFixtureRemovedAndAbsenceChecked": true,
+      "endedUtc": "2026-11-29T14:34:28.123250+00:00"
+    },
+    {
+      "ranFromPinnedSSH": true,
+      "privateOutsideDocumentRoot": true,
+      "separateFromStagedService": true,
+      "privateDirectoryMode": "0700",
+      "beganUtc": "2026-11-29T14:35:34.515165+00:00",
+      "sshTerminalDiagnostics": 1,
+      "observation": {
+        "checks": {
+          "after-backup": {
+            "deleteStatus": 204,
+            "survivingRevision": 2
+          },
+          "after-cleanup": {
+            "expiredDeletionBindings": 1,
+            "expiredSaveReceipts": 1,
+            "historicalMarkersRetained": 1,
+            "writeReceiptsRetained": 3
+          },
+          "after-game-rotation": {
+            "eligibleGameRetained": true,
+            "eligibleLedgerRetained": true,
+            "expiredGameRemoved": true,
+            "expiredLedgerPresent": true
+          },
+          "after-ledger-rotation": {
+            "eligibleGameRetained": true,
+            "eligibleLedgerRetained": true,
+            "expiredGameRemoved": true,
+            "expiredLedgerPresent": false
+          },
+          "init": {
+            "initialSaveAcknowledgements": 3,
+            "php": "8.4.28",
+            "sodium": "1.0.18",
+            "sqlite": "3.54.1",
+            "syntheticAccounts": 3
+          },
+          "ledger-inspection": {
+            "earlierLedgerMarkers": 1,
+            "laterLedgerMarkers": 3
+          },
+          "negativeControls": {
+            "newBackupFailedWithKeyUnavailable": true,
+            "noFailedDestination": true,
+            "priorArchiveChecksumPreserved": true,
+            "truncatedArchiveRejected": true
+          },
+          "pending": {
+            "interruptedAfterDurableIntent": true,
+            "reportedPendingBeforeRestore": true
+          },
+          "read": {
+            "byteExactAuthenticatedGet": true,
+            "getStatus": 200,
+            "pendingCompletedOnlyOnRecoveryAccess": true,
+            "postCaptureDeletedAccountsExcluded": 2,
+            "preDisasterCookieStatus": 401,
+            "restoredSurvivingRevision": 1,
+            "revokedSessionsRetained": 0
+          },
+          "rollback-check": {
+            "plannedSurvivingBytesExact": true,
+            "plannedSurvivingRevision": 2
+          },
+          "rotation-seed": {
+            "authenticatedSyntheticBoundaryFiles": 4,
+            "eligibleFixtureAgeSeconds": 604500,
+            "expiredFixtureAgeSeconds": 604804
+          },
+          "status": {
+            "drained": false,
+            "gameAgeSeconds": 0,
+            "ledgerAgeSeconds": 0
+          }
+        },
+        "disaster": {
+          "captureUtc": "2026-11-29T14:35:36+00:00",
+          "earlierLedgerArchiveBytes": 45129,
+          "encryptedGameArchiveBytes": 139379,
+          "laterLedgerArchiveBytes": 45129,
+          "restoreCommandMs": 57,
+          "restoreWallMs": 174.75,
+          "rpoSecondsWholeClock": 5,
+          "rtoMsThroughAuthenticatedGet": 380.02,
+          "simulatedLossUtc": "2026-11-29T14:35:41.376985+00:00",
+          "sourceGameBytes": 139264,
+          "survivorLiveRevision": 2,
+          "survivorRecoveredRevision": 1
+        },
+        "evidenceVersion": 1,
+        "expectedOperationalFailures": 3,
+        "harnessSha256": {
+          "drill.py": "be7a387d77cf21d86291ff933185c1a1c54bbbc3de8ccb8b1f7415bfc2d38459",
+          "fixture.php": "cea0101a9f1c917265b95f93ceb813b6da77874c24b3f1c160d89745d020085e",
+          "save-v1.json": "efb80c379b7f9da755b3581b72eed141a89301662f88e574b55bb7f5761825de"
+        },
+        "noninteractiveTerminalDiagnostics": 0,
+        "operationalInvocations": 17,
+        "operations": [
+          {
+            "command": "cleanup",
+            "durationMs": 20,
+            "succeeded": true
+          },
+          {
+            "command": "game",
+            "durationMs": 95,
+            "succeeded": true
+          },
+          {
+            "command": "ledger",
+            "durationMs": 23,
+            "succeeded": true
+          },
+          {
+            "command": "status",
+            "durationMs": 6,
+            "succeeded": true
+          },
+          {
+            "command": "disaster",
+            "succeeded": false
+          },
+          {
+            "command": "game",
+            "succeeded": false
+          },
+          {
+            "command": "game",
+            "durationMs": 57,
+            "succeeded": true
+          },
+          {
+            "command": "ledger",
+            "durationMs": 22,
+            "succeeded": true
+          },
+          {
+            "command": "drain",
+            "durationMs": 8,
+            "succeeded": true
+          },
+          {
+            "command": "rollback",
+            "succeeded": false
+          },
+          {
+            "command": "game",
+            "durationMs": 75,
+            "succeeded": true
+          },
+          {
+            "command": "rollback",
+            "durationMs": 73,
+            "succeeded": true
+          },
+          {
+            "command": "resume",
+            "durationMs": 6,
+            "succeeded": true
+          },
+          {
+            "command": "ledger",
+            "durationMs": 23,
+            "succeeded": true
+          },
+          {
+            "command": "ledger-inspect",
+            "durationMs": 12,
+            "succeeded": true
+          },
+          {
+            "command": "ledger-inspect",
+            "durationMs": 9,
+            "succeeded": true
+          },
+          {
+            "command": "disaster",
+            "durationMs": 57,
+            "succeeded": true
+          }
+        ],
+        "releaseArchiveSha256": "3f51ddf808da4b02311ce311c1a6e4f59c82ff5df3ad025415f7dbe033c8616b",
+        "releaseManifestSha256": "d8fdbc45d20e76d2d9eb0b795762e082a4ee55012c1f539dbf2d126bb47c4180"
+      },
+      "privateFixtureRemovedAndAbsenceChecked": true,
+      "endedUtc": "2026-11-29T14:35:51.179876+00:00"
+    }
+  ],
+  "hostCronAndIndependentMacRecovery": {
+    "startedUtc": "2026-11-29T14:38:05.830288+00:00",
+    "ranFromPinnedSSH": true,
+    "sourceArchiveSha256": "3f51ddf808da4b02311ce311c1a6e4f59c82ff5df3ad025415f7dbe033c8616b",
+    "hostSiblingDisjoint": true,
+    "harnessSha256": {
+      "fixture.php": "cea0101a9f1c917265b95f93ceb813b6da77874c24b3f1c160d89745d020085e",
+      "save-v1.json": "efb80c379b7f9da755b3581b72eed141a89301662f88e574b55bb7f5761825de",
+      "scheduled.py": "9b0f581831eca34d576678756c7ebdd137f4c84bbf02be0547934639b154a268",
+      "witness.php": "24c24e33eb3308d61dffe4ef4cf08873cbfc448cfd6a2d61007aac0cf4351ae0"
+    },
+    "scheduler": {
+      "executedByHostCron": true,
+      "secondsFromInstallToObservedReceipt": 45.72,
+      "backupCommandMs": 77,
+      "ok": true
+    },
+    "cronTagRemoved": true,
+    "crontabBytesEqualOriginal": true,
+    "macRecovery": {
+      "differentPhysicalMachine": true,
+      "independentSyntheticKeys": 2,
+      "encryptedGameCopies": 1,
+      "encryptedLedgerCopies": 2,
+      "oldLedgerRejectedAgainstFrozenWitness": true,
+      "latestLedgerMatchedAllRows": true,
+      "survivorRevision": 1,
+      "bothMarkedAccountsAbsent": true
+    },
+    "hostRecoveryFromMac": {
+      "separatePrivateKeysRoundTripped": 2,
+      "encryptedArchivesRoundTripped": 2,
+      "originalFiveSourceLocationsUnavailable": true,
+      "latestLedgerMatchedFrozenWitnessBeforeActivation": true,
+      "survivingRevision": 1,
+      "latestAcknowledgedRevision": 2,
+      "deletedAccountsExcluded": 2,
+      "receiptPendingUntilRecoveryAccess": true,
+      "oldCookieStatus": 401,
+      "restoredGetStatus": 200,
+      "exactSaveBytes": true,
+      "scheduledCaptureUtc": "2026-11-29T14:39:01+00:00",
+      "simulatedLossUtc": "2026-11-29T14:39:16.918183+00:00",
+      "backupAgeSecondsWholeClock": 15,
+      "millisecondsFromLossThroughEscrowReturnAndAuthenticatedRead": 8880.83
+    },
+    "privateMacEscrowRemovedAndAbsenceChecked": true,
+    "privateHostFixtureRemovedAndAbsenceChecked": true,
+    "endedUtc": "2026-11-29T14:39:38.416085+00:00"
+  },
+  "productionInputsStillOpen": [
+    "Actual hosting/manual copy coverage and longest retention or documented handling of unbounded copies",
+    "Operationally owned recurring schedule, missed-job monitoring and escrow with deletion-marker continuity through the most recent intent at activation",
+    "Real-provider and publicly served recovery smoke belong to their separate release checks"
+  ]
+}

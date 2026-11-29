@@ -7,7 +7,31 @@ Contracts: [research R04–R05](../../../specs/001-physical-layer-underworld/res
 [API](../../../specs/001-physical-layer-underworld/contracts/game-api.openapi.yaml),
 [delivery](../../../specs/001-physical-layer-underworld/contracts/delivery.md).
 
-## Result and observed access
+## November 29 console observations
+
+The active Google project identifier privately matched the game's production
+registration. Its Web application showed the expected production callback, External
+audience and Testing status. The Data Access view showed no rows for non-sensitive
+scopes. The requested online identity scopes still require confirmation from
+the production settings and actual grant. The project also contains another
+client. Google documents an exception for sign-in using basic identity scopes
+in Testing. The registration check therefore does not require changing shared
+project publishing status. A separate active staging project now exists.
+[Google production readiness](https://developers.google.com/identity/protocols/oauth2/production-readiness/overview)
+
+The official GitHub OAuth app form showed the exact production callback with
+wildcard matching and device flow disabled. The edit form ended after the device
+flow control. GitHub locates existing applications' expiry option in the
+Optional features sidebar. Its actual setting remains unverified. The game
+requests no GitHub scope and discards provider tokens after identification.
+[GitHub OAuth application features](https://docs.github.com/en/apps/oauth-apps/maintaining-oauth-apps/activating-optional-features-for-oauth-apps)
+
+The protected GoDaddy stage has both test callback URLs. A verified HTTPS
+guest session and two synthetic saved slots establish service availability.
+Real-provider consent, account adoption and a second-device return have their
+own execution record. [Two-device evidence](real-providers.md)
+
+## November 25 result and observed access
 
 **Partial, updated after owner follow-up:** both OAuth pairs are now stored
 privately. The owner explicitly confirmed dedicated Network Quest **production**

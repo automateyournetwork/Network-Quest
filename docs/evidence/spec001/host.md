@@ -19,6 +19,23 @@ verified. Allocation was 107,374,182,400 bytes, with 6,432,960,512 used and
 package integrity. Hosting CPU/process/I/O ceilings and the coverage and maximum
 retention of provider and manual backups remain separate operational questions.
 
+The owner's GoDaddy Products page identifies the hosting product as Web Hosting
+Economy. Published Economy limits are one CPU core, 512 MB memory, 20 entry
+processes and 35 processes. The published 10,240 KB/s I/O limit applies to
+purchases after May 2021. The observed 100 GiB account allocation differs from
+the current published 25 GB plan figure. The account's resource view is still
+needed to establish applicable adjustments. [GoDaddy resource limits](https://www.godaddy.com/en/help/resource-limits-12001)
+
+GoDaddy describes a one-day default and optional 7-, 14- or 30-day plans. The
+product name alone does not identify the account's active backup option,
+oldest available restore point or the inclusion of the game's private files.
+Opening Manage from the signed-in product list required fresh GoDaddy sign-in.
+The game itself passed a scheduled encrypted backup and a restore from keys and
+archives held separately on the Mac. The scheduled capture was 15 seconds old
+at simulated loss and an authenticated read returned its exact save after
+8.88 seconds. Actual provider and manual retention still govern the deletion
+disclosure. [Account recovery drill](host-recovery.md) · [GoDaddy backup options](https://www.godaddy.com/en-ca/help/upgrade-daily-backups-on-web-hosting-cpanel-42579)
+
 ## Prior result — loops 016 and 019
 
 **SSH and web execution now work.** The earlier disabled-shell attempts below
