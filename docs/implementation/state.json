@@ -220,8 +220,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "0f1032b787cf6003487f8bd488b0833b19d1cc1d",
-    "scope": "Ordinary Safari restored the Google account independently. Native Google and GitHub idle trials are armed separately, with neither result counted before observation.",
+    "lastPushedCommit": "a0c092dcddfe30a4f40772afb66d0b0114114869",
+    "scope": "The owner notification is pending until all 168 private preproduction tasks pass. The two public tasks remain expressly held.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -692,15 +692,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T13:19:10.319090-05:00",
+    "asOfToronto": "2026-11-29T14:54:15.226797-05:00",
     "acceptedTasks": 164,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
     "activeWorkerLoops": 2,
-    "hoursSinceRunStart": 95.831,
-    "approximateActiveHoursWithOverlapsRemoved": 29.924,
-    "recordedTokensIncludingCachedInput": 3110369010,
+    "hoursSinceRunStart": 97.416,
+    "approximateActiveHoursWithOverlapsRemoved": 31.513,
+    "recordedTokensIncludingCachedInput": 3161900766,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -721,12 +721,17 @@
     "currentStagingRevision": "863e570b52831024d387972d7c152672832b090d",
     "logout": "Both canceled dirty logouts preserved the local note. Both confirmed logouts returned to Guest. Genuine same-provider returns restored only the acknowledged revision-4 marker.",
     "githubIdleTrial": {
-      "status": "in progress",
+      "status": "waiting for the Mac to unlock after its scheduled control stopped before Save",
       "lastActionUTC": "2026-11-29T17:49:47.951Z",
       "earliestConservativeRetryUTC": "2026-11-29T19:49:58Z",
       "startingCondition": "Confirmed H-kit at revision 4 in the Workshop, local H-kit-2 edit unsaved, autosave off. Same regular Chrome profile remains idle.",
       "evidenceLimitation": "The native Network row count did not establish a full request baseline. Real expiry and recovery must still be observed.",
-      "custody": "Exclusive continuation transferred to the coordinator and original loop 186. One detached, hash-pinned, one-shot retry is armed for the original regular-browser game tab."
+      "custody": "Coordinator and original worker 186 own one recovery of the first native Save. Verify the original pinned browser document after unlock, then use the existing marker and provider checks.",
+      "scheduledDispatchUTC": "2026-11-29T19:49:58.016939Z",
+      "scheduledReturnUTC": "2026-11-29T19:49:58.549566Z",
+      "nativeSaveClaimExists": false,
+      "expiryResponseObserved": false,
+      "screenLockFinding": "The Mac was locked. The original native operator saw no accessible windows for the still-running browser. The evidence leaves the original game document unconfirmed."
     },
     "independentGoogle": "The controlled browser was refused. An owner-managed ordinary Safari sign-in then succeeded. The original game restored Google\u2019s revision-4 G-lift slot from its independently authenticated session.",
     "googleIdleTrial": {

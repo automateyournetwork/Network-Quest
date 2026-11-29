@@ -568,7 +568,7 @@
         "provider": "github",
         "case": "Genuine two-hour idle in the regular profile",
         "source": "Coordinator in the designated native Chrome profile",
-        "status": "IN PROGRESS",
+        "status": "BLOCKED at scheduled check · coordinator recovery pending",
         "anchorUTC": "2026-11-29T17:49:47.951Z",
         "earliestConservativeRetryUTC": "2026-11-29T19:49:57.951Z",
         "sameDeviceRegularProfile": true,
@@ -595,6 +595,32 @@
           "waitHasNoBrowserOrServiceTraffic": true,
           "followsTheOriginalGameTab": true,
           "approvalScope": "A single ordinary Save action after the deadline. Same-provider return is a subsequent coordinator action."
+        },
+        "scheduledAttempt": {
+          "dispatchedUTC": "2026-11-29T19:49:58.016939+00:00",
+          "returnedUTC": "2026-11-29T19:49:58.549566+00:00",
+          "elapsedSecondsFromAnchorToDispatch": 7210.066,
+          "runnerExitCode": 1,
+          "nativeSaveClaimPresent": false,
+          "nativeSaveAttemptRecorded": false,
+          "expiredSessionResponseObserved": false,
+          "result": "The guarded operator runner exited before claiming the normal Save. The exact failed precondition was unavailable in the redacted record. The elapsed wait alone does not establish session expiry.",
+          "subsequentCoordinatorDiagnosis": {
+            "source": "Coordinator’s passive native bridge check",
+            "reportedGuard": "Test tab closed",
+            "failedCheck": "Sealed original active-tab identity",
+            "pinnedBrowserProcessStillAlive": true,
+            "windowsVisibleToBridge": 0,
+            "physicalClosureEstablished": false,
+            "macScreenLocked": true,
+            "visibleSideEffect": "The native bridge could not expose the sealed game window while the desktop was locked."
+          }
+        },
+        "authorizedRecovery": {
+          "status": "waiting for the owner to unlock",
+          "utcArmed": "2026-11-29T19:56:01Z",
+          "actualSaveClaimAbsentAtArming": true,
+          "actionScope": "One first normal Save on the original sealed in-memory Workshop tab only after the console unlocks and its native guards pass."
         }
       },
       {
