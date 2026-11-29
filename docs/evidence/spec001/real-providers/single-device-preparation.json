@@ -55,5 +55,85 @@
       "gameSaveWrites": 0,
       "accountDeletions": 0
     }
-  ]
+  ],
+  "isolatedGoogleChallengeReadiness": {
+    "profile": "A",
+    "mode": "Muted branded Chrome in background on the same Mac",
+    "attempts": [
+      {
+        "startedUTC": "2026-11-29T17:17:11.824Z",
+        "endedUTC": "2026-11-29T17:17:44.986Z",
+        "sourceRevision": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+        "brandedChrome": "158.0.8127.38",
+        "gameStartHTTP": [
+          200
+        ],
+        "officialTopLevelNavigationHTTP": [],
+        "officialSignedOutIdentifierVisible": false,
+        "result": "Navigation timed out before a provider page was observed",
+        "closedAfterCheck": true,
+        "gameSaveWrites": 0,
+        "operatorInteraction": false
+      },
+      {
+        "startedUTC": "2026-11-29T17:18:04.064Z",
+        "endedUTC": "2026-11-29T17:18:37.116Z",
+        "sourceRevision": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+        "brandedChrome": "158.0.8127.38",
+        "gameStartHTTP": [
+          200
+        ],
+        "officialTopLevelNavigationHTTP": [],
+        "officialSignedOutIdentifierVisible": false,
+        "result": "Navigation timed out before a provider page was observed",
+        "closedAfterCheck": true,
+        "gameSaveWrites": 0,
+        "operatorInteraction": false
+      },
+      {
+        "startedUTC": "2026-11-29T17:19:37.209Z",
+        "endedUTC": "2026-11-29T17:19:41.541Z",
+        "sourceRevision": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
+        "brandedChrome": "158.0.8127.38",
+        "gameStartHTTP": [
+          200
+        ],
+        "officialTopLevelNavigationHTTP": [
+          302,
+          200
+        ],
+        "officialSignedOutIdentifierVisible": true,
+        "result": "Signed-out form reached",
+        "closedAfterCheck": true,
+        "gameSaveWrites": 0,
+        "operatorInteraction": false
+      }
+    ],
+    "purpose": "Verifies the route to the real signed-out operator prompt. The handoff starts a fresh ordinary transaction in the same independent test profile. Account choice, consent and authentication remain for the operator.",
+    "matrixPassesAdded": 0
+  },
+  "isolatedGitHubChallengeReadiness": {
+    "profile": "B",
+    "mode": "Muted branded Chrome in background on the same Mac",
+    "attempt": {
+      "startedUTC": "2026-11-29T17:41:45.203Z",
+      "endedUTC": "2026-11-29T17:41:49.948Z",
+      "sourceRevision": "863e570b52831024d387972d7c152672832b090d",
+      "brandedChrome": "158.0.8127.38",
+      "startStatus": 200,
+      "expectedProviderOrigin": true,
+      "startSpecifiedExactGameCallback": true,
+      "officialNavigationHTTP": [
+        302,
+        200
+      ],
+      "officialSignedOutIdentifierVisible": true,
+      "formUTC": "2026-11-29T17:41:49.734Z",
+      "testerInteraction": false,
+      "providerCallbacks": 0,
+      "gameSaveWrites": 0,
+      "dedicatedProcessExitVerified": true
+    },
+    "matrixPassesAdded": 0
+  }
 }

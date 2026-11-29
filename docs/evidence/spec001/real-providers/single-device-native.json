@@ -94,6 +94,101 @@
       "slotCount": 1,
       "revision": 1,
       "samePinnedFirstRevisionAndSnapshot": true
+    },
+    "firstPairedSlots": {
+      "firstMatchingSlotsUTC": "2026-11-29T17:24:43.064919+00:00",
+      "requestedCheckpointUTC": "2026-11-29T17:24:58.378304+00:00",
+      "readOnly": true,
+      "accountsDistinct": true,
+      "payloadsDistinct": true,
+      "providers": {
+        "google": {
+          "accountCount": 1,
+          "slotCount": 1,
+          "revision": 1,
+          "onlyRunCreatedAccount": true,
+          "expectedMarker": true,
+          "expectedRoomAndKitClue": true,
+          "oppositeMarkerAbsent": true,
+          "committedFirstRevisionDuringRun": true,
+          "samePinnedFirstRevisionAndSnapshot": true,
+          "runCreatedAccountAndSlotMatch": true,
+          "ambiguousOrReplaced": false
+        },
+        "github": {
+          "accountCount": 1,
+          "slotCount": 1,
+          "revision": 1,
+          "onlyRunCreatedAccount": true,
+          "expectedMarker": true,
+          "expectedRoomAndKitClue": true,
+          "oppositeMarkerAbsent": true,
+          "committedFirstRevisionDuringRun": true,
+          "samePinnedFirstRevisionAndSnapshot": true,
+          "runCreatedAccountAndSlotMatch": true,
+          "ambiguousOrReplaced": false
+        }
+      }
+    },
+    "githubWinnerAndStaleReview": {
+      "firstCorroboratingChainUTC": "2026-11-29T17:28:29Z",
+      "corroboratingChainAfterStaleUTC": "2026-11-29T17:29:25Z",
+      "sameRunCreatedAccount": true,
+      "firstThroughWinningWriteReceiptsContiguous": true,
+      "expectedRoomMarkerKitAndClue": true,
+      "afterStaleCheckpointUTC": "2026-11-29T17:29:23.119047+00:00",
+      "afterStaleGitHubRevision": 2,
+      "afterStaleGoogleRevision": 1,
+      "afterStaleGoogleFirstSlotUnchanged": true
+    },
+    "githubReplacement": {
+      "readOnly": true,
+      "utc": "2026-11-29T17:30:38.831492+00:00",
+      "githubRevision": 3,
+      "githubSlotCount": 1,
+      "googleRevision": 1,
+      "googleFirstSnapshotUnchanged": true,
+      "pinnedReceiptUTC": "2026-11-29T17:31:11Z",
+      "sameRunCreatedAccount": true,
+      "continuousWriteReceipts": true,
+      "matchingReplacementRoomMarkerKitAndClue": true
+    },
+    "githubOriginalMarkerSavedAgain": {
+      "pinUTC": "2026-11-29T17:32:08Z",
+      "revision": 4,
+      "sameRunCreatedAccount": true,
+      "marker": "H-kit",
+      "fixture": "Workshop, inspection kit and Photon clue",
+      "allFourWritesContiguous": true,
+      "googleOriginalSlotUnchanged": true
+    },
+    "googleReturnAfterGitHubLogout": {
+      "utc": "2026-11-29T17:34:32.531364+00:00",
+      "readOnly": true,
+      "googleRevision": 1,
+      "googleFirstSnapshotUnchanged": true,
+      "separateGitHubRevision": 4,
+      "separateGameAccounts": true
+    },
+    "googleWinnerAndStaleReview": {
+      "winnerPinnedUTC": "2026-11-29T17:37:34Z",
+      "sameRunCreatedAccount": true,
+      "twoSequentialWriteReceipts": true,
+      "expectedWinnerRoomMarkerKitAndClue": true,
+      "afterStaleUTC": "2026-11-29T17:39:03.588669+00:00",
+      "googleRevision": 2,
+      "githubRevision": 4,
+      "oneSlotForEachProvider": true
+    },
+    "googleReplacementAndOriginalMarker": {
+      "replacementPinUTC": "2026-11-29T17:39:36Z",
+      "replacementRevision": 3,
+      "originalMarkerRestoredPinUTC": "2026-11-29T17:40:45Z",
+      "originalMarkerRestoredRevision": 4,
+      "sameRunCreatedAccountAndContiguousRevisions": true,
+      "knownMarkerRoomKitAndClueMatched": true,
+      "githubRevisionAtEnd": 4,
+      "oneSlotForEachProvider": true
     }
   },
   "diagnosisOfInitialGrantAttempts": {
@@ -151,9 +246,251 @@
         "restored": false,
         "fullBrowserQuit": false,
         "disposition": "FAIL · fresh-tab Continue. Full-quit return untested."
+      },
+      {
+        "dateUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Canceled logout",
+        "actionsObserved": [
+          "Settings",
+          "Log out",
+          "Cancel"
+        ],
+        "originalGameMenuStillRecognizedGoogle": true,
+        "implicitSaveWrites": 0,
+        "disposition": "Partial · cancellation preserved the session. Confirmed logout and later same-provider return are tracked separately."
+      },
+      {
+        "dateUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Confirmed logout",
+        "source": "Coordinator using the designated normal Chrome game session",
+        "explicitInGameLogoutConfirmed": true,
+        "resultingGameIdentity": "guest",
+        "sameProviderRestorationObservedAtThisCheckpoint": false,
+        "disposition": "Partial · same-provider restoration of the acknowledged slot remains open."
       }
     ],
     "releaseRevision": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
     "verifiedProtectedArchiveSHA256": "47a8c9d2a2ec8a2ddfc7c73bf6ba11bcf801b7f59306fdf9a0f8dd9ec3e3306b"
+  },
+  "stageAfterTransportRule": {
+    "protectedArchiveBeforeFrontControllerRuleSHA256": "47a8c9d2a2ec8a2ddfc7c73bf6ba11bcf801b7f59306fdf9a0f8dd9ec3e3306b",
+    "stagingGameRuleSHA256": "0f0bfeb60878091bf71d15c17a74a06f3403df3b0afe87fe9df0d372c510a760",
+    "stageRuleActivatedUTC": "2026-11-29T17:18:40Z",
+    "source": "T167 protected staging chronology",
+    "nativeTrials": [
+      {
+        "provider": "github",
+        "attempt": 2,
+        "case": "First adoption and acknowledged save",
+        "source": "Coordinator in designated normal Chrome session and T167 read-only controlled store",
+        "dayUTC": "2026-11-29",
+        "nativeAcknowledgementUTC": "2026-11-29T17:24:38Z",
+        "normalProviderAuthorizationReturned": true,
+        "freshChooserInteractionOnRetry": "No observation recorded",
+        "additionalConsentDecisionOnRetry": false,
+        "nativeSessionRecognizedGitHub": true,
+        "emptySlotAndExplicitAdoptionObserved": true,
+        "firstSaveAcknowledged": true,
+        "room": "spec001:R02",
+        "marker": "H-kit",
+        "inspectionKitPresent": true,
+        "photonCluePresentInCorroboratingSnapshot": true,
+        "expectedRev": 1,
+        "requestedScopes": [],
+        "acceptedGrantScopeInference": "Protected start requested empty scope. Successful game authentication traversed the deployed GitHub adapter, which checks the returned granted scope equals the empty string before obtaining the identity.",
+        "previousFailedAttemptRetained": true
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Fresh-tab Continue after first adoption",
+        "source": "Coordinator in the same running normal Chrome and T167 controlled-store comparison",
+        "titleIdentifiedGitHub": true,
+        "continueRestoredAdventure": true,
+        "room": "spec001:R02",
+        "notebookMarkerRead": "H-kit",
+        "inspectionKitReadFromInventory": true,
+        "loadedSaveTimestampShownUTC": "2026-11-29T17:24:38Z",
+        "photonClueInSamePinnedHostSlot": true,
+        "readOnlyHostMatchUTC": "2026-11-29T17:24:43.064919+00:00",
+        "fullBrowserQuit": false,
+        "newProviderLoginOnReturn": false,
+        "disposition": "Partial · restored the confirmed GitHub slot in a fresh tab. Full quit and fresh same-provider return still open."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Stale replacement and explicit load",
+        "source": "Coordinator using two ordinary game tabs in one authenticated Chrome session. T167 read-only checks corroborate each committed winner.",
+        "independentBrowserSessions": false,
+        "independentTabAdventures": true,
+        "initialReviewRevision": 1,
+        "canceledDifferentAdventureReplacement": true,
+        "cancelPreservedUnsavedMarker": "H-replace",
+        "otherTabAcknowledgedAtUTC": "2026-11-29T17:28:06Z",
+        "otherTabWinner": {
+          "revision": 2,
+          "marker": "H-kit-2",
+          "room": "spec001:R02",
+          "inspectionKit": true,
+          "photonClue": true
+        },
+        "staleReviewConfirmationDisplayed": "The server save changed",
+        "conflictDisplayedCurrentRevision": 2,
+        "keepPlayingRetainedLocalMarker": "H-replace",
+        "explicitLoadAndDiscardChosen": true,
+        "restoredWinnerOnScreen": {
+          "room": "spec001:R02",
+          "marker": "H-kit-2",
+          "source": "Coordinator after explicit load and discard"
+        },
+        "disposition": "PASS · stale confirmation exposed the newer save, kept the losing marker and explicitly restored the winning revision."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Explicit replacement with a different adventure",
+        "source": "Designated normal Chrome, two independent tab adventures within one shared session",
+        "earlierCanceledReplaceKeptAdventure": true,
+        "earlierExplicitLoadRestoredWinningSave": true,
+        "newReviewObservedRevision": 2,
+        "newConfirmation": "Replace With This Adventure → Confirm replacement",
+        "timeAcknowledgedUTC": "2026-11-29T17:30:16Z",
+        "replacement": {
+          "room": "spec001:R01",
+          "marker": "H-replace",
+          "inspectionKit": false,
+          "photonClue": false
+        },
+        "observedCommittedRevision": 3,
+        "reloadThisReplacementFromAnotherTab": {
+          "previousNote": "H-kit-2",
+          "usedRestoreSave": true,
+          "reviewedProvider": "github",
+          "reviewedRevision": 3,
+          "reviewedRoom": "spec001:R01",
+          "reviewedSavedTimeUTC": "2026-11-29T17:30:16Z",
+          "explicitDiscardAndLoad": true,
+          "arrivedRoom": "spec001:R01",
+          "observedNotebookMarker": "H-replace"
+        },
+        "disposition": "PASS · canceled review and explicit load verified, replacement committed and read back in the other tab."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Canceled and confirmed logout",
+        "source": "Coordinator in the designated normal Chrome game session",
+        "beforeLogoutSlot": {
+          "revision": 4,
+          "room": "spec001:R02",
+          "marker": "H-kit"
+        },
+        "cancelLeftSameProviderIdentity": true,
+        "deliberateLogoutReturnedGuest": true,
+        "returnedToTitle": true,
+        "implicitSaveWrites": 0,
+        "unsavedMarkerAtCancel": "not supplied in this observation",
+        "subsequentSameProviderReturn": "pending",
+        "disposition": "Partial · real cancel and confirm observed, same-provider restore pending."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Profile A switch from GitHub to an existing Google slot",
+        "browser": "Regular Chrome, same device and original browser profile",
+        "source": "Coordinator native return and T167 read-only protected store",
+        "priorSession": "Confirmed GitHub logout returned Guest/title",
+        "officialCompletionHeading": "Sign-in completed",
+        "returnedGameProvider": "google",
+        "slotReview": {
+          "revision": 1,
+          "room": "spec001:R01",
+          "savedAtUTC": "2026-11-29T17:09:02Z"
+        },
+        "actions": [
+          "Load Existing Save",
+          "Discard current progress and load"
+        ],
+        "roomObserved": "spec001:R01",
+        "exactNotebookMarker": "G-lift",
+        "inventoryInspectedAndEmpty": true,
+        "oppositeWorkshopMarkerOrKitPresent": false,
+        "photonClueAbsentInPinnedGoogleSnapshot": true,
+        "secondIndependentSessionUsed": false,
+        "disposition": "PASS · profile A switched to Google and restored only its existing save."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Fresh-tab Continue after correcting transport validators",
+        "source": "Coordinator in designated normal Chrome",
+        "freshAuthenticatedTitleTab": true,
+        "titleContinueRestored": true,
+        "room": "spec001:R01",
+        "notebookMarker": "G-lift",
+        "loadedSaveTimestampShownUTC": "2026-11-29T17:09:02Z",
+        "fullBrowserQuit": false,
+        "disposition": "Partial · the fresh-tab Continue failure on the earlier package is repaired. Full-quit return is pending."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Stale replacement and explicit load",
+        "source": "Coordinator in two tabs of regular Chrome plus the T167 read-only protected store",
+        "independentBrowserSessions": false,
+        "staleReviewRevision": 1,
+        "winnerAcknowledgedUTC": "2026-11-29T17:37:11Z",
+        "winner": {
+          "revision": 2,
+          "room": "spec001:R01",
+          "marker": "G-lift-2",
+          "inspectionKit": false,
+          "photonClue": false
+        },
+        "realStaleConfirmation": "The server save changed",
+        "reportedCurrentRevision": 2,
+        "keepPlayingRetainedLocalMarker": "G-replace",
+        "explicitLoadAndDiscardRestoredWinningMarker": "G-lift-2",
+        "disposition": "PASS · conflict refused the stale confirmation, preserved the local marker and restored the winning save."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Explicit replacement with different adventure and original marker return",
+        "source": "Coordinator in regular Chrome and T167 controlled store",
+        "consentedReviewedReplacementAtRevision": 2,
+        "firstReplacementCommittedRevision": 3,
+        "otherTabReadback": {
+          "reviewedRevision": 3,
+          "reviewedRoom": "spec001:R01",
+          "explicitDiscardAndLoad": true,
+          "room": "spec001:R01",
+          "notebookMarker": "G-replace"
+        },
+        "originalMarkerRestoredUsingNewReview": {
+          "reviewedRevision": 3,
+          "acknowledgementUTC": "2026-11-29T17:40:16Z",
+          "marker": "G-lift",
+          "committedRevision": 4
+        },
+        "initialCancelKeptDifferentAdventure": {
+          "source": "Coordinator in the native browser before the winning save",
+          "tabRoom": "spec001:R01",
+          "reviewedRevision": 1,
+          "selectedReplaceWithThisAdventure": true,
+          "nextAction": "Cancel",
+          "writesAfterCancel": 0,
+          "notebookReopenedAndRead": "G-replace"
+        },
+        "disposition": "PASS · deliberate cancellation kept the different adventure, explicit load and replacement completed and another tab read its exact marker."
+      }
+    ],
+    "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
+    "sourceRevisionAtGitHubTrials": "863e570b52831024d387972d7c152672832b090d",
+    "finalManifestActiveUTC": "2026-11-29T17:22:52Z",
+    "verifiedFinalProtectedPackageSHA256": "eeec6918a1d2fd27f7140760ee4fb56987af96cbca38c92cb56eb26932c0d79c"
   }
 }
