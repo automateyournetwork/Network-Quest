@@ -2,7 +2,7 @@
 
 **November 29, 2026 · 163 of 170 tasks accepted. All live website release is on hold.** The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. G0/G1 and the recovery policy passed. Remaining preproduction checks concern single-device provider consent, saves, account isolation, conflict handling and reauthentication. Cross-device restore is owner-assumed for each provider. [Owner direction](owner-direction-preproduction-2026-11-29.md) · [Gate ledger](gates.md) · [Provider execution](real-providers.md#execution-record)
 
-The protected sign-in correction at source `5a985a2` produced two identical 67,784,482-byte archives. The independent extraction verified all 39,164 checksums. Every client and media file matches the previously tested distribution. The package changes the two authentication modules, the private API contract and the release manifest. All 941 service tests and 20,046 assertions passed. Muted Chromium opened a new adventure from the built archive. The first Google grant and revision-1 save succeeded on the protected service. The return journey is under investigation. [Archive verification](provider-correction-package.json) · [Operator observations](real-providers.md#execution-record)
+The protected sign-in correction at source `5a985a2` produced two identical 67,784,482-byte archives. The independent extraction verified all 39,164 checksums. Every client and media file matches the previously tested distribution. The package changes the two authentication modules, the private API contract and the release manifest. All 941 service tests and 20,046 assertions passed. Muted Chromium opened a new adventure from the built archive. The first Google grant and revision-1 save succeeded on the protected service. The return journey exposed a compressed HTTP revision tag. The follow-up rule at `863e570` retained the exact tag under four encodings and preserved conditional save and conflict behavior in isolated hosted checks. [Archive verification](provider-correction-package.json) · [Operator observations](real-providers.md#execution-record)
 
 The owner-reviewed gameplay distribution passed all 32 native browser/viewport journeys and 198 registered browser cases. Comparison with the new production output found 438 of 442 files identical, including all 424 media files. After resolving the two fingerprinted chunk names, the only difference in compiled game code is the backup-policy status and its two text fields. All 198 registered browser cases passed on the revised game in 15.7 minutes with browser audio muted. The 11 account Settings cases passed, including keyboard focus, 390-pixel reflow at 200% text and accessibility checks. The PHP run passed 926 tests and 19,918 assertions. The domain run passed 4,420 runnable cases with 360 marked TODO. [Package comparison](recovery-policy-package.json) · [Original native receipts](browser-matrix.md)
 
@@ -12,24 +12,24 @@ Independent builds of the new package produced identical archives. A fresh extra
 
 | Identity | Value |
 | --- | --- |
-| Candidate archive | `network-quest-spec001-1.0.0-5a985a2fbb3f-4e185b2e572c.tar.gz` · 67,784,482 bytes |
-| Archive SHA-256 | `6d224967b21f1e711be0ee4b023877a33934f8a6b8856cab743affa7212b8996` |
-| Nested `release.json` SHA-256 | `7c1f17e6b56b2246c4d41963a7954ad7666ff38d7c20b25cc8e17dbbff837c4d` |
-| Game and PHP input | `5a985a2fbb3f5521054541c620fec5783f6e52b1`. [Public game/service tree](https://github.com/automateyournetwork/Network-Quest/tree/5a985a2fbb3f5521054541c620fec5783f6e52b1) |
-| Packaging recipe | `5a985a2fbb3f5521054541c620fec5783f6e52b1`. Six recipe files produce recipe SHA-256 `ef92d8ebb404a19ebbb30bfca7001a86e5be7f513a68d3251c5d84d4848c4cad`. [Public recipe](https://github.com/automateyournetwork/Network-Quest/tree/5a985a2fbb3f5521054541c620fec5783f6e52b1) |
+| Candidate archive | `network-quest-spec001-1.0.0-863e570b5283-75267fbbb816.tar.gz` · 67,784,542 bytes |
+| Archive SHA-256 | `e3d8809a330d7d6b9e3c1b01bdb0dc718375217c4b34864be21951ec22e17de8` |
+| Nested `release.json` SHA-256 | `4e7281f53b5feaaa8ad7e071e4461a4ac0d4465a6a61896ed0df8db4c727bf52` |
+| Game and PHP input | `863e570b52831024d387972d7c152672832b090d`. [Public game/service tree](https://github.com/automateyournetwork/Network-Quest/tree/863e570b52831024d387972d7c152672832b090d) |
+| Packaging recipe | `863e570b52831024d387972d7c152672832b090d`. Six recipe files produce recipe SHA-256 `fa858d47cad9f5875230a147e6e9c1c771191b502c6b2d2b5867663ca1559839`. [Public recipe](https://github.com/automateyournetwork/Network-Quest/tree/863e570b52831024d387972d7c152672832b090d) |
 | Editable media revision | `33db08b7ba26cdcbcac5460229f8cf484c7db5e8`. Source index SHA-256 `b1db19b13f2c05dec4ae13e01d5736de2d2b7acfb3c0badaf3f816569f2245c6`. [Public source tree](https://github.com/automateyournetwork/Network-Quest/tree/33db08b7ba26cdcbcac5460229f8cf484c7db5e8) |
 | Client distribution | 442 files, 72,390,873 bytes, component-sorted digest `a4eea7ad644941dd3a36bab6c8bda7534776732d59871b8d10a764abe811f6ba`. [Build comparison](recovery-policy-package.json) |
 | Service compatibility | Nested `api/v1`, contract 1.0.0. Save schema 1 reads content 0.9.1 and 1.0.0 and writes 1.0.0. Game DB schema 2 supports installation or migration from 0/1. Independent deletion ledger schema 1. |
 
-From a clean clone of the public repository, use the pinned Node, npm, PHP and Composer tools. The recipe revision selects the packager. The separate `--ref` selects the game and PHP input. Run these commands in the new clone. The archive and its sidecar are also held together in the local operator workspace under `.local/nov29-github/identity-package-a/`. [Runtime setup](../../../README.md#build-and-play-from-a-public-checkout) · [Package guide](../../../release/INTEGRATION.md)
+From a clean clone of the public repository, use the pinned Node, npm, PHP and Composer tools. The recipe revision selects the packager. The separate `--ref` selects the game and PHP input. Run these commands in the new clone. The archive and its sidecar are also held together in the local operator workspace under `.local/nov29-github/etag-package-a/`. [Runtime setup](../../../README.md#build-and-play-from-a-public-checkout) · [Package guide](../../../release/INTEGRATION.md)
 
 ```sh
-git checkout --detach 5a985a2fbb3f5521054541c620fec5783f6e52b1
+git checkout --detach 863e570b52831024d387972d7c152672832b090d
 npm ci
-npm run package:release -- --ref 5a985a2fbb3f5521054541c620fec5783f6e52b1 --out .local/releases
+npm run package:release -- --ref 863e570b52831024d387972d7c152672832b090d --out .local/releases
 cd .local/releases
-archive='network-quest-spec001-1.0.0-5a985a2fbb3f-4e185b2e572c.tar.gz'
-printf '%s  %s\n' '6d224967b21f1e711be0ee4b023877a33934f8a6b8856cab743affa7212b8996' "$archive" | shasum -a 256 -c -
+archive='network-quest-spec001-1.0.0-863e570b5283-75267fbbb816.tar.gz'
+printf '%s  %s\n' 'e3d8809a330d7d6b9e3c1b01bdb0dc718375217c4b34864be21951ec22e17de8' "$archive" | shasum -a 256 -c -
 shasum -a 256 -c "$archive.sha256"
 inspection_dir="$(mktemp -d)"
 tar -xzf "$archive" -C "$inspection_dir"

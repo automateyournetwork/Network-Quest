@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `5a985a2fbb3f5521054541c620fec5783f6e52b1`. The reviewed Google and GitHub callback and transport fixes passed 941 service tests. The protected-stage Google session saved its own first slot at revision 1.
+Latest reviewed GitHub checkpoint: `863e570b52831024d387972d7c152672832b090d`. The game-only API rule preserved exact revision tags in four negotiated reads, a conditional save, a stale conflict and a preference update on protected LiteSpeed staging.
 <!-- end current public checkpoint -->
 
 **188 loops started; 163/170 tasks accepted; no production activation.** Twelve loops remain available. Sixteen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision and the recovery policy. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -50,11 +50,13 @@ The November 29 owner decision accepts the two cross-device restore outcomes as 
 
 The revised protected stage accepted a fresh guest and kept an existing guest interactive across the atomic exchange. Both release archives passed every checksum on the private host. The configured stage uses the reviewed retention policy and preserved its session, game database and external deletion ledger. The production site, live assets and arcade listing remained untouched. [Staging evidence](../evidence/spec001/staging.md)
 
-At 12:14 Toronto time on November 29, the run had used 94.76 elapsed hours and about 28.86 active hours after merging overlapping intervals. Recorded usage was 2,959,868,250 tokens including cached input. Two worker assignments were active. [Usage snapshot](state.json)
+At 12:24 Toronto time on November 29, the run had used 94.91 elapsed hours and about 29.01 active hours after merging overlapping intervals. Recorded usage was 2,992,714,597 tokens including cached input. Two worker assignments were active. [Usage snapshot](state.json)
 
 The owner designated the existing Mac Google and GitHub identities for the protected single-device run. The real-provider staging database held zero accounts and zero slots at 16:40:47 UTC before the operator's first sign-in. Only new disposable game data from this run may be overwritten or deleted. The operator uses the normal browser controls. Worker 186 records UI outcomes and worker 184 corroborates first-party persistence without copying sessions. The private readiness target is 168 of 168 preproduction tasks. T169 and the public-only T170 work stay held.
 
 Both designated providers returned a grant to the registered protected callback. The original query parser rejected the issuer field before either exchange. An independent hosted check found that the production HTTP handler also rejected its protocol settings before sending a request. The 16:53:11 UTC checkpoint still held zero accounts and slots for both. Loop 188 corrected both defects and passed 941 service tests. The protected stage then authenticated Google and saved the expected Arrival Lift adventure at revision 1. The first receipt and read-only slot check match the run’s empty baseline. [Provider record](../evidence/spec001/real-providers.md)
+
+Google’s first Continue exposed a host-compressed revision tag. The game API now preserves the tag across normal encodings, conditional writes and preference updates. The 863e570 protected package passed all 39,164 checksums on the host. The normal provider return and remaining cases are in progress. [Staging verification](../evidence/spec001/staging.md) · [Candidate packages](../evidence/spec001/provider-correction-package.json)
 
 ### Earlier implementation checkpoints
 

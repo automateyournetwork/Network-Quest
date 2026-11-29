@@ -38,5 +38,43 @@
     "tests": 941,
     "assertions": 20046
   },
-  "clientEvidence": "Exact client byte match to the recovery policy candidate, which passed all 198 browser cases."
+  "clientEvidence": "Exact client byte match to the recovery policy candidate, which passed all 198 browser cases.",
+  "gameApiCompressionCorrection": {
+    "source": "863e570b52831024d387972d7c152672832b090d",
+    "previousSource": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
+    "archiveSHA256": "e3d8809a330d7d6b9e3c1b01bdb0dc718375217c4b34864be21951ec22e17de8",
+    "archiveBytes": 67784542,
+    "releaseVersion": "spec001-1.0.0-863e570b5283-75267fbbb816",
+    "payloadChecksums": 39164,
+    "independentBuildsIdentical": true,
+    "clientSHA256": "a4eea7ad644941dd3a36bab6c8bda7534776732d59871b8d10a764abe811f6ba",
+    "changedPayloads": [
+      "public/arcade/play/network-quest/.htaccess",
+      "public/arcade/play/network-quest/release.json"
+    ],
+    "identicalPrivateFiles": 38708,
+    "mediaFilesIdentical": 424,
+    "protectedStageArchiveSHA256": "eeec6918a1d2fd27f7140760ee4fb56987af96cbca38c92cb56eb26932c0d79c",
+    "extractionVerifiedChecksums": 39164,
+    "smoke": {
+      "release": "spec001-1.0.0-863e570b5283-75267fbbb816",
+      "client": "a4eea7ad644941dd3a36bab6c8bda7534776732d59871b8d10a764abe811f6ba",
+      "chromium": "159.0.8154.6",
+      "staticGame": "New Adventure to The Arrival Lift",
+      "sourceEntries": 2067,
+      "gameMigrations": [
+        1,
+        2
+      ],
+      "unconfigured": 503,
+      "uninitialized": 503,
+      "oneMigration": 503,
+      "configuredGuest": 200,
+      "unauthenticatedSave": 401,
+      "privatePathsAbsent": 10
+    },
+    "releaseTests": 21,
+    "releaseManifestSHA256": "4e7281f53b5feaaa8ad7e071e4461a4ac0d4465a6a61896ed0df8db4c727bf52",
+    "recipeSHA256": "fa858d47cad9f5875230a147e6e9c1c771191b502c6b2d2b5867663ca1559839"
+  }
 }
