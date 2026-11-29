@@ -1,0 +1,413 @@
+{
+  "episode": "Spec001",
+  "task": "T057",
+  "loop": 186,
+  "evidenceDate": "2026-11-29",
+  "device": "A · Mac desktop-class test host, Darwin 25.6.0",
+  "environment": "Protected same-host staging, controlled-provider store",
+  "sourceRevision": "15abb7bed50b80807215cd2f2e046e49fe9a9dd5",
+  "protectedPathPackageSHA256": "79020c587fd5241b615fb2bfa79763cfd1124fb4cad0d00bf1d5628462e0f774",
+  "googlePassed": 2,
+  "githubPassed": 2,
+  "totalPassed": 4,
+  "totalPlanned": 28,
+  "method": "Fresh unsynced headless browser profiles, muted audio, verified HTTPS. The staging Basic credential was restricted to its origin. Application actions used the shipped controls. No provider account selection or consent occurred. Receipts include only classifications and status codes.",
+  "popupBlockMethod": "Chromium launched with its native block-new-web-contents setting. The ordinary click and explicit separate-tab action both remained blocked in that run.",
+  "fallbackMethod": "A second full Chromium profile used the native popup blocker. Both selections used a 6.5-second held mouse click. The first was blocked. The native site permission Pop-ups and redirects was changed from Block (default) to Allow through browser Settings. The same live game then opened the real provider in another tab. The provider stayed signed out. The test profile was discarded.",
+  "attempts": [
+    {
+      "provider": "GitHub",
+      "attempt": 1,
+      "startedUTC": "2026-11-29T15:44:47.081Z",
+      "endedUTC": "2026-11-29T15:45:06.938Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "close",
+      "result": "Incomplete attempt",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest",
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "signedOutGitHubLogin": {
+        "usernameField": true,
+        "passwordField": true,
+        "visibleRefusalControls": 0
+      },
+      "limitation": "Signed-out provider was reached. A runner control timed out after window close, before the after-state checks completed."
+    },
+    {
+      "provider": "GitHub",
+      "attempt": 2,
+      "startedUTC": "2026-11-29T15:45:29.158Z",
+      "endedUTC": "2026-11-29T15:45:36.169Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "close",
+      "result": "PASS · real sign-in window closed",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest",
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "signedOutGitHubLogin": {
+        "usernameField": true,
+        "passwordField": true,
+        "visibleRefusalControls": 0
+      },
+      "closedRealWindow": true
+    },
+    {
+      "provider": "GitHub",
+      "attempt": 3,
+      "startedUTC": "2026-11-29T15:45:40.777Z",
+      "endedUTC": "2026-11-29T15:45:59.826Z",
+      "browser": "firefox 159.0",
+      "selection": "blocked",
+      "result": "Incomplete attempt",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "limitation": "The Firefox setting allowed the ordinary click. It reached a provider authorization URL and never displayed the blocked-popup control."
+    },
+    {
+      "provider": "GitHub",
+      "attempt": 4,
+      "startedUTC": "2026-11-29T15:46:50.013Z",
+      "endedUTC": "2026-11-29T15:46:52.659Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "blocked",
+      "result": "PASS · native browser blocker offered separate tab",
+      "gameStartStatuses": [],
+      "providerAuthorizationPageEntries": 0,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "blockedMessage": true,
+      "offersSeparateTab": true,
+      "openPagesWhileBlocked": 1,
+      "escapeTabAlsoBlocked": true
+    },
+    {
+      "provider": "GitHub",
+      "attempt": 5,
+      "startedUTC": "2026-11-29T15:47:13.806Z",
+      "endedUTC": "2026-11-29T15:47:23.818Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "local-cancel",
+      "result": "Supplemental · local game cancellation",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "signedOutGitHubLogin": {
+        "usernameField": true,
+        "passwordField": true,
+        "visibleRefusalControls": 0
+      },
+      "networkQuestCanceled": true
+    },
+    {
+      "provider": "Google",
+      "attempt": 6,
+      "startedUTC": "2026-11-29T15:50:21.036Z",
+      "endedUTC": "2026-11-29T15:50:27.489Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "close",
+      "result": "PASS · real sign-in window closed",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest",
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "signedOutGoogleLogin": {
+        "identifierInput": true,
+        "signInHeading": true
+      },
+      "visibleProviderRefusalControls": 0,
+      "closedRealWindow": true
+    },
+    {
+      "provider": "Google",
+      "attempt": 7,
+      "startedUTC": "2026-11-29T15:50:51.708Z",
+      "endedUTC": "2026-11-29T15:50:54.221Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "blocked",
+      "result": "PASS · native browser blocker offered separate tab",
+      "gameStartStatuses": [],
+      "providerAuthorizationPageEntries": 0,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "blockedMessage": true,
+      "offersSeparateTab": true,
+      "openPagesWhileBlocked": 1,
+      "escapeTabAlsoBlocked": true
+    },
+    {
+      "provider": "Google",
+      "attempt": 8,
+      "startedUTC": "2026-11-29T15:51:13.697Z",
+      "endedUTC": "2026-11-29T15:51:23.629Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "local-cancel",
+      "result": "Supplemental · local game cancellation",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "signedOutGoogleLogin": {
+        "identifierInput": true,
+        "signInHeading": true
+      },
+      "visibleProviderRefusalControls": 0,
+      "networkQuestCanceled": true
+    },
+    {
+      "provider": "GitHub",
+      "attempt": 9,
+      "startedUTC": "2026-11-29T15:53:10.581Z",
+      "endedUTC": "2026-11-29T15:53:28.921Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "native-fallback",
+      "result": "Partial · separate tab reached signed-out provider",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest",
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "signedOutGitHubLogin": {
+        "usernameField": true,
+        "passwordField": true
+      },
+      "visibleProviderRefusalControls": 0,
+      "closedRealWindow": true,
+      "nativeInitialBlock": {
+        "oneGamePage": true,
+        "startsBeforeAllow": 0,
+        "providerEntriesBeforeAllow": 0,
+        "offersSeparateTab": true
+      },
+      "nativeSiteSetting": {
+        "before": "Block (default)",
+        "after": "Allow",
+        "sameOriginalDocument": true
+      }
+    },
+    {
+      "provider": "Google",
+      "attempt": 10,
+      "startedUTC": "2026-11-29T15:53:32.938Z",
+      "endedUTC": "2026-11-29T15:53:51.030Z",
+      "browser": "chromium 159.0.8154.6",
+      "selection": "native-fallback",
+      "result": "Partial · separate tab reached signed-out provider",
+      "gameStartStatuses": [
+        200
+      ],
+      "providerAuthorizationPageEntries": 1,
+      "returnedCallbackStatuses": [],
+      "observedGameSessionStates": [
+        "guest",
+        "guest"
+      ],
+      "gameSaveWrites": 0,
+      "before": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "after": {
+        "room": "Arrival Lift",
+        "ownMarkerRetained": true,
+        "photonClue": true,
+        "inspectionKit": true,
+        "guestLabel": true,
+        "savedAcknowledgementCount": 0
+      },
+      "signedOutGoogleLogin": {
+        "identifierInput": true,
+        "signInHeading": true
+      },
+      "visibleProviderRefusalControls": 0,
+      "closedRealWindow": true,
+      "nativeInitialBlock": {
+        "oneGamePage": true,
+        "startsBeforeAllow": 0,
+        "providerEntriesBeforeAllow": 0,
+        "offersSeparateTab": true
+      },
+      "nativeSiteSetting": {
+        "before": "Block (default)",
+        "after": "Allow",
+        "sameOriginalDocument": true
+      }
+    }
+  ]
+}

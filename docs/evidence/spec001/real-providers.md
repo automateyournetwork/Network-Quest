@@ -1,6 +1,6 @@
 # Real Google and GitHub acceptance · T057
 
-**2026-11-29 · 0 of 28 live provider observations completed.** The protected GoDaddy test game and both callback handlers are reachable. Its two saved staging accounts use synthetic sessions. The stage configuration record identifies both provider clients as fixtures. The next step is to install dedicated test registrations and perform the first ordinary provider journey there. The owner has already accepted the candidate's human reviews and confirmed the separate production registrations, callbacks and private credential readiness. AC11, the provider portions of AC12/17 and G2 remain open. [Owner disposition](owner-disposition-2026-11-29.md) · [Provider preflight](provider-preflight.md) · [AC and SAVE ledger](acceptance-matrix.md)
+**2026-11-29 · 4 of 28 provider observations passed on device A, two per provider.** Google and GitHub each opened their genuine signed-out form on protected GoDaddy staging. Closing each window preserved the guest adventure. A native popup block for either provider offered a separate sign-in tab. After an ordinary per-site Allow change, that tab reached each real provider with the original game document still open. The authenticated return, consent refusal, save and physical second-device checks await the controlled accounts. AC11 and G2 remain open. [Ten redacted attempts](real-providers/2026-11-29-device-a.json) · [Owner disposition](owner-disposition-2026-11-29.md) · [AC and SAVE ledger](acceptance-matrix.md)
 
 ## Protected host observations
 
@@ -10,22 +10,24 @@ At 14:41 UTC on November 29, T167 recorded 83 passing checks over 36 requests to
 | --- | --- |
 | Guest session returned 200 with a host-only Secure/HttpOnly/SameSite=Lax cookie scoped to the game. A guest save read returned 401. Both responses had no-store. | The guest service and account boundary responded on the actual host. |
 | Both game-side sign-in starts returned 200 and named the corresponding provider host, exact protected callback and S256 method. An empty request at either callback returned a no-store 400 HTML failure page. | The hosted start and callback handlers work with fixture configuration. The runner stopped before contacting the providers. An empty callback exercises input handling only. |
-| Two separately provisioned fixture accounts each wrote, replayed and read their own distinct slot. A separate muted, headless Chromium run over verified TLS reached the Titan's Workshop. | The host persisted two synthetic identities and served a playable game. Every live provider cell below remains open. |
+| Two separately provisioned fixture accounts each wrote, replayed and read their own distinct slot. A separate muted, headless Chromium run over verified TLS reached the Titan's Workshop. | The host persisted two synthetic identities and served a playable game. These earlier synthetic slots supply separate hosting evidence. |
+
+T167 subsequently switched to a fresh provider test database and independent deletion ledger. Both dedicated test registrations are active on that store. T167 verified the exact registered client and HTTPS callback for each, S256 on both, Google online basic identity with nonce, and GitHub empty scope. The browser trials below then followed the normal game links to the providers. The earlier two synthetic slots used a different store. [Staging record](staging.md) · [Browser receipts](real-providers/2026-11-29-device-a.json)
 
 ## Before opening a provider
 
 | Input | Existing evidence | What the session operator needs |
 | --- | --- | --- |
 | Production | Both registrations point to `https://automateyournetwork.com/arcade/play/network-quest/api/v1/auth/{provider}/callback`, substituting `google` or `github`. | Carry the existing owner confirmation forward. The pending settings review covers Google Web/External and basic identity Data Access, and GitHub exact callbacks with wildcard and device flow off and the expiring-token setting. Record the remaining console findings without identifiers or screenshots of credentials. Keep the production smoke on the released artifact under T169. [Preflight](provider-preflight.md) |
-| Real test registrations | The protected origin and both exact callback values have been selected and checked. The private stage record still identifies fixture clients. The Google adapter requests online `openid profile`. The GitHub adapter requests empty scope and rejects a nonempty token scope before identity lookup. | The registration operator maps each dedicated test registration to its supplied private callback. The staging operator installs the environment-specific pairs and reports readiness without disclosing values. Reuse the existing route. Keep the gate in place while testers reach the game and callback. [OAuth setup](../../setup/oauth.md) · [Configuration validation](../../../server/src/Configuration.php) |
-| Hosted service | The protected host now serves the game and routes its API. Both empty callback failures, both fixture starts, a guest session and two fixture slot reads/writes have checks. | Use the protected gate on both devices via the operator's private access method. Stage admission may also prompt in the separate provider-return window. Verify the real callback, its response and the retained game's session during the actual journey. Host retention and recovery remain tracked separately. [Hosting tests](staging.md) · [Host follow-up](host-followup-2026-11-26.md) |
-| Physical devices and accounts | The one-device host browser run used a guest. The two successful hosted saves came from fixture accounts. | One willing tester may control G (Google) and H (GitHub) and use both physical computers A and B, each with an independent unsynced browser profile. The operator needs initially empty game slots, control of provider account selection and any MFA, and private stage admission on both devices. Use account aliases and device class/OS/browser in the record. If G and H already share an email, record only that fact. Otherwise the evidence applies to the actual pair tested. |
+| Real test registrations | Both dedicated test registrations are bound on protected staging with exact callbacks. Both real signed-out forms were reached from the game. | Use the existing private handoff to access the same staging game. A controlled tester selects the provider identity and completes any MFA. Record the actual permission grant on that authorized journey. [Registration preflight](provider-preflight.md) |
+| Hosted service | The protected host routes both registered starts and serves the tested game. Window-close returns observed the original guest session. | Use the protected gate on both devices via the operator’s private handoff. Observe the provider return and the retained game’s verified session after real consent. Host recovery and retention have their own evidence. [Hosting tests](staging.md) |
+| Physical devices and accounts | Device A completed the signed-out paths. Device B has no recorded journey. | Use two separate physical devices with independent browser sessions. A compatible phone or tablet may be B if it completes the same ordinary checks. One willing person may control an initially empty Google account G and a distinct GitHub account H on both devices. Keep provider credentials and MFA private. Record only account aliases, device classes and browser/OS versions. |
 
 For publication, T003/T165 still require actual longest host and manual-copy retention. The earlier rehearsal always displayed unverified retention. The application now reads the [versioned public account policy](../../../src/app/account-backup-policy.ts) when Settings opens over HTTPS. Chromium displayed the unverified wording on the tracked policy. A separate build with two synthetic approved statements displayed both through the same Settings screen. The operator must still establish the actual policy, supply both public statements, rebuild and verify their wording on the release candidate. This is a public-account dependency. [Application composition](../../../src/app/application.ts) · [Account settings](../../../src/ui/account-settings.ts) · [Delivery and privacy contract](../../../specs/001-physical-layer-underworld/contracts/delivery.md)
 
 ## First provider interaction after registration
 
-When the registration and staging operators confirm a real test client is active, coordinate **one** trial per provider on A in a clean, muted test-browser profile. Begin with a guest marker, inspection kit and Photon clue. Keep the original game tab open, choose Save and the provider, and inspect the secondary window. A tester enters credentials and selects accounts privately when needed. The browser may already have a provider session on another profile; this trial starts with the fresh profile. [Popup handling](../../../src/services/account.ts)
+The November 29 trials ran in fresh, muted test browsers on A. The opened Google form showed the identifier field and Sign in heading. GitHub showed username and password fields. Neither signed-out form displayed a visible Cancel, Deny or Decline control. The operator can complete the refusal row if the real provider offers a consent choice after controlled account selection. [Observed controls](real-providers/2026-11-29-device-a.json)
 
 | What the tester actually sees or does | How to record it |
 | --- | --- |
@@ -48,14 +50,14 @@ Use only the game and provider controls. In an adventure, **Game** opens Save, R
 
 ## Execution record
 
-Current live total is **0 executed**. For each cell replace “Unrun” with PASS, FAIL or BLOCKED and an attempt reference. Preserve failed attempts if a later run passes. The observed result should say which specific marker, control, consent, callback or save state the tester saw. A successful callback page alone cannot establish the identity in the original game tab.
+**4 PASS, 2 partial separate-tab returns, 2 refusals blocked at the signed-out forms and 20 unrun.** Attempts 1–10 below refer to the redacted receipt. Both local game cancellations preserved the guest without providing an additional provider-refusal result. Every successful window-close and fallback attempt had zero callback responses and zero save writes. The original guest note, Photon clue, inspection kit and Arrival Lift room matched after the actions. [Attempt ledger](real-providers/2026-11-29-device-a.json)
 
 | Observation | Devices | Google G | GitHub H |
 | --- | --- | --- | --- |
-| Provider refusal preserves guest room, kit, clue and note | A | Unrun | Unrun |
-| Closing sign-in before consent preserves the same guest | A | Unrun | Unrun |
-| Browser blocks popup, retained game offers separate tab | A | Unrun | Unrun |
-| Separate-tab recovery verifies provider session, preserves guest | A | Unrun | Unrun |
+| Provider refusal preserves guest room, kit, clue and note | A | BLOCKED at signed-out form · 6, 10 | BLOCKED at signed-out form · 2, 9 |
+| Closing sign-in before consent preserves the same guest | A | PASS · 6 | PASS · 2 |
+| Browser blocks popup, retained game offers separate tab | A | PASS · 7, 10 | PASS · 4, 9 |
+| Separate-tab recovery verifies provider session, preserves guest | A | Partial · signed-out page reached, 10 | Partial · signed-out page reached, 9 |
 | Minimal consent, first adoption and acknowledged save | A | Unrun | Unrun |
 | Full browser quit, same-provider return, title Continue matches all fields | A | Unrun | Unrun |
 | Fresh same-provider login and restore of A's slot on a second device | B | Unrun | Unrun |
@@ -66,6 +68,10 @@ Current live total is **0 executed**. For each cell replace “Unrun” with PAS
 | Expiry, real same-account sign-in, old confirmed slot survives | A expires, B checks | Unrun | Unrun |
 | Canceled and confirmed logout, same-provider restoration | A | Unrun | Unrun |
 | Same-account deletion reauthorization and confirmed service result | A, remaining account verified separately | Unrun | Unrun |
+
+**How the popup checks differed.** The all-window blocker kept both the initial popup and the explicit tab blocked (4 and 7). In a second full Chromium profile per provider, a 6.5-second held click with native “Block (default)” produced the real blocked message. The tester opened the browser’s built-in site settings, changed **Pop-ups and redirects** to **Allow** for the stage, closed Settings, and chose **Open Sign-in Tab** using the same held click. Both secondary tabs displayed the corresponding signed-out form. The game document’s navigation time origin stayed identical through the permission change. After closing the secondary tab, **Check Session** returned Guest. The next observation for this row requires the original game to verify the authenticated account after real consent. [Attempts 4, 7, 9 and 10](real-providers/2026-11-29-device-a.json)
+
+The first GitHub window-close attempt timed out before the after-state check. Attempt 2 repeated it through Check Session and completed the assertions. In attempt 3 Firefox allowed the ordinary user click despite the selected popup preferences. Attempts 5 and 8 used the game’s own **Cancel sign-in** while the real provider form was open. The private stage Basic credential was restricted to its HTTPS origin. No account selection, consent, deletion or save write occurred in these trials. [Attempt details](real-providers/2026-11-29-device-a.json)
 
 Use this row for each attempt, including retries.
 

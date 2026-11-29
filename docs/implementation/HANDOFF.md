@@ -28,10 +28,10 @@ cap. **Do not restart, reset the counter or discard dirty work.**
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `8a7fbe5d31d42f6388f159dd4767519039cf16bb`. A real GoDaddy cron backup and independently escrowed test keys and ledger restored the exact surviving save in 8.88 seconds, with a 15-second recovery point and both deleted accounts excluded. Two host drills and restoration of the original scheduler are verified. 159/170 tasks are accepted; provider and hosting policy work continues.
+Latest reviewed GitHub checkpoint: `9be4436da604b43d0380f28f6a2b4e4e07dacc48`. 159/170 accepted, 187/200 loops, all assigned workers returned. Protected GoDaddy staging passed 83 HTTPS checks and a 20-session trial with 463.44 ms save p95. Hosting rollback preserved both saves and neighboring services. The site listing handoff is rehearsed. Actual provider journeys, host policy and activation remain pending.
 <!-- end current public checkpoint -->
 
-**187 loops started; 159/170 tasks accepted; no production activation.** Thirteen loops remain available. Twelve tasks closed under their original assignments: the eight audio production tasks, the integrated media audit, technical review, beginner review and disposition of refinement findings. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
+**187 loops started; 160/170 tasks accepted; no production activation.** Thirteen loops remain available. Thirteen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings and the provider-registration preflight. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
 
 All 4,411 executable domain cases passed at two workers. The complete run also passed all 198 registered browser cases and 926 PHP tests with 19,918 assertions. The independent G2 run passed 548 client tests, 207 PHP tests and 41 native Firefox cases, including all three endings. All 32 current browser and viewport cells passed full twelve-room journeys on the same client, including Safari 26 and 27 in separate no-audio Mac guests. [Current browser evidence](../evidence/spec001/browser-matrix.md) · [World and save assessment](loops/187-T058.md)
 
@@ -43,7 +43,7 @@ November 29 GoDaddy recovery verified a 15-second scheduled recovery point and 8
 
 The protected GoDaddy game passed 83 HTTP checks, an ordinary browser trip from the Arrival Lift to the Workshop, and rollback with both acknowledged saves intact. A separate 20-session sample made 152 requests and acknowledged all 24 mixed-workload saves at 463.44 ms p95. The website handoff adds one game detail and changes one catalog page. Production remains unlisted. [Hosted game](../evidence/spec001/staging.md) · [Release handoff](../evidence/spec001/release-readiness.md)
 
-All resumed workers have returned. To continue, complete the official Google user-data-policy step for the two dedicated projects, the GitHub staging passkey step, and GoDaddy account sign-in for actual backup coverage and limits. A consenting tester needs two distinct provider identities and two physical computers. The protected stage is retained and ready for independent real-provider checks as each pair is available. [Provider preflight](../evidence/spec001/provider-preflight.md) · [Two-device evidence](../evidence/spec001/real-providers.md)
+T004 passed under its original assignment after separate real production and staging registrations were verified for both providers. Both Web clients and both GitHub apps have their exact callbacks, with the expected least-privilege controls. Protected staging now uses both genuine registrations. Four of 28 provider checks passed. Closing sign-in and blocking the popup preserved the guest for both providers. The explicit separate-tab fallback also reached each signed-out provider after a per-site browser change. Actual consent, saved slots and two-device return still require consenting identities. [Registration evidence](../evidence/spec001/provider-preflight.md#t004-accepted-on-november-29) · [Two-device matrix](../evidence/spec001/real-providers.md)
 
 ### Earlier implementation checkpoints
 
@@ -283,7 +283,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-All assigned workers have returned their current evidence.
+Active assignments: 180/T165.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).

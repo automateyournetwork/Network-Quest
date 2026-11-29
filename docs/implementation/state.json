@@ -3,11 +3,12 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 187,
-  "activeTask": "All assigned workers have returned their current evidence.",
-  "status": "awaiting-external-input",
+  "activeTask": "Active assignments: 180/T165.",
+  "status": "running",
   "completedTasks": [
     "T001",
     "T002",
+    "T004",
     "T005",
     "T006",
     "T008",
@@ -169,20 +170,23 @@
   "blockedTasks": [
     {
       "task": "T003",
-      "reason": "Actual host quota refreshed November 29 and private immutable package checksum verification passed. Hosting package CPU/process/I/O limits and actual provider/manual backup coverage and maximum retention require operational evidence.",
-      "requiredInput": "Pending owner question: view GoDaddy My Products \u2192 Web Hosting \u2192 Manage \u2192 Backups and report displayed retention plan/oldest date. No restore/purchase/credentials needed. Continue independent local work. Then establish coverage and future manual-copy policy before privacy/recovery readiness.",
+      "reason": "Actual GoDaddy account backup is one day. Daily managed game archives rotate after seven days. Effective host limits, compound backup/transfer coverage, independently operated copies and recovery handling are being reconciled.",
+      "requiredInput": "Establish any independently managed eligible copy and account-specific limits that project jobs cannot observe. Project-controlled future exclusions and recovery handling can be established under the existing delegation.",
       "note": "docs/implementation/loops/019-T003.md",
       "latestEvidence": "docs/evidence/spec001/host.md"
-    },
-    {
-      "task": "T004",
-      "reason": "GitHub production controls pass. The Google production Web client and callback exist, but the shared project selector has openid and profile unchecked and two unrelated scopes checked. The game itself requests only openid and profile.",
-      "requiredInput": "Resolve Google production scope mismatch through a clean game-specific registration with the exact callback, preserving the shared project. For staging, complete official Google policy assent and GitHub passkey verification, then use consenting test identities on two devices.",
-      "note": "docs/implementation/loops/004-T004.md"
     }
   ],
-  "lastLoopNote": "docs/implementation/loops/184-T167.md",
-  "activeLoops": [],
+  "lastLoopNote": "docs/implementation/loops/186-T057.md",
+  "activeLoops": [
+    {
+      "loop": 180,
+      "task": "T165",
+      "agent": "/root/loop180_t165",
+      "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
+      "status": "Original recovery worker verifying controlled exclusions, the subscribed one-day provider window, independent-copy scope and restoration handling.",
+      "note": "docs/implementation/loops/180-T165.md"
+    }
+  ],
   "gates": {
     "G0": "blocked",
     "G1": "pending",
@@ -199,7 +203,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "The original workers await owner Google User Data Policy assent for the clean staging/production projects, GitHub staging passkey and GoDaddy SSO/backup facts. Rejoin T167 when each private test pair is ready, T057 for real consenting two-device journeys, and T003/T165 when verified policy and limits arrive. T168/T169/T170 follow prerequisite evidence under recorded release authorization.",
+  "nextAction": "Establish game-controlled prospective backup exclusion and recovery handling, verify the host limits and account backup scope, and run authorized authenticated provider saves on two physical devices.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-25",
@@ -209,8 +213,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "8a7fbe5d31d42f6388f159dd4767519039cf16bb",
-    "scope": "A real GoDaddy cron backup and independently escrowed test keys and ledger restored the exact surviving save in 8.88 seconds, with a 15-second recovery point and both deleted accounts excluded. Two host drills and restoration of the original scheduler are verified. 159/170 tasks are accepted; provider and hosting policy work continues.",
+    "lastPushedCommit": "9be4436da604b43d0380f28f6a2b4e4e07dacc48",
+    "scope": "159/170 accepted, 187/200 loops, all assigned workers returned. Protected GoDaddy staging passed 83 HTTPS checks and a 20-session trial with 463.44 ms save p95. Hosting rollback preserved both saves and neighboring services. The site listing handoff is rehearsed. Actual provider journeys, host policy and activation remain pending.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -500,22 +504,6 @@
       "note": "docs/implementation/loops/183-T163.md"
     },
     {
-      "loop": 180,
-      "task": "T165",
-      "agent": "/root/loop180_t165",
-      "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
-      "status": "Verified two host drills, real scheduler, production PHP CLI path, archive rotation and independent Mac escrow. Await actual provider/manual maximum retention and restoration-handling policy before accepting T165.",
-      "note": "docs/implementation/loops/180-T165.md"
-    },
-    {
-      "loop": 186,
-      "task": "T057",
-      "agent": "/root/loop186_t057",
-      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
-      "status": "Protected game and nested callbacks verified. Both installed staging registrations are synthetic. Rejoin as dedicated test registrations become available for real provider journeys, then two-device save/close/return.",
-      "note": "docs/implementation/loops/186-T057.md"
-    },
-    {
       "loop": 185,
       "task": "T168",
       "agent": "/root/loop185_t168",
@@ -528,8 +516,16 @@
       "task": "T167",
       "agent": "/root/loop184_t167",
       "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
-      "status": "Verified actual protected same-host game, isolated saves, all 83 HTTPS checks, browser and rollback, and the 20-session load sample. A fresh real-provider store/ledger is ready. Rejoin this original worker after an authorized stage-only provider credential pair arrives.",
+      "status": "Both genuine test registrations active on the same isolated real-provider store. Normal requests match the two exact callbacks/clients and scope policies, and guest session survived the switch. Real consent, callback and separate-browser saved-slot evidence still open.",
       "note": "docs/implementation/loops/184-T167.md"
+    },
+    {
+      "loop": 186,
+      "task": "T057",
+      "agent": "/root/loop186_t057",
+      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
+      "status": "Four of 28 provider checks passed on actual protected staging. Real signed-out provider close and native popup-block preserved guest state for each provider. Separate-tab fallback reached both providers after per-site allow; completing it, consent and saves require controlled account interaction.",
+      "note": "docs/implementation/loops/186-T057.md"
     }
   ],
   "experienceDirection": {
@@ -622,7 +618,7 @@
       185,
       186
     ],
-    "result": "All six rejoined workers returned evidence under existing assignments. Twelve tasks closed. Remaining technical joins await authorized provider credentials, consenting test accounts/devices and host retention/limits."
+    "result": "The November 29 review and registration joins closed thirteen tasks. Both staging registrations are active together. Four of 28 provider observations passed and both separate-tab fallbacks reached the real signed-out forms. Consenting accounts/two-device saves and actual host policy remain open."
   },
   "ownerReviewDecision": {
     "date": "2026-11-29",
@@ -646,5 +642,12 @@
     ],
     "beginnerDuration": "unmeasured",
     "technicalGates": "Real provider, hosting, recovery, staging and release checks require executed technical evidence."
+  },
+  "providerRegistrationJoin": {
+    "date": "2026-11-29",
+    "originalLoop": 4,
+    "task": "T004",
+    "result": "Registration prerequisites accepted. Two genuine test clients active on protected staging and dedicated production pairs selected in private custody.",
+    "evidence": "docs/evidence/spec001/provider-preflight.md"
   }
 }

@@ -28,19 +28,21 @@ needed to establish applicable adjustments. The SSH process exposed resource
 group membership but no mounted limit controllers for reading account values.
 [GoDaddy resource limits](https://www.godaddy.com/en/help/resource-limits-12001)
 
-GoDaddy describes a one-day default and optional 7-, 14- or 30-day plans. The
-product name alone does not identify the account's active backup option,
-oldest available restore point or the inclusion of the game's private files.
-A full account export includes the account home by default. The game’s private
-files are potentially in scope until the operator confirms applicable exclusions.
-[Account export options](https://www.godaddy.com/help/download-a-cpanel-account-using-daily-backups-41157)
+The live authenticated GoDaddy backup-plan panel identified **1 Day** as the
+current subscription, with access to the previous day’s backup. The 7-, 14-
+and 30-day options were upgrades. The latest scheduled recovery point shown was
+November 28 at 3:31 p.m. UTC−05:00. The protected test paths were created after
+that recovery point. GoDaddy includes the account home in full account exports
+by default, so the private game path is in the documented scope unless excluded.
+No restoration, download or purchase was performed. [GoDaddy account export](https://www.godaddy.com/help/download-a-cpanel-account-using-daily-backups-41157) · [Plan options](https://www.godaddy.com/en-ca/help/upgrade-daily-backups-on-web-hosting-cpanel-42579)
 
-Opening Manage from the signed-in product list required fresh GoDaddy sign-in.
-The game itself passed a scheduled encrypted backup and a restore from keys and
-archives held separately on the Mac. The scheduled capture was 15 seconds old
-at simulated loss and an authenticated read returned its exact save after
-8.88 seconds. Actual provider and manual retention still govern the deletion
-disclosure. [Account recovery drill](host-recovery.md) · [GoDaddy backup options](https://www.godaddy.com/en-ca/help/upgrade-daily-backups-on-web-hosting-cpanel-42579)
+The game’s application archives rotate after seven days. On the actual host,
+a scheduled test capture was 15 seconds old at simulated loss and an authenticated
+read returned the expected save after 8.88 seconds with separate Mac-held keys
+and ledger. The production game has never held a player save. The remaining
+retention question is which manual, downloaded or replicated copies may include
+future production data, their maximum lifetime, and the time allowed to complete
+a controlled restore. [Account recovery drill](host-recovery.md)
 
 ## Prior result — loops 016 and 019
 

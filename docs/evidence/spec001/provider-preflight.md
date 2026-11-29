@@ -7,6 +7,27 @@ Contracts: [research R04–R05](../../../specs/001-physical-layer-underworld/res
 [API](../../../specs/001-physical-layer-underworld/contracts/game-api.openapi.yaml),
 [delivery](../../../specs/001-physical-layer-underworld/contracts/delivery.md).
 
+## T004 accepted on November 29
+
+The game has separate production and staging registrations for both providers.
+The authorized operator has owner access to both dedicated Google projects.
+Both are External and in Testing, and each has one Web client with its exact
+environment callback. Both Data Access views were refreshed after saving and
+showed exactly two non-sensitive scopes, openid and user profile. They showed
+no email, sensitive or restricted scopes. The production brand shows Network
+Quest, an operator support and developer contact, and the game domain. The public
+homepage, privacy and terms fields are empty. Publication branding and live
+production smoke remain release-stage work.
+
+The dedicated production Google pair is selected in private operator custody.
+The earlier shared project and its unrelated client remain available to their
+owner. Both GitHub registrations have exact callbacks, wildcard matching and
+device flow disabled and token expiry enabled. The two fully configured test
+clients are active together on protected staging, with PKCE S256 and the
+prescribed scope requests verified at the game boundary. T057 separately
+tracks actual provider consent, callback, saved slots and cross-device return.
+[Staging admissions](staging.md#dedicated-google-registration-and-session-continuity) · [Live provider matrix](real-providers.md#execution-record)
+
 ## November 29 console observations
 
 The active Google project identifier privately matched the game's production
@@ -17,13 +38,19 @@ requests only online openid and profile. The shared project declaration therefor
 fails the game-only identity configuration required by T004. A dedicated
 production registration needs the required scope declaration and exact callback.
 A separate active production project has now been created for the game. Its
-consent settings and Web client still need configuration. The shared project
+Web client and scope configuration are being verified. The shared project
 contains another client and its settings were left intact. Google documents an exception for sign-in using basic identity scopes
 in Testing. The registration check therefore does not require changing shared
 project publishing status. A separate active staging project also exists. The
 production and staging projects each reached Google’s policy agreement after
 entry of the app name, support and technical contact, and External audience.
-Completing each registration requires owner assent in the provider console.
+After the owner completed setup, fresh console navigation showed the configured
+Auth Platform overview and the option to create an OAuth client in both projects.
+Each dedicated project now has a distinct Web client and one exact callback for
+its environment. The protected stage uses the staging client. The verified
+production pair is selected in private release custody, with the former shared
+pair held privately for rollback. These steps made no production host change.
+The verified declarations for both projects appear above.
 [Google production readiness](https://developers.google.com/identity/protocols/oauth2/production-readiness/overview)
 
 The official GitHub OAuth app form showed the exact production callback with
@@ -33,8 +60,10 @@ Optional features sidebar. The production app displayed an active token-expirati
 feature with the option to opt out. Access tokens expire after eight hours.
 The game requests no GitHub scope and discards access and refresh tokens after
 identification. A separate test OAuth app was registered with its own exact
-staging callback, expiring tokens on, wildcard and device flow off. Issuing its
-private secret required the owner’s passkey.
+staging callback, expiring tokens on, wildcard and device flow off. The owner completed the passkey
+check. The operator installed the issued pair on the protected stage with an
+isolated database and deletion ledger. The normal GitHub start matched the
+registered client, exact callback, S256 challenge method and empty scope.
 [GitHub OAuth application features](https://docs.github.com/en/apps/oauth-apps/maintaining-oauth-apps/activating-optional-features-for-oauth-apps)
 
 The protected GoDaddy stage has both test callback URLs. A verified HTTPS

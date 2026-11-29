@@ -669,5 +669,89 @@
     "Real registered Google and GitHub account flows, guest cancellation, cross-browser PAUSED/Continue save and identity isolation.",
     "Provider-managed longest backup/restoration retention for production."
   ],
-  "analyticsObservation": "Handler SHA-256, size and mode plus method-boundary HEAD 405 before, during and after game withdrawal. No visitor rows accessed or analytics events written."
+  "analyticsObservation": "Handler SHA-256, size and mode plus method-boundary HEAD 405 before, during and after game withdrawal. No visitor rows accessed or analytics events written.",
+  "registeredProviderAdmission": {
+    "github": {
+      "utc": "2026-11-29T15:43:17.411535+00:00",
+      "provider": "github",
+      "admission": {
+        "guestStatus": 200,
+        "startStatus": 200,
+        "noStore": true,
+        "guestSaveStatus": 401,
+        "registeredClientAndExactCallback": true,
+        "checkedPKCEandScopes": true,
+        "providerFollowed": false
+      },
+      "privateMigrations": [
+        1,
+        2
+      ],
+      "storeIntegrity": "ok",
+      "sameIndependentStore": true,
+      "consentExchange": "pending",
+      "pkceMethod": "S256",
+      "requestedScopes": [],
+      "postSwitchVerification": {
+        "utc": "2026-11-29T15:43:42.793825+00:00",
+        "activePrivateConfigMode": "0600",
+        "dedicatedPairMatched": true,
+        "google": "unconfigured",
+        "dedicatedDatabaseAndSeparateLedger": true,
+        "privateCodeUnchanged": true,
+        "syntheticConfigurationRetained": true,
+        "anonymousManifestStatus": 401,
+        "gatedManifestStatus": 200
+      }
+    },
+    "google": {
+      "previousState": {
+        "status": "unconfigured",
+        "observedAt": "2026-11-29T15:43:42.793825+00:00"
+      },
+      "utc": "2026-11-29T15:49:48.847643+00:00",
+      "provider": "google",
+      "admission": {
+        "guestStatus": 200,
+        "startStatus": 200,
+        "noStore": true,
+        "guestSaveStatus": 401,
+        "registeredClientAndExactCallback": true,
+        "checkedPKCEandScopes": true,
+        "providerFollowed": false,
+        "googleAccessType": "online",
+        "googleNoncePresent": true,
+        "googleRequestedScopes": [
+          "openid",
+          "profile"
+        ],
+        "githubReverified": {
+          "guestStatus": 200,
+          "startStatus": 200,
+          "noStore": true,
+          "guestSaveStatus": 401,
+          "registeredClientAndExactCallback": true,
+          "checkedPKCEandScopes": true,
+          "providerFollowed": false
+        },
+        "githubRequestedScopes": [],
+        "existingGuestSessionResumed": true,
+        "unrelatedConfigKeysUnchanged": true,
+        "packageRootUnchanged": true,
+        "gameAndLedgerPathsUnchanged": true,
+        "bothPairsVerifiedPrivately": true,
+        "anonymousManifest": 401,
+        "gatedManifest": 200
+      },
+      "privateMigrations": [
+        1,
+        2
+      ],
+      "storeIntegrity": "ok",
+      "sameIndependentStore": true,
+      "consentExchange": "pending",
+      "pkceMethod": "S256",
+      "status": "active"
+    }
+  }
 }
