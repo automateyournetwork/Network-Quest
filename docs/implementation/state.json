@@ -3,8 +3,8 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 187,
-  "activeTask": "Active assignments: 184/T167.",
-  "status": "running",
+  "activeTask": "All assigned workers have returned their current evidence.",
+  "status": "awaiting-external-input",
   "completedTasks": [
     "T001",
     "T002",
@@ -171,17 +171,8 @@
     "T166"
   ],
   "blockedTasks": [],
-  "lastLoopNote": "docs/implementation/loops/014-T007.md",
-  "activeLoops": [
-    {
-      "loop": 184,
-      "task": "T167",
-      "agent": "/root/loop184_t167",
-      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
-      "status": "Preparing a session-preserving staging update for the verified player-facing recovery policy. Both provider registrations remain bound.",
-      "note": "docs/implementation/loops/184-T167.md"
-    }
-  ],
+  "lastLoopNote": "docs/implementation/loops/184-T167.md",
+  "activeLoops": [],
   "gates": {
     "G0": "passed",
     "G1": "passed",
@@ -198,7 +189,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Verify the session-preserving protected staging update and remaining single-device provider flows, isolation and reauthentication. Accept the cross-device restore assumption for preproduction. Keep every live action held until Spec 001a and renewed explicit owner direction.",
+  "nextAction": "Resume original T057/T167 when designated consenting single-device provider sessions are available. Verify the independent authenticated returns, saves, isolation, conflicts and reauthentication. The two cross-device restore outcomes are owner-assumed. All production site actions remain held pending Spec 001a and fresh owner direction.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -211,8 +202,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "1395714d6919be239030813d64e9e81877218890",
-    "scope": "163/170 verified. Recovery operations passed on GoDaddy and the Mac. The new standalone policy package reproduced in two independent builds.",
+    "lastPushedCommit": "aa0fc2cbef6e163bd79f9b35be9716cff1ee0b44",
+    "scope": "All public website actions held until Spec 001a and later owner direction. Two cross-device outcomes owner-assumed. 163/170 verified, 187/200 loops.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -516,6 +507,14 @@
       "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
       "status": "4/28 observed. Cross-device save/restore accepted as two unverified assumptions. Remaining single-device auth, save, consent, account isolation, conflict and reauthentication require evidence.",
       "note": "docs/implementation/loops/186-T057.md"
+    },
+    {
+      "loop": 184,
+      "task": "T167",
+      "agent": "/root/loop184_t167",
+      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
+      "status": "Verified both current private archives, admitted the protected retention policy without a session reset, and preserved the old and new clients across atomic exchange. Await single-device authenticated provider checks. Every public-site action remains held.",
+      "note": "docs/implementation/loops/184-T167.md"
     }
   ],
   "experienceDirection": {
@@ -675,5 +674,19 @@
     "totalMatrixCells": 28,
     "assumedCells": 2,
     "remaining": "Single-device sign-in, consent, saved-slot return, provider isolation, conflict behavior, fresh reauthentication and disposable deletion remain separate."
+  },
+  "protectedStagePolicyJoin": {
+    "date": "2026-11-29",
+    "loop": 184,
+    "source": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+    "privateArchive": "435c0fea635986fac0de0ce90bd2e769e5b7d5be9f7be4e9967f96aaf4dfd892",
+    "protectedPrefixArchive": "f7fe22d1ad459cc321ea544ad93d5303aa293128503fa27d225fad0d54787eae",
+    "matchedPrivateFiles": 38708,
+    "matchedMedia": 424,
+    "currentAndRetainedFilesVerified": 446,
+    "existingSessionPreserved": true,
+    "freshPolicyBothParagraphs": true,
+    "productionAuthorized": false,
+    "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   }
 }

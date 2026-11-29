@@ -25,7 +25,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `1395714d6919be239030813d64e9e81877218890`. 163/170 verified. Recovery operations passed on GoDaddy and the Mac. The new standalone policy package reproduced in two independent builds.
+Latest reviewed GitHub checkpoint: `aa0fc2cbef6e163bd79f9b35be9716cff1ee0b44`. All public website actions held until Spec 001a and later owner direction. Two cross-device outcomes owner-assumed. 163/170 verified, 187/200 loops.
 <!-- end current public checkpoint -->
 
 **187 loops started; 163/170 tasks accepted; no production activation.** Thirteen loops remain available. Sixteen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision and the recovery policy. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -47,6 +47,8 @@ G0 and G1 passed after the authenticated hosting dashboard verified the current 
 T165 passed at its original loop 180. Seven operator tests and a two-machine hosted drill verified the original 24-hour case deadline, expiry, deletion replay and cleanup. The release and backup policy are in public source `869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4`. Two independent builds reproduced the 67,784,478-byte archive, SHA-256 `435c0fea635986fac0de0ce90bd2e769e5b7d5be9f7be4e9967f96aaf4dfd892`. All 39,164 payload checksums, 38,708 private service files and 424 media files verified. The updated client passed all 198 registered browser cases, including the eleven account Settings cases. [Recovery](../evidence/spec001/host-recovery-policy.json) · [Package](../evidence/spec001/recovery-policy-package.json)
 
 The November 29 owner decision accepts the two cross-device restore outcomes as unverified assumptions and suspends all live website work. Four provider observations passed. Two more have this scoped disposition. T169 and the public-only parts of T170 stay held through Spec 001a and require fresh release direction. [Owner direction](../evidence/spec001/owner-direction-preproduction-2026-11-29.md)
+
+The revised protected stage accepted a fresh guest and kept an existing guest interactive across the atomic exchange. Both release archives passed every checksum on the private host. The configured stage uses the reviewed retention policy and preserved its session, game database and external deletion ledger. The production site, live assets and arcade listing remained untouched. [Staging evidence](../evidence/spec001/staging.md)
 
 ### Earlier implementation checkpoints
 
@@ -286,7 +288,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-Active assignments: 184/T167.
+All assigned workers have returned their current evidence.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).
