@@ -1,0 +1,75 @@
+{
+  "archive": "network-quest-spec001-1.0.0-869423f1a57f-4e185b2e572c.tar.gz",
+  "archiveBytes": 67784478,
+  "archiveSHA256": "435c0fea635986fac0de0ce90bd2e769e5b7d5be9f7be4e9967f96aaf4dfd892",
+  "source": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+  "releaseVersion": "spec001-1.0.0-869423f1a57f-4e185b2e572c",
+  "releaseManifestSHA256": "2f1032598aaaa33ef94d1250f0cf9e047ccba4ba440b8ab94db492f81907f2fe",
+  "payloadPaths": 39164,
+  "checksumLedgerSHA256": "4465b458b4cba5db247fa74a4657fbe337a8ee154a5a01cfaa6955c2a7ee195f",
+  "exactIndependentRebuild": true,
+  "privateEntriesIdentical": 38708,
+  "packagedClient": {
+    "sourceBaseline": "15abb7bed50b80807215cd2f2e046e49fe9a9dd5",
+    "baselineFiles": 442,
+    "candidateFiles": 442,
+    "byteIdenticalPaths": 438,
+    "byteIdenticalMedia": 424,
+    "candidateBytes": 72390873,
+    "candidateDigest": "a4eea7ad644941dd3a36bab6c8bda7534776732d59871b8d10a764abe811f6ba",
+    "referenceRenames": {
+      "assets/index-BktPXbZH.js": "assets/index-CyD00Rne.js",
+      "assets/sprite-room-DX6NTvxr.js": "assets/sprite-room-BDWKXQlg.js"
+    },
+    "normalizedDifferences": [
+      "assets/index-BktPXbZH.js"
+    ],
+    "changedEntry": "Only status and both authored recovery-policy strings differ after normalizing the two fingerprinted chunk references."
+  },
+  "controllerSHA256": "eec0f276fbb5f4e24eae0b4769e10635c0d24373f36972c1fc1e530a2a816a19",
+  "added": [
+    "public/arcade/play/network-quest/assets/index-BktPXbZH.js",
+    "public/arcade/play/network-quest/assets/sprite-room-DX6NTvxr.js",
+    "tools/operations/recovery-case.py"
+  ],
+  "removed": [
+    "public/arcade/play/network-quest/assets/index-CyD00Rne.js",
+    "public/arcade/play/network-quest/assets/sprite-room-BDWKXQlg.js"
+  ],
+  "changed": [
+    "docs/operations.md",
+    "metadata/vite-manifest.json",
+    "public/arcade/play/network-quest/index.html",
+    "public/arcade/play/network-quest/release.json",
+    "release/INTEGRATION.md"
+  ],
+  "recipeSHA256": "ef92d8ebb404a19ebbb30bfca7001a86e5be7f513a68d3251c5d84d4848c4cad",
+  "extractedPackageSmoke": {
+    "release": "spec001-1.0.0-869423f1a57f-4e185b2e572c",
+    "client": "a4eea7ad644941dd3a36bab6c8bda7534776732d59871b8d10a764abe811f6ba",
+    "chromium": "159.0.8154.6",
+    "staticGame": "New Adventure to The Arrival Lift",
+    "sourceEntries": 2067,
+    "gameMigrations": [
+      1,
+      2
+    ],
+    "unconfigured": 503,
+    "uninitialized": 503,
+    "oneMigration": 503,
+    "configuredGuest": 200,
+    "unauthenticatedSave": 401,
+    "privatePathsAbsent": 10
+  },
+  "settingsBrowserTests": 11,
+  "operatorControllerTests": 7,
+  "domainTestsPassed": 4420,
+  "domainTestsTodo": 360,
+  "phpTestsPassed": 926,
+  "phpAssertions": 19918,
+  "previousNativeCellsVerified": 32,
+  "previousNativeCellsSource": "15abb7bed50b80807215cd2f2e046e49fe9a9dd5",
+  "anonymousSourceRetrieval": "Commit and Git blob identities for seven public source, recipe and source-index inputs verified.",
+  "settingsBaseline": "The prior build failed the new disclosure check at the seven-day retention text. The updated build passed keyboard, narrow/200% text, focus and axe checks.",
+  "initialPHPAttempt": "The first PHP rerun omitted the explicit pinned Node binary and 18 tests errored. With the recorded runtime environment the full suite passed."
+}

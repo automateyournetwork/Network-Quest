@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-29",
+  "task": "T165",
+  "loop": 180,
+  "scopeObservation": {
+    "utc": "2026-11-29T16:07:22.998328+00:00",
+    "website": {
+      "currentCandidateFileCount": 4699,
+      "changedPaths": 36,
+      "originalManifestPaths": 36,
+      "liveIsActualDocroot": true,
+      "allRelativeUnderDocroot": true,
+      "changedAndOriginalPathSetsMatch": true,
+      "gameRuntimeKindsInCurrentCopyList": 0,
+      "genericStageUsesSiteBuildTree": true,
+      "genericRollbackMovesPublicTree": true,
+      "currentActivationMatchedAllChecksums": true,
+      "verifiedCanonicalLiveRoot": true,
+      "currentChangedLiveKinds": {
+        "regular": 36,
+        "absent": 0,
+        "symlink": 0,
+        "other": 0
+      },
+      "changedSourcesResolveInsidePublicRootWithoutSymlinks": 36
+    },
+    "operatorCrontab": {
+      "readOnly": true,
+      "scheduledEntries": 0,
+      "backupWordMatches": 0,
+      "projectGameJobMatches": 0
+    }
+  },
+  "hostProviderDecision": {
+    "source": "Owner-confirmed subscribed GoDaddy account backup",
+    "days": 1,
+    "coverageAssumed": "Entire hosting home including game archives and temporary handling."
+  },
+  "casePolicy": {
+    "rotationSeconds": 604800,
+    "maximumNormalRotationReclamationSeconds": 86400,
+    "providerSnapshotSeconds": 86400,
+    "newCaseMaximumOriginalCaptureAgeSeconds": 777600,
+    "caseHandlingSeconds": 86400,
+    "caseCleanupAlertResponseBudgetSeconds": 3600,
+    "cascadedNormalModeledHoldingSeconds": 954000,
+    "configuredBackupSeconds": 1036800,
+    "configuredRestorationSeconds": 86400,
+    "minimumRecordedMarkerSeconds": 1123200,
+    "markerPruningImplemented": false,
+    "physicalErasureGuaranteedDuringFailures": false
+  },
+  "macBeforeEnrollment": {
+    "timeMachineDestinationsConfigured": 0,
+    "backupRunning": false,
+    "originalProspectiveLocationIncluded": true
+  },
+  "regression": {
+    "testsPassed": 7,
+    "testSourceSha256": "6f62b0d6909f21e1cc9d762c466a0fe9dee9862ee5687e9f2f746adcc350e1fd",
+    "checks": [
+      "Cross-machine ticket and reissue retain original deadline",
+      "Replacement issuer cannot reopen a capture from the original authority, missing state fails closed",
+      "Forged deadline or changed original bytes rejected",
+      "Unknown or replaced work directory preserved",
+      "Nine-day original admission, early closure and no reopen",
+      "In-flight child terminated at deadline",
+      "Escrow stale/missing/reused-key alerts"
+    ]
+  },
+  "sealedHostRehearsal": {
+    "startedUtc": "2026-11-29T16:15:10.243803+00:00",
+    "operatorSourceSha256": "eec0f276fbb5f4e24eae0b4769e10635c0d24373f36972c1fc1e530a2a816a19",
+    "immutableRelease": "3f51ddf808da4b02311ce311c1a6e4f59c82ff5df3ad025415f7dbe033c8616b",
+    "pinnedSSH": true,
+    "privateSiblingOnly": true,
+    "macInitiallyExcluded": false,
+    "macEscrowExplicitlyExcluded": true,
+    "portableCase": {
+      "rsaBits": 3072,
+      "sameDeadlineOnRetryAndBothMachines": true,
+      "caseHandlingSeconds": 86400,
+      "packagedDisasterRestoreSucceeded": true,
+      "originalSnapshotVerified": true,
+      "postBackupDeletionMarkersHonored": 2,
+      "closedCaseCannotReopen": true,
+      "privateSigningKeyRemainedOnMac": true
+    },
+    "hostDeadlineAndMonitoring": {
+      "syntheticallyAgedSignedTicket": true,
+      "expiredAdmissionRejected": true,
+      "overdueMonitoringFailedUntilReclaimed": true,
+      "ownedExpiredWorkspaceRemoved": true,
+      "unavailableAuthorityStateFailedClosed": true,
+      "unrelatedDataDeleted": false
+    },
+    "privateMacFixtureRemovedAndAbsenceChecked": true,
+    "privateHostFixtureRemovedAndAbsenceChecked": true,
+    "endedUtc": "2026-11-29T16:15:58.231967+00:00"
+  },
+  "operationalBoundary": "Prospective designated project-controlled copies and the subscribed host plan. The technical ledger distinguishes software enforcement, monitored deadlines and independently held material. No production player records, permanent jobs or authorizations were changed in this rehearsal."
+}

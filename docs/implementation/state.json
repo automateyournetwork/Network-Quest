@@ -3,7 +3,7 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 187,
-  "activeTask": "Active assignments: 180/T165.",
+  "activeTask": "Active assignments: 184/T167.",
   "status": "running",
   "completedTasks": [
     "T001",
@@ -167,18 +167,19 @@
     "T161",
     "T162",
     "T164",
+    "T165",
     "T166"
   ],
   "blockedTasks": [],
   "lastLoopNote": "docs/implementation/loops/014-T007.md",
   "activeLoops": [
     {
-      "loop": 180,
-      "task": "T165",
-      "agent": "/root/loop180_t165",
-      "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
-      "status": "Original recovery worker verifying controlled exclusions, the subscribed one-day provider window, independent-copy scope and restoration handling.",
-      "note": "docs/implementation/loops/180-T165.md"
+      "loop": 184,
+      "task": "T167",
+      "agent": "/root/loop184_t167",
+      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
+      "status": "Preparing a session-preserving staging update for the verified player-facing recovery policy. Both provider registrations remain bound.",
+      "note": "docs/implementation/loops/184-T167.md"
     }
   ],
   "gates": {
@@ -197,7 +198,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Finish and verify T165 production backup/recovery case controls and player-facing retention policy, and complete actual provider consent, save and two-device return. The site handoff is prepared for the eventual gated release.",
+  "nextAction": "Finish the session-preserving hosted policy update. Complete actual Google and GitHub sign-in, save and second-device restoration on the protected stage, then join the dependent gates and authorized release.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-25",
@@ -207,8 +208,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "1e2b7c8f5b1a3664cbc5c761e65e77b5458c4591",
-    "scope": "160/170 tasks accepted and 187/200 loops used. Dedicated provider registration passed. Both real staging clients verified four signed-out matrix cells and two partial separate-tab recoveries. The subscribed GoDaddy backup window is one day. Protected hosting policy and authenticated two-device saves remain in progress.",
+    "lastPushedCommit": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+    "scope": "Verified recovery controller and Settings disclosure source. Release repackaging and the T165 evidence join are in progress.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -494,7 +495,7 @@
       "task": "T163",
       "agent": "/root/loop183_t163",
       "scope": "Present the corrected playable episode and specific outstanding evidence for actual whole-episode owner review. Keep G6 pending until its inputs and human decision arrive.",
-      "status": "Owner accepted all human reviews including whole-episode satisfaction November 29. Await actual host/provider gates for aggregate T163/G6.",
+      "status": "The owner accepted all human reviews. G6 awaits the actual G2 provider and two-device observations and dependent gate joins.",
       "note": "docs/implementation/loops/183-T163.md"
     },
     {
@@ -502,16 +503,8 @@
       "task": "T168",
       "agent": "/root/loop185_t168",
       "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
-      "status": "Original loop verified runtime package, source and owner review parity. Private site handoff and clean rollback rehearsed. Await actual copy retention, provider registration controls, real two-device returns and preceding gates before T168 acceptance or activation.",
+      "status": "The default archive, operational policy, scoped rollback and private listing handoff passed independently feasible checks. Await real-provider staging/save observations and the upstream gates.",
       "note": "docs/implementation/loops/185-T168.md"
-    },
-    {
-      "loop": 184,
-      "task": "T167",
-      "agent": "/root/loop184_t167",
-      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
-      "status": "Both genuine test registrations active on the same isolated real-provider store. Normal requests match the two exact callbacks/clients and scope policies, and guest session survived the switch. Real consent, callback and separate-browser saved-slot evidence still open.",
-      "note": "docs/implementation/loops/184-T167.md"
     },
     {
       "loop": 186,
@@ -656,5 +649,19 @@
     ],
     "evidence": "docs/evidence/spec001/host.md",
     "operationalFollowup": "T165"
+  },
+  "recoveryPolicyJoin": {
+    "date": "2026-11-29",
+    "task": "T165",
+    "loop": 180,
+    "status": "verified",
+    "archiveSHA256": "435c0fea635986fac0de0ce90bd2e769e5b7d5be9f7be4e9967f96aaf4dfd892",
+    "source": "869423f1a57ff4c8c7c13c7dcb7b8c16c00a31c4",
+    "backupPolicySeconds": 1036800,
+    "restorationPolicySeconds": 86400,
+    "markerRetention": "indefinite",
+    "evidence": "docs/evidence/spec001/host-recovery-policy.json",
+    "packageEvidence": "docs/evidence/spec001/recovery-policy-package.json",
+    "activationWork": "Enable and verify recurring production jobs, monitoring, independent key/ledger custody and the first healthy capture during authorized cutover."
   }
 }
