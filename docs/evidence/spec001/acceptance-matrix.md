@@ -112,7 +112,7 @@ The original 32 native browser cells and contributor download bind to `b2837859�
 | --- | --- |
 | T164 | Verify versioned compatible client/PHP/vendor/schema/credits/source-index artifacts, checksums and private-data exclusions. |
 | T165–T166 | Carry forward T165’s encrypted backup observations and T166’s nine local drill cases, including snapshots, migration, rollback and post-backup deletion. Verify actual host cadence, retention, independent marker/key recoverability and measured recovery. [Local recovery drill](recovery-drill.md) |
-| T167 | Exercise the nested game and its real account routes on same-host staging. Check cache boundaries, other arcade entries and analytics. |
+| T167 | Passed. The exact protected game, both real provider save/Continue journeys, cache boundaries and the final isolated control rehearsal verified the same-host staging scope. The public arcade index differed by 44 bytes between historical samples. [Host and control observations](staging.md) |
 | T168–T170 | Reconcile prepublication evidence, publish the accepted artifact under the recorded owner authorization and verify public source availability, live providers, Continue, unaffected services and recovery. Complete the final AC and gate record on those observed results. |
 
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.

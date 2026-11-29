@@ -189,6 +189,14 @@
       "knownMarkerRoomKitAndClueMatched": true,
       "githubRevisionAtEnd": 4,
       "oneSlotForEachProvider": true
+    },
+    "afterFirstGoogleDirtyLogout": {
+      "utc": "2026-11-29T17:42:29.747232+00:00",
+      "readOnly": true,
+      "distinctAccounts": true,
+      "googleRevision": 4,
+      "githubRevision": 4,
+      "oneSlotForEachProvider": true
     }
   },
   "diagnosisOfInitialGrantAttempts": {
@@ -486,6 +494,74 @@
           "notebookReopenedAndRead": "G-replace"
         },
         "disposition": "PASS · deliberate cancellation kept the different adventure, explicit load and replacement completed and another tab read its exact marker."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "google",
+        "case": "Logout with a distinct unsaved edit after revision 4",
+        "source": "Coordinator on designated normal Chrome",
+        "acknowledgedRevisionBeforeEdit": 4,
+        "acknowledgedMarker": "G-lift",
+        "unsavedMarker": "G-lift-2",
+        "canceledLogoutKeptGoogleIdentity": true,
+        "afterCancelNotebookReopenedAtRoom": "spec001:R01",
+        "afterCancelNoteRead": "G-lift-2",
+        "subsequentExplicitLogoutProducedGuest": true,
+        "gameReportedLogoutConfirmed": true,
+        "sameProviderReturnAfterThisLogout": {
+          "freshRealLogin": true,
+          "provider": "google",
+          "revisionReviewed": 4,
+          "savedAtUTC": "2026-11-29T17:40:16Z",
+          "roomReviewedAndRestored": "spec001:R01",
+          "explicitLoadExistingAndDiscard": true,
+          "durableMarker": "G-lift",
+          "unsavedG_lift_2Absent": true,
+          "implicitSaveWrites": 0
+        },
+        "disposition": "PASS · Cancel kept the unsaved edit, confirmed logout returned Guest, and same-provider sign-in restored only the acknowledged revision-4 adventure."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Profile A switch from Google to an existing GitHub slot",
+        "source": "Coordinator in the same regular Chrome profile after confirmed Google logout",
+        "normalGitHubLogin": true,
+        "reviewedOwnSlotRevision": 4,
+        "reviewedRoom": "spec001:R02",
+        "explicitLoadAndDiscard": true,
+        "restoredRoom": "spec001:R02",
+        "notebookRead": "H-kit",
+        "inventoryInspectionKitCount": 1,
+        "oppositeGoogleNoteAbsent": true,
+        "pinnedSnapshotIncludesPhotonClue": true,
+        "disposition": "PASS · regular profile A restored only the existing GitHub save after switching from Google."
+      },
+      {
+        "dayUTC": "2026-11-29",
+        "provider": "github",
+        "case": "Logout with a distinct unsaved edit after revision 4",
+        "source": "Coordinator in designated normal Chrome",
+        "acknowledgedRevisionBeforeEdit": 4,
+        "acknowledgedMarker": "H-kit",
+        "unsavedMarker": "H-kit-2",
+        "canceledLogoutKeptGitHubIdentity": true,
+        "afterCancelNotebookReopenedAtRoom": "spec001:R02",
+        "afterCancelNoteRead": "H-kit-2",
+        "subsequentExplicitLogoutProducedGuest": true,
+        "adventureCleared": true,
+        "implicitSaveWrites": 0,
+        "sameProviderReturnAfterThisLogout": {
+          "freshRealLogin": true,
+          "provider": "github",
+          "reviewedRevision": 4,
+          "reviewedAndRestoredRoom": "spec001:R02",
+          "explicitLoadExistingAndDiscard": true,
+          "durableMarker": "H-kit",
+          "discardedUnsavedNoteAbsent": true,
+          "implicitSaveWrites": 0
+        },
+        "disposition": "PASS · Cancel retained the live unsaved Workshop marker, confirmed logout cleared the game, and a fresh same-provider return restored only the acknowledged revision-4 slot."
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
