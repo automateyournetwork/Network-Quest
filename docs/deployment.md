@@ -1,6 +1,6 @@
 # Deploying the Spec001 game package
 
-The website operator receives a versioned game archive and its SHA-256 through the release handoff. The only website-owned game integration is a detail page at `/arcade/network-quest/` linking to `/arcade/play/network-quest/`, plus the mapping of that play path to the verified public game directory. The open same-host staging checks and the measured local results are in the staging record. [Staging evidence](evidence/spec001/staging.md) · [Package integration](../release/INTEGRATION.md)
+The website operator receives a versioned game archive and its SHA-256 through the release handoff. The only website-owned game integration is a detail page at `/arcade/network-quest/` linking to `/arcade/play/network-quest/`, plus the mapping of that play path to the verified public game directory. The staging record covers actual same-host checks, both local rehearsals and the remaining provider/save cycles. [Staging evidence](evidence/spec001/staging.md) · [Package integration](../release/INTEGRATION.md)
 
 ## Receive and stage a version
 
@@ -22,6 +22,156 @@ The fully extracted layout lets the front controller find its PHP code by locati
 Keep the package's game-local `.htaccess` and the host's verified LiteSpeed PHP handler together. Route the original URI, method and query for the complete nested `api/v1` namespace to its single PHP entry point. Do not redirect API requests into the HTML game. Require support for the supplied rewrite, header, directory-index and option directives or configure their equivalent scoped to this game. On the local Apache 2.4 fixture, the game directory required explicit permission for MultiViews via `AllowOverride FileInfo Indexes Options=Indexes,MultiViews`. Its parent allowed FollowSymLinks for the tested cutover and rewrite. Disable listings and MultiViews, deny requests for Apache control files, and serve the correct MIME types for JavaScript, CSS, images, audio and GLB. Confirm that the HTTP handler executes the game PHP front before routing traffic to it. The production service admits the previously verified LiteSpeed boundary. Generic FastCGI SAPIs return unavailable on configured stateful requests. [Transport checks](implementation/hosting-header-admission.md)
 
 Verify the active play path in a fresh browser and check actual GET responses. The shell, manifest, credits and stable media require `Cache-Control: no-cache`. Fingerprinted JS/CSS may return `public, max-age=31536000, immutable`. Every API success, error and callback requires `no-store`. Verify a backend outage in isolated staging too. Stop the staging game worker, request session, save and both callback paths, and check for exactly one `Cache-Control: no-store` on each gateway-generated 503. The site must still serve its normal static bytes and headers. Restart the worker and repeat normal game checks. Keep these headers through intermediary caches. The HTML shell permits only same-origin scripts. Each callback owns its separate script policy. Redact raw callback queries, cookies, CSRF values, receipt headers and request bodies in the front-end server as well as the game service. Retain a recoverable prior release and account for already-open tabs using the prior version's fingerprinted chunks at cutover. [Delivery contract](../specs/001-physical-layer-underworld/contracts/delivery.md)
+
+## LiteSpeed host integration
+
+The November 29 test put the game and two precompressed HTML representations under one new access-controlled parent on the existing site. Only that parent and its dedicated verifier have web-server configuration. The public stage uses a build with its exact nested prefix, and its relocated PHP front controller uses the selected release's verified private extraction. Keep the production-base candidate for the real play route. The public manifest, shell and bundle names depend on the compiled prefix. [Recorded artifact comparison](evidence/spec001/staging.md#november-29-godaddy-staging)
+
+### Bind trusted PHP settings
+
+On this LiteSpeed handler, per-directory `SetEnv` made a single named value readable while the process environment enumerated by the packaged entry lacked all six settings. The original entry returned 404. The following operator-only adapter was tested on PHP 8.4 with the LiteSpeed SAPI. Place its two files in one mode-0700 directory outside all document roots. Set both files to 0400. Keep the game configuration named inside the binding at 0600 in a 0700 directory. Keep the containing directories, files and bound entry under the operator's control.
+
+1. Store this JSON as `web-environment.json`. Substitute the actual canonical absolute paths and validated nested URL prefix. The JSON string for `NQ_DOCUMENT_ROOTS_JSON` must enumerate every applicable document root. Preserve the order of the six names, and keep the game base's trailing slash.
+
+```json
+{
+  "entry": "/operator/web/stage/network-quest/api/v1/index.php",
+  "environment": {
+    "NQ_ENVIRONMENT": "staging",
+    "NQ_PACKAGE_ROOT": "/operator/private/versions/verified-release",
+    "NQ_CONFIG_FILE": "/operator/private/config/game.json",
+    "NQ_DOCUMENT_ROOTS_JSON": "[\"/operator/web\"]",
+    "NQ_GAME_BASE": "/stage/network-quest/",
+    "NQ_API_BASE": "/stage/network-quest/api/v1"
+  }
+}
+```
+
+2. Store the following as `web-entry.php` beside the JSON. It admits only the exact canonical front controller and the six private operator values. The shutdown handler restores each previous process-local value.
+
+```php
+<?php
+declare(strict_types=1);
+
+(static function (): void {
+    $previous = [];
+    register_shutdown_function(static function () use (&$previous): void {
+        foreach ($previous as $key => $value) {
+            putenv($value === false ? $key : $key . '=' . $value);
+        }
+    });
+    try {
+        $binding = json_decode(
+            file_get_contents(__DIR__ . '/web-environment.json'),
+            true,
+            flags: JSON_THROW_ON_ERROR
+        );
+        if (PHP_SAPI !== 'litespeed' ||
+            realpath($_SERVER['SCRIPT_FILENAME'] ?? '') !== $binding['entry']) {
+            throw new RuntimeException();
+        }
+        $keys = [
+            'NQ_ENVIRONMENT', 'NQ_PACKAGE_ROOT', 'NQ_CONFIG_FILE',
+            'NQ_DOCUMENT_ROOTS_JSON', 'NQ_GAME_BASE', 'NQ_API_BASE'
+        ];
+        if (array_keys($binding['environment']) !== $keys) {
+            throw new RuntimeException();
+        }
+        foreach ($keys as $key) {
+            $value = $binding['environment'][$key];
+            if (!is_string($value) || $value === '' || str_contains($value, "\0")) {
+                throw new RuntimeException();
+            }
+            $previous[$key] = getenv($key, true);
+            if (!putenv($key . '=' . $value)) {
+                throw new RuntimeException();
+            }
+        }
+    } catch (Throwable $failure) {
+        http_response_code(503);
+        header('Cache-Control: no-store');
+        exit;
+    }
+})();
+```
+
+3. Configure the gated parent as shown. The game has one public PHP entry. Basic authentication uses a dedicated, newly created child of the host's restricted verifier directory. Supply the verifier through the host's normal access controls. After installation, test anonymous, authorized and second anonymous GETs in sequence, then verify the configured guest response comes from the packaged release. The observed statuses were 401/200/401 for the gate and 200 for the guest bootstrap.
+
+```apache
+AuthType Basic
+AuthName "Network Quest private staging"
+AuthUserFile "/operator/private/http-verifiers/network-quest/realm"
+Require valid-user
+Options -Indexes
+Header always set X-Robots-Tag "noindex, nofollow"
+Header always merge Vary "Authorization"
+<Files "index.php">
+  php_value auto_prepend_file "/operator/private/binding/web-entry.php"
+</Files>
+AddType model/gltf-binary .glb
+```
+
+For a registration change, create a fresh mode-0600 configuration under a 0700 parent. Validate it with the shipped configuration, game DB and independent ledger classes. Write a new private 0400 binding containing the validated config path, compare the active binding with its previously read bytes, and rename the new file over it on the same filesystem. Confirm the actual guest response and each configured provider's exact client, callback, scopes and PKCE on a fresh staged session. Restore the preceding binding on a failed entry check. A provider start validates the application configuration. The real provider exchange must still be observed through the game. Use a separate empty game database, ledger and rate key for the real controlled test accounts. Never carry the synthetic identities into that store.
+
+### Serve HTML representations on this host
+
+The host added Real User Metrics scripts to plain HTML even after receiving `no-transform`. The game CSP blocked them. For normal gzip-capable browsers, verified precompressed copies delivered the exact shipped HTML, the correct MIME type and a single content encoding. The static fallback supports explicit identity and `gzip;q=0`. The Account-level Real User Metrics setting applies beyond the game. [Hosted browser observations](evidence/spec001/staging.md#november-29-godaddy-staging) · [GoDaddy Real User Metrics](https://www.godaddy.com/en-uk/help/why-am-i-signed-up-for-real-user-metrics-31969)
+
+1. Under the same stage gate as `network-quest/`, create a sibling directory `representations/`. Generate each file from the verified **prefix-matched** public payload. The following Python runs from that parent, once per release in an empty versioned destination.
+
+```python
+from pathlib import Path
+import gzip
+
+destination = Path("representations")
+destination.mkdir()
+for source, name in [
+    ("network-quest/index.html", "shell.html.gz"),
+    ("network-quest/credits/media.html", "credits.html.gz"),
+]:
+    original = Path(source).read_bytes()
+    encoded = gzip.compress(original, mtime=0)
+    assert gzip.decompress(encoded) == original
+    (destination / name).write_bytes(encoded)
+```
+
+2. Append these rules to that **game-specific parent**. Replace each literal `/stage/` with the configured protected stage prefix, escaping any regular-expression metacharacters in the conditions. The original and encoded HTML vary on Accept-Encoding. Only the game root, its explicit index and the credits select the precompressed files.
+
+```apache
+<FilesMatch "\.html$">
+  Header always merge Cache-Control no-transform
+  Header always merge Vary "Accept-Encoding"
+</FilesMatch>
+RewriteEngine On
+RewriteOptions InheritDownBefore
+RewriteCond %{REQUEST_URI} ^/stage/network-quest/(index\.html)?$
+RewriteCond %{HTTP:Accept-Encoding} "(^|,)[[:space:]]*gzip([[:space:]]*;[[:space:]]*q=(1(\.0{0,3})?|0\.(0{0,2}[1-9][0-9]{0,2}))|)[[:space:]]*(,|$)" [NC]
+RewriteRule ^ /stage/representations/shell.html.gz [END]
+RewriteCond %{REQUEST_URI} ^/stage/network-quest/credits/media\.html$
+RewriteCond %{HTTP:Accept-Encoding} "(^|,)[[:space:]]*gzip([[:space:]]*;[[:space:]]*q=(1(\.0{0,3})?|0\.(0{0,2}[1-9][0-9]{0,2}))|)[[:space:]]*(,|$)" [NC]
+RewriteRule ^ /stage/representations/credits.html.gz [END]
+```
+
+3. Put these directives in `representations/.htaccess`. Keep the HTML CSP in sync with the selected game package. The explicit encoding declaration and compressor guards stopped LiteSpeed from encoding the representation a second time.
+
+```apache
+Options -Indexes
+AddEncoding gzip .gz
+SetEnv no-gzip 1
+SetEnv no-brotli 1
+RewriteEngine On
+RewriteRule "\.html\.gz$" "-" [T=text/html,E=no-gzip:1,E=no-brotli:1]
+<FilesMatch "\.html\.gz$">
+  ForceType text/html
+  Header set Cache-Control "no-cache, no-transform"
+  Header merge Vary "Accept-Encoding"
+  Header set X-Content-Type-Options nosniff
+  Header set Referrer-Policy no-referrer
+  Header set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self'; connect-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'"
+</FilesMatch>
+```
+
+4. Request each of the three HTML URLs with gzip, identity and `gzip;q=0, identity`. Inspect the raw response, decode gzip exactly once, and compare the result with the verified shell or credits. Check Content-Type, Vary, Cache-Control, CSP and the original game API separately. With identity encoding, verify the game behavior and the CSP blocks in a clean browser. On the protected stage, check a second anonymous GET after an authorized request to the immutable JS asset.
 
 ## Verify the host before release
 

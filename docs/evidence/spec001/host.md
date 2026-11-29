@@ -24,11 +24,17 @@ Economy. Published Economy limits are one CPU core, 512 MB memory, 20 entry
 processes and 35 processes. The published 10,240 KB/s I/O limit applies to
 purchases after May 2021. The observed 100 GiB account allocation differs from
 the current published 25 GB plan figure. The account's resource view is still
-needed to establish applicable adjustments. [GoDaddy resource limits](https://www.godaddy.com/en/help/resource-limits-12001)
+needed to establish applicable adjustments. The SSH process exposed resource
+group membership but no mounted limit controllers for reading account values.
+[GoDaddy resource limits](https://www.godaddy.com/en/help/resource-limits-12001)
 
 GoDaddy describes a one-day default and optional 7-, 14- or 30-day plans. The
 product name alone does not identify the account's active backup option,
 oldest available restore point or the inclusion of the game's private files.
+A full account export includes the account home by default. The game’s private
+files are potentially in scope until the operator confirms applicable exclusions.
+[Account export options](https://www.godaddy.com/help/download-a-cpanel-account-using-daily-backups-41157)
+
 Opening Manage from the signed-in product list required fresh GoDaddy sign-in.
 The game itself passed a scheduled encrypted backup and a restore from keys and
 archives held separately on the Mac. The scheduled capture was 15 seconds old

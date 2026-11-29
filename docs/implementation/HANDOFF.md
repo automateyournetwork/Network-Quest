@@ -28,7 +28,7 @@ cap. **Do not restart, reset the counter or discard dirty work.**
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `a4420cd062d960445c8cc6caff69d959cea8d033`. 159 of 170 tasks accepted under the original 187 assignments. The owner accepted all candidate human reviews. The release media audit passed with zero findings, all 442 client files matched and 4,420 executable domain tests passed. Protected hosting and real-provider work continues before production activation.
+Latest reviewed GitHub checkpoint: `8a7fbe5d31d42f6388f159dd4767519039cf16bb`. A real GoDaddy cron backup and independently escrowed test keys and ledger restored the exact surviving save in 8.88 seconds, with a 15-second recovery point and both deleted accounts excluded. Two host drills and restoration of the original scheduler are verified. 159/170 tasks are accepted; provider and hosting policy work continues.
 <!-- end current public checkpoint -->
 
 **187 loops started; 159/170 tasks accepted; no production activation.** Thirteen loops remain available. Twelve tasks closed under their original assignments: the eight audio production tasks, the integrated media audit, technical review, beginner review and disposition of refinement findings. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
@@ -40,6 +40,10 @@ The final local rehearsal archive is 67,775,959 bytes, SHA-256 `3f51ddf808da4b02
 The actual host verified the private package and 39,163 payload checksums. Current work covers staged application behavior, synthetic recovery and measured backup handling. Open external evidence covers hosting limits and maximum provider/manual retention, minimized provider configuration, and a live two-device sign-in/save/Continue run for each provider. Production activation and smoke follow passing gates. [Host](../evidence/spec001/host.md) · [Real provider session](../evidence/spec001/real-providers.md) · [Release readiness](../evidence/spec001/release-readiness.md)
 
 November 29 GoDaddy recovery verified a 15-second scheduled recovery point and 8.88-second restore through an authenticated read using independent Mac-held test keys and archives. The original crontab was restored and verified. The stage verified a Secure, HttpOnly, no-store guest session and separate synthetic saved slots. Real provider sessions, retention and host-specific transport checks remain open. [Hosted recovery](../evidence/spec001/host-recovery.md) · [Provider console checks](../evidence/spec001/provider-preflight.md)
+
+The protected GoDaddy game passed 83 HTTP checks, an ordinary browser trip from the Arrival Lift to the Workshop, and rollback with both acknowledged saves intact. A separate 20-session sample made 152 requests and acknowledged all 24 mixed-workload saves at 463.44 ms p95. The website handoff adds one game detail and changes one catalog page. Production remains unlisted. [Hosted game](../evidence/spec001/staging.md) · [Release handoff](../evidence/spec001/release-readiness.md)
+
+All resumed workers have returned. To continue, complete the official Google user-data-policy step for the two dedicated projects, the GitHub staging passkey step, and GoDaddy account sign-in for actual backup coverage and limits. A consenting tester needs two distinct provider identities and two physical computers. The protected stage is retained and ready for independent real-provider checks as each pair is available. [Provider preflight](../evidence/spec001/provider-preflight.md) · [Two-device evidence](../evidence/spec001/real-providers.md)
 
 ### Earlier implementation checkpoints
 
@@ -279,7 +283,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-Active assignments: 184/T167, 185/T168, 186/T057.
+All assigned workers have returned their current evidence.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).

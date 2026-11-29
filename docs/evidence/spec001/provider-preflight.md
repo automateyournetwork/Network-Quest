@@ -11,19 +11,30 @@ Contracts: [research R04–R05](../../../specs/001-physical-layer-underworld/res
 
 The active Google project identifier privately matched the game's production
 registration. Its Web application showed the expected production callback, External
-audience and Testing status. The Data Access view showed no rows for non-sensitive
-scopes. The requested online identity scopes still require confirmation from
-the production settings and actual grant. The project also contains another
-client. Google documents an exception for sign-in using basic identity scopes
+audience and Testing status. In the production scope selector, openid, user profile
+and email were unchecked and two unrelated scopes were checked. The game
+requests only online openid and profile. The shared project declaration therefore
+fails the game-only identity configuration required by T004. A dedicated
+production registration needs the required scope declaration and exact callback.
+A separate active production project has now been created for the game. Its
+consent settings and Web client still need configuration. The shared project
+contains another client and its settings were left intact. Google documents an exception for sign-in using basic identity scopes
 in Testing. The registration check therefore does not require changing shared
-project publishing status. A separate active staging project now exists.
+project publishing status. A separate active staging project also exists. The
+production and staging projects each reached Google’s policy agreement after
+entry of the app name, support and technical contact, and External audience.
+Completing each registration requires owner assent in the provider console.
 [Google production readiness](https://developers.google.com/identity/protocols/oauth2/production-readiness/overview)
 
 The official GitHub OAuth app form showed the exact production callback with
 wildcard matching and device flow disabled. The edit form ended after the device
 flow control. GitHub locates existing applications' expiry option in the
-Optional features sidebar. Its actual setting remains unverified. The game
-requests no GitHub scope and discards provider tokens after identification.
+Optional features sidebar. The production app displayed an active token-expiration
+feature with the option to opt out. Access tokens expire after eight hours.
+The game requests no GitHub scope and discards access and refresh tokens after
+identification. A separate test OAuth app was registered with its own exact
+staging callback, expiring tokens on, wildcard and device flow off. Issuing its
+private secret required the owner’s passkey.
 [GitHub OAuth application features](https://docs.github.com/en/apps/oauth-apps/maintaining-oauth-apps/activating-optional-features-for-oauth-apps)
 
 The protected GoDaddy stage has both test callback URLs. A verified HTTPS

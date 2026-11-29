@@ -3,8 +3,8 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 187,
-  "activeTask": "Active assignments: 184/T167, 185/T168, 186/T057.",
-  "status": "running",
+  "activeTask": "All assigned workers have returned their current evidence.",
+  "status": "awaiting-external-input",
   "completedTasks": [
     "T001",
     "T002",
@@ -176,38 +176,13 @@
     },
     {
       "task": "T004",
-      "reason": "Production Google Web/External, active project and callback verified. Its Data Access table had no non-sensitive rows. GitHub exact production callback, wildcard off and device flow off verified. Actual scope declaration and existing OAuth app token expiry are unresolved.",
-      "requiredInput": "Remaining production Google scope evidence and GitHub optional-feature expiry disposition. Dedicated test registrations and two consenting test identities on two devices are required for T057.",
+      "reason": "GitHub production controls pass. The Google production Web client and callback exist, but the shared project selector has openid and profile unchecked and two unrelated scopes checked. The game itself requests only openid and profile.",
+      "requiredInput": "Resolve Google production scope mismatch through a clean game-specific registration with the exact callback, preserving the shared project. For staging, complete official Google policy assent and GitHub passkey verification, then use consenting test identities on two devices.",
       "note": "docs/implementation/loops/004-T004.md"
     }
   ],
-  "lastLoopNote": "docs/implementation/loops/183-T163.md",
-  "activeLoops": [
-    {
-      "loop": 184,
-      "task": "T167",
-      "agent": "/root/loop184_t167",
-      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
-      "status": "Original worker resumed on the November 29 owner instruction.",
-      "note": "docs/implementation/loops/184-T167.md"
-    },
-    {
-      "loop": 185,
-      "task": "T168",
-      "agent": "/root/loop185_t168",
-      "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
-      "status": "Original worker resumed on the November 29 owner instruction.",
-      "note": "docs/implementation/loops/185-T168.md"
-    },
-    {
-      "loop": 186,
-      "task": "T057",
-      "agent": "/root/loop186_t057",
-      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
-      "status": "Original worker resumed on the November 29 owner instruction.",
-      "note": "docs/implementation/loops/186-T057.md"
-    }
-  ],
+  "lastLoopNote": "docs/implementation/loops/184-T167.md",
+  "activeLoops": [],
   "gates": {
     "G0": "blocked",
     "G1": "pending",
@@ -224,7 +199,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Finish same-host transport and smoke, prepare game-only listing and rollback, verify minimized registrations and two-device returns. Recover actual GoDaddy/private-copy expiry and set the deletion policy before production.",
+  "nextAction": "The original workers await owner Google User Data Policy assent for the clean staging/production projects, GitHub staging passkey and GoDaddy SSO/backup facts. Rejoin T167 when each private test pair is ready, T057 for real consenting two-device journeys, and T003/T165 when verified policy and limits arrive. T168/T169/T170 follow prerequisite evidence under recorded release authorization.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-25",
@@ -234,8 +209,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "a4420cd062d960445c8cc6caff69d959cea8d033",
-    "scope": "159 of 170 tasks accepted under the original 187 assignments. The owner accepted all candidate human reviews. The release media audit passed with zero findings, all 442 client files matched and 4,420 executable domain tests passed. Protected hosting and real-provider work continues before production activation.",
+    "lastPushedCommit": "8a7fbe5d31d42f6388f159dd4767519039cf16bb",
+    "scope": "A real GoDaddy cron backup and independently escrowed test keys and ledger restored the exact surviving save in 8.88 seconds, with a 15-second recovery point and both deleted accounts excluded. Two host drills and restoration of the original scheduler are verified. 159/170 tasks are accepted; provider and hosting policy work continues.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -531,6 +506,30 @@
       "scope": "Implement and verify consistent encrypted backups, independent receipt expiry and isolated restore on disposable fixtures; actual host-managed retention stays open.",
       "status": "Verified two host drills, real scheduler, production PHP CLI path, archive rotation and independent Mac escrow. Await actual provider/manual maximum retention and restoration-handling policy before accepting T165.",
       "note": "docs/implementation/loops/180-T165.md"
+    },
+    {
+      "loop": 186,
+      "task": "T057",
+      "agent": "/root/loop186_t057",
+      "scope": "Prepare the actual two-provider/two-device acceptance session from confirmed facts and verified local routes. Host, registration and real identity prerequisites remain outstanding.",
+      "status": "Protected game and nested callbacks verified. Both installed staging registrations are synthetic. Rejoin as dedicated test registrations become available for real provider journeys, then two-device save/close/return.",
+      "note": "docs/implementation/loops/186-T057.md"
+    },
+    {
+      "loop": 185,
+      "task": "T168",
+      "agent": "/root/loop185_t168",
+      "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
+      "status": "Original loop verified runtime package, source and owner review parity. Private site handoff and clean rollback rehearsed. Await actual copy retention, provider registration controls, real two-device returns and preceding gates before T168 acceptance or activation.",
+      "note": "docs/implementation/loops/185-T168.md"
+    },
+    {
+      "loop": 184,
+      "task": "T167",
+      "agent": "/root/loop184_t167",
+      "scope": "Repeat local Apache/FPM staging on the packaged verb targets and verify actual caption activation.",
+      "status": "Verified actual protected same-host game, isolated saves, all 83 HTTPS checks, browser and rollback, and the 20-session load sample. A fresh real-provider store/ledger is ready. Rejoin this original worker after an authorized stage-only provider credential pair arrives.",
+      "note": "docs/implementation/loops/184-T167.md"
     }
   ],
   "experienceDirection": {
@@ -623,7 +622,7 @@
       185,
       186
     ],
-    "result": "The human/media review closures and real host recovery checks are complete. Protected staging, release handoff and separately registered two-provider verification continue."
+    "result": "All six rejoined workers returned evidence under existing assignments. Twelve tasks closed. Remaining technical joins await authorized provider credentials, consenting test accounts/devices and host retention/limits."
   },
   "ownerReviewDecision": {
     "date": "2026-11-29",

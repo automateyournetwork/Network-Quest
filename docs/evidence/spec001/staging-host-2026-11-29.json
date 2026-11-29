@@ -1,0 +1,673 @@
+{
+  "task": "T167",
+  "loop": 184,
+  "utcDate": "2026-11-29",
+  "scope": "Access-controlled same-host staging, synthetic accounts, verified production private code and prefix-matched stage client.",
+  "productionRelease": {
+    "observed": "2026-11-29T14:28:12.439481+00:00",
+    "archiveBytes": 67775959,
+    "archiveSha256": "3f51ddf808da4b02311ce311c1a6e4f59c82ff5df3ad025415f7dbe033c8616b",
+    "checksumRows": 39163,
+    "files": 39164,
+    "symlinks": 0,
+    "privateParentMode": "0700",
+    "releaseDirMode": "0500",
+    "releaseFilesMode": "0400",
+    "outsideCanonicalPublicRoot": true
+  },
+  "stageRelease": {
+    "packageSha256": "79020c587fd5241b615fb2bfa79763cfd1124fb4cad0d00bf1d5628462e0f774",
+    "stageVersion": "spec001-1.0.0-15abb7bed50b-ac64ca331694",
+    "stageRecipeSha256": "162a0679db15b04f34df3c08e4b22bc5e538efc229c5bfea9b5d61ec1303c8fd",
+    "stageClient": "4d689a15aa769dffa71a1dd1143e03e62820aa2373ff5af94d7682913028517a",
+    "sameCodeRevision": "15abb7bed50b80807215cd2f2e046e49fe9a9dd5",
+    "samePrivateFileCount": 38708,
+    "sameMediaFileCount": 424,
+    "publicFileCount": 444,
+    "samePublicPathAndBytes": 439
+  },
+  "observedHostHeadroomBeforeStaging": {
+    "freeBytes": 100941221888,
+    "freeInodes": 118951
+  },
+  "stageGate": {
+    "anonymousStatus": 401,
+    "basicAuthenticatedStatus": 200,
+    "afterAuthorizedStatus": 401,
+    "expectedBytes": true,
+    "anonymousGotCanary": false,
+    "authorizationVaries": true
+  },
+  "privateOperatorBinding": {
+    "status": 200,
+    "state": "guest",
+    "sessionIssued": true,
+    "cache": [
+      "no-store"
+    ],
+    "gateStillRequired": true,
+    "bridgeMode": "0o400",
+    "bindingMode": "0o400",
+    "privateOutsidePublicRoot": true
+  },
+  "httpsSmoke": {
+    "utc": "2026-11-29T14:41:53.035475+00:00",
+    "requests": [
+      {
+        "name": "shell",
+        "status": 200,
+        "cache": [
+          "no-cache, no-transform"
+        ],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "manifest",
+        "status": 200,
+        "cache": [
+          "no-cache",
+          "no-cache"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "conditionalManifest",
+        "status": 304,
+        "cache": [
+          "no-cache",
+          "no-cache"
+        ],
+        "type": "",
+        "varyAuthorization": true
+      },
+      {
+        "name": "credits",
+        "status": 200,
+        "cache": [
+          "no-cache, no-transform"
+        ],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "js",
+        "status": 200,
+        "cache": [
+          "public, max-age=31536000, immutable"
+        ],
+        "type": "text/javascript",
+        "varyAuthorization": true
+      },
+      {
+        "name": "cachedScriptAnonymous",
+        "status": 401,
+        "cache": [],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "css",
+        "status": 200,
+        "cache": [
+          "public, max-age=31536000, immutable"
+        ],
+        "type": "text/css",
+        "varyAuthorization": true
+      },
+      {
+        "name": "model",
+        "status": 200,
+        "cache": [
+          "no-cache"
+        ],
+        "type": "model/gltf-binary",
+        "varyAuthorization": true
+      },
+      {
+        "name": "ambience",
+        "status": 200,
+        "cache": [
+          "no-cache"
+        ],
+        "type": "audio/mpeg",
+        "varyAuthorization": true
+      },
+      {
+        "name": "illustration",
+        "status": 200,
+        "cache": [
+          "no-cache"
+        ],
+        "type": "image/webp",
+        "varyAuthorization": true
+      },
+      {
+        "name": "privateBoundary10",
+        "status": 403,
+        "cache": [],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "privateBoundary11",
+        "status": 404,
+        "cache": [],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "privateBoundary12",
+        "status": 404,
+        "cache": [],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "privateBoundary13",
+        "status": 404,
+        "cache": [],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "privateBoundary14",
+        "status": 404,
+        "cache": [],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "privateBoundary15",
+        "status": 403,
+        "cache": [],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "guestSession",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "anonymousSave",
+        "status": 401,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "unknownApi",
+        "status": 404,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "postSave",
+        "status": 405,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "googleEmptyCallback",
+        "status": 400,
+        "cache": [
+          "no-store"
+        ],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "googleStart",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "githubEmptyCallback",
+        "status": 400,
+        "cache": [
+          "no-store"
+        ],
+        "type": "text/html",
+        "varyAuthorization": true
+      },
+      {
+        "name": "githubStart",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "googleSession",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "googleBeforeWrite",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "googlePutSave",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "googleReplaySave",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "githubSession",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "githubBeforeWrite",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "githubPutSave",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "githubReplaySave",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "googleReadOwn",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "githubReadOwn",
+        "status": 200,
+        "cache": [
+          "no-store"
+        ],
+        "type": "application/json",
+        "varyAuthorization": true
+      },
+      {
+        "name": "indexAfter",
+        "status": 200,
+        "cache": [
+          "no-cache"
+        ],
+        "type": "text/html",
+        "varyAuthorization": false
+      },
+      {
+        "name": "siblingAfter",
+        "status": 200,
+        "cache": [
+          "no-cache"
+        ],
+        "type": "text/html",
+        "varyAuthorization": false
+      }
+    ],
+    "checks": {
+      "shellBytes": true,
+      "shellCache": true,
+      "shellNegotiation": true,
+      "shellCspLocalScripts": true,
+      "manifestBytes": true,
+      "manifestCache": true,
+      "manifestIdentity": true,
+      "conditionalManifest304": true,
+      "creditsBytes": true,
+      "creditsCache": true,
+      "creditsNegotiation": true,
+      "jsBytes": true,
+      "jsCache": true,
+      "jsMime": true,
+      "cachedScriptStillGated": true,
+      "cssBytes": true,
+      "cssCache": true,
+      "cssMime": true,
+      "modelBytes": true,
+      "modelCache": true,
+      "modelMime": true,
+      "ambienceBytes": true,
+      "ambienceCache": true,
+      "ambienceMime": true,
+      "illustrationBytes": true,
+      "illustrationCache": true,
+      "illustrationMime": true,
+      "deniedKnownPrivate11": true,
+      "deniedKnownPrivate12": true,
+      "deniedKnownPrivate13": true,
+      "deniedKnownPrivate14": true,
+      "deniedKnownPrivate15": true,
+      "deniedKnownPrivate16": true,
+      "guestSessionStatus": true,
+      "guestSessionNoStore": true,
+      "guestScopeAndFlags": true,
+      "anonymousSaveStatus": true,
+      "anonymousSaveNoStore": true,
+      "unknownApiStatus": true,
+      "unknownApiNoStore": true,
+      "postSaveStatus": true,
+      "postSaveNoStore": true,
+      "googleEmptyCallbackStatus": true,
+      "googleEmptyCallbackNoStore": true,
+      "googleCallbackHtml": true,
+      "googleStartStatus": true,
+      "googleStartNoStore": true,
+      "googleScopedStart": true,
+      "githubEmptyCallbackStatus": true,
+      "githubEmptyCallbackNoStore": true,
+      "githubCallbackHtml": true,
+      "githubStartStatus": true,
+      "githubStartNoStore": true,
+      "githubScopedStart": true,
+      "googleSessionStatus": true,
+      "googleSessionNoStore": true,
+      "googleBoundIdentity": true,
+      "googlePriorPrivate": true,
+      "googlePutSaveStatus": true,
+      "googlePutSaveNoStore": true,
+      "googleAcknowledgedOwn": true,
+      "googleReplaySaveStatus": true,
+      "googleReplaySaveNoStore": true,
+      "googleReceipt": true,
+      "githubSessionStatus": true,
+      "githubSessionNoStore": true,
+      "githubBoundIdentity": true,
+      "githubPriorPrivate": true,
+      "githubPutSaveStatus": true,
+      "githubPutSaveNoStore": true,
+      "githubAcknowledgedOwn": true,
+      "githubReplaySaveStatus": true,
+      "githubReplaySaveNoStore": true,
+      "githubReceipt": true,
+      "googleReadOwnStatus": true,
+      "googleReadOwnNoStore": true,
+      "googleOwnSnapshot": true,
+      "githubReadOwnStatus": true,
+      "githubReadOwnNoStore": true,
+      "githubOwnSnapshot": true,
+      "twoDistinctAccountsAndAdventures": true,
+      "indexStable": true,
+      "siblingStable": true
+    },
+    "unexpectedFailures": 0
+  },
+  "gzipNegotiation": {
+    "index.html directory": {
+      "status": 200,
+      "layers": 1,
+      "headers": [
+        "gzip"
+      ],
+      "exactOnce": true,
+      "exactDecoded": true,
+      "bytesAfterDecode": 960,
+      "sourceBytes": 960,
+      "vary": "Authorization,Accept-Encoding",
+      "cache": [
+        "no-cache, no-transform"
+      ],
+      "csp": true
+    },
+    "index.html": {
+      "status": 200,
+      "layers": 1,
+      "headers": [
+        "gzip"
+      ],
+      "exactOnce": true,
+      "exactDecoded": true,
+      "bytesAfterDecode": 960,
+      "sourceBytes": 960,
+      "vary": "Authorization,Accept-Encoding",
+      "cache": [
+        "no-cache, no-transform"
+      ],
+      "csp": true
+    },
+    "credits/media.html": {
+      "status": 200,
+      "layers": 1,
+      "headers": [
+        "gzip"
+      ],
+      "exactOnce": true,
+      "exactDecoded": true,
+      "bytesAfterDecode": 896244,
+      "sourceBytes": 896244,
+      "vary": "Authorization,Accept-Encoding",
+      "cache": [
+        "no-cache, no-transform"
+      ],
+      "csp": true
+    }
+  },
+  "normalBrowser": {
+    "engine": "Chromium",
+    "utc": "2026-11-29T14:41:52.125Z",
+    "version": "159.0.8154.6",
+    "viewport": "1280x720",
+    "muted": true,
+    "strictTls": true,
+    "renderedRoom": "spec001:R02",
+    "sceneClosed": true,
+    "clickedLabel": {
+      "x": 901.9375,
+      "y": 492.8515625,
+      "pin": true
+    },
+    "violations": [],
+    "outside": [],
+    "pageErrors": [],
+    "nonSuccessResponses": []
+  },
+  "identityOnlyBrowser": {
+    "engine": "Firefox",
+    "utc": "2026-11-29T14:53:38.031Z",
+    "version": "159.0",
+    "viewport": "1280x720",
+    "muted": true,
+    "strictTls": true,
+    "renderedRoom": "spec001:R02",
+    "sceneClosed": true,
+    "clickedLabel": {
+      "x": 901.9333190917969,
+      "y": 492.86668395996094,
+      "pin": true
+    },
+    "violations": [
+      {
+        "directive": "script-src-elem",
+        "blocked": "inline"
+      },
+      {
+        "directive": "script-src-elem",
+        "blocked": "img1.wsimg.com"
+      }
+    ],
+    "outside": [],
+    "pageErrors": [],
+    "nonSuccessResponses": [
+      {
+        "status": 401,
+        "document": true,
+        "authChallenge": true,
+        "onGamePath": true
+      }
+    ],
+    "responseHadContentEncoding": false,
+    "addedHtmlBytes": 453
+  },
+  "syntheticMixedTrial": {
+    "start": "2026-11-29T14:46:43.258509+00:00",
+    "end": "2026-11-29T14:47:20.780852+00:00",
+    "sessions": 20,
+    "signedIn": 16,
+    "guests": 4,
+    "inFlightCap": 3,
+    "observedPeak": 3,
+    "minLaunchSpacingMs": 180,
+    "rounds": 6,
+    "completedMixedRequests": 120,
+    "mixedWrites": {
+      "attempts": 24,
+      "acknowledged": 24,
+      "withinTwoSeconds": 24,
+      "p95ms": 463.44,
+      "maxMs": 484.56
+    },
+    "allWrites": {
+      "attempts": 40,
+      "acknowledged": 40,
+      "withinTwoSeconds": 40,
+      "p95ms": 463.44,
+      "maxMs": 484.56
+    },
+    "requestCount": 152,
+    "statuses": {
+      "201": 16,
+      "200": 128,
+      "401": 8
+    },
+    "failures": 0,
+    "apiBusy429or503": 0,
+    "aborted": false,
+    "siblingsUnchanged": true
+  },
+  "rollback": {
+    "utcStart": "2026-11-29T14:43:04.260825+00:00",
+    "withdrawnAuthorizedStatus": 404,
+    "withdrawnAnonymousStatus": 401,
+    "unchangedControlsWhileWithdrawn": true,
+    "publicWithdrawalSeconds": 3.19,
+    "restoredManifestStatus": 200,
+    "restoredManifestMatches": true,
+    "bothAcknowledgementsPreserved": true,
+    "savedRevisions": [
+      2,
+      2
+    ],
+    "unchangedArcade": true,
+    "unchangedSibling": true,
+    "unchangedAnalyticsHandlerAndMethodBoundary": true,
+    "analyticsStatus": 405,
+    "utcEnd": "2026-11-29T14:43:15.196238+00:00"
+  },
+  "providerOnlyTarget": {
+    "initialState": {
+      "utc": "2026-11-29T14:47:42.031372+00:00",
+      "migrations": [
+        {
+          "version": 1,
+          "checksum": "c4f4839089beea8d54273d1ccadfd123dd4caeb789901bdf70fecdbd9235ce6e"
+        },
+        {
+          "version": 2,
+          "checksum": "4b358a6062e6abe18f7c4ba1a4bd27a5dea31afbc1567c82229058786c1ab2c7"
+        }
+      ],
+      "counts": {
+        "accounts": 0,
+        "identities": 0,
+        "preferences": 0,
+        "saves": 0,
+        "sessions": 0,
+        "auth_transactions": 0
+      },
+      "newDatabaseIntegrity": "ok",
+      "allOutsideDocroot": true,
+      "privateDirs0700": true,
+      "privateFiles0600": true,
+      "ledgerFileAndLockReserved": true,
+      "separateStore": true,
+      "activated": false
+    },
+    "ledgerPreparation": {
+      "utc": "2026-11-29T14:51:50.493611+00:00",
+      "separateLedgerOpened": true,
+      "managedRetentionUnverified": true,
+      "stagingAppSeconds": 604800,
+      "stagingRestoreSeconds": 86400,
+      "pruning": false,
+      "initialCounts": {
+        "accounts": 0,
+        "identities": 0,
+        "saves": 0
+      },
+      "activeSyntheticUnchanged": true
+    }
+  },
+  "temporaryCanaryCleanup": {
+    "utc": "2026-11-29T14:55:15.832102+00:00",
+    "priorDuplicatedVerifiersRemoved": true,
+    "initialPublicCanaryRemoved": true,
+    "retainedGateVerified": true,
+    "protectedGameRestored": true
+  },
+  "remaining": [
+    "Real registered Google and GitHub account flows, guest cancellation, cross-browser PAUSED/Continue save and identity isolation.",
+    "Provider-managed longest backup/restoration retention for production."
+  ],
+  "analyticsObservation": "Handler SHA-256, size and mode plus method-boundary HEAD 405 before, during and after game withdrawal. No visitor rows accessed or analytics events written."
+}
