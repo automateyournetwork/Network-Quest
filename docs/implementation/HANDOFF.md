@@ -25,8 +25,10 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 ## Current position — 2026-11-29
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `c73f865705524ffe715ff52cb77973e3969a69ff`. Both independent account switches and both separate-tab returns passed. Twenty-one of 28 provider observations have passed and two have an owner assumption. Five remain.
+Latest reviewed GitHub checkpoint: `b706465d4ad2fcd46b36c731ec9922993807fea0`. The protected test recovered both revision-4 saves and verified the unsaved game controls with each test window minimized. Two independent native monitors now watch the original windows. Twenty-one provider observations have passed, two have an owner assumption and five remain.
 <!-- end current public checkpoint -->
+
+At 20:01 Toronto time on November 29, both two-hour quiet intervals had elapsed. Each local monitor continued to identify its original window and tab. The Mac was locked, so both one-shot checks were waiting for a normal unlock before pressing Save. The owner was notified. At 23:35 Toronto time, the Google monitor missed one reading and recognized the original window and tab eight seconds later. Both monitors were again waiting for unlock. [Provider evidence](../evidence/spec001/real-providers.md#execution-record)
 
 **188 loops started; 164/170 tasks accepted; no production activation.** Twelve loops remain available. Seventeen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision, recovery policy and protected staging. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
 
@@ -50,7 +52,7 @@ The November 29 owner decision accepts the two cross-device restore outcomes as 
 
 The revised protected stage accepted a fresh guest and kept an existing guest interactive across the atomic exchange. Both release archives passed every checksum on the private host. The configured stage uses the reviewed retention policy and preserved its session, game database and external deletion ledger. The production site, live assets and arcade listing remained untouched. [Staging evidence](../evidence/spec001/staging.md)
 
-At 18:01 Toronto time on November 29, 100.54 hours had elapsed since kickoff. Active time was approximately 34.64 hours after merging overlapping intervals. The run recorded 3,305,282,613 tokens including cached input. [Usage snapshot](state.json)
+At 23:36 Toronto time on November 29, 106.12 hours had elapsed since kickoff. Active time was approximately 40.22 hours after merging overlapping intervals. The run recorded 3,405,414,948 tokens including cached input. [Usage snapshot](state.json)
 
 The owner designated the existing Mac Google and GitHub identities for the protected single-device run. The real-provider staging database held zero accounts and zero slots at 16:40:47 UTC before the operator's first sign-in. Only new disposable game data from this run may be overwritten or deleted. The operator uses the normal browser controls. Worker 186 records UI outcomes and worker 184 corroborates first-party persistence without copying sessions. The private readiness target is 168 of 168 preproduction tasks. T169 and the public-only T170 work stay held.
 
