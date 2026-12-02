@@ -179,7 +179,7 @@
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "Both fresh sign-ins and explicit loads of the original revision-4 slots passed December 2. The missing part of each expiry case is a fresh sign-in and explicit load in the same unsaved document that experienced expiry. The two staged deletions and GitHub refusal are also open.",
+      "status": "Both original revision-4 saves were verified on December 2. The owner has the isolated Safari Google sign-in prompt. The original game is open, and loop 186 owns its return, both expiry recoveries and the authorized deletion checks. GitHub consent refusal also remains open.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -212,8 +212,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "5070c9145a5e715f466d13805f0e1075cb596853",
-    "scope": "The December 2 checklist confirms 164 of 168 preproduction tasks. Both genuine expiry responses and original revision-4 saves are verified. The interrupted return and remaining provider observations are documented for resumption.",
+    "lastPushedCommit": "a63dec7df7f25728e7d989add1b0562d08752fda",
+    "scope": "The December 2 protected sign-ins and explicit loads recovered both original revision-4 saves. The independent host comparison matched both payloads and all eight writes. Five provider observations remain open.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -854,6 +854,33 @@
           "15:45:52"
         ],
         "result": "Original game tabs unavailable before Save. Native comparisons found neither original document. These trials have no expiry or restore result."
+      },
+      "secondIdlePreparation": {
+        "date": "2026-12-02",
+        "providers": [
+          "google",
+          "github"
+        ],
+        "freshProviderCallbacksUTC": "15:56:12",
+        "originalSlotsOffered": true,
+        "result": "Both replacement windows became unavailable at 15:57 UTC before the idle trials were armed. Neither attempted a save. The designated test profiles remained available."
+      },
+      "dedicatedBrowserPreparation": {
+        "utc": "2026-12-02T16:07:53Z",
+        "officialStartsHTTP200": true,
+        "google": "Sign-in identifier requested",
+        "github": "Password field present",
+        "idleClocksStarted": false,
+        "next": "Offer ordinary provider forms in an interactive test-only Mac guest. A new expiry deadline requires a verified original slot and unsaved edit in a retained game."
+      },
+      "interactiveSignIn": {
+        "date": "2026-12-02",
+        "stage": "private test-only Sonoma desktop in ordinary Safari",
+        "originVerified": "accounts.google.com",
+        "screen": "Sign in identifier field",
+        "originalGameOpen": true,
+        "ownerNotified": true,
+        "idleClocksRunningAtHandoff": 0
       }
     }
   },
