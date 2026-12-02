@@ -179,7 +179,7 @@
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "December 2 recovery rejoined using original loop 186. The two original browser processes have exited. Twenty-one observations pass, two have the owner\u2019s cross-device assumption and five remain open.",
+      "status": "Both fresh sign-ins and explicit loads of the original revision-4 slots passed December 2. The missing part of each expiry case is a fresh sign-in and explicit load in the same unsaved document that experienced expiry. The two staged deletions and GitHub refusal are also open.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -199,7 +199,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Resume both protected same-provider recovery checks from the November 30 receipts. The December 2 process check found neither original browser process. Preserve the attained expiry, unsaved notes and revision-4 receipts. Verify each disposable game-account deletion after recovery. GitHub refusal requires a genuine consent decision or express owner disposition. Reconcile T057, T058, T163 and T168 before clearing Spec 001a. Public T169 and T170 remain held.",
+  "nextAction": "Complete the two protected same-document expiry recoveries in the existing designated test profiles. Both providers restored their acknowledged revision-4 slots on December 2. Use the game's deletion controls on the two run-created accounts and verify the surviving slot and both operation-specific deletion receipts. A real GitHub consent refusal is still required. Reconcile T057, T058, T163 and T168 before clearing Spec 001a. Public T169 and T170 remain held.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -212,8 +212,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "4ce52020d3eb337165036955ca860420a847479f",
-    "scope": "Both two-hour idle intervals elapsed. The monitors locate both original windows and tabs and await normal desktop unlock before the first Save. The provider record has 21 observed passes and two owner-assumed outcomes.",
+    "lastPushedCommit": "5070c9145a5e715f466d13805f0e1075cb596853",
+    "scope": "The December 2 checklist confirms 164 of 168 preproduction tasks. Both genuine expiry responses and original revision-4 saves are verified. The interrupted return and remaining provider observations are documented for resumption.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -684,15 +684,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-11-29T23:36:39.492695-05:00",
+    "asOfToronto": "2026-12-02T10:57:18.112237-05:00",
     "acceptedTasks": 164,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
     "activeWorkerLoops": 1,
-    "hoursSinceRunStart": 106.122,
-    "approximateActiveHoursWithOverlapsRemoved": 40.22,
-    "recordedTokensIncludingCachedInput": 3405414948,
+    "hoursSinceRunStart": 165.466,
+    "approximateActiveHoursWithOverlapsRemoved": 52.113,
+    "recordedTokensIncludingCachedInput": 3517707164,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -805,6 +805,56 @@
       "nativeExpiryUTC": "2026-11-30T15:50:49.276106+00:00",
       "originalDocumentComparedAfterUnlock": true,
       "originalProcessPresentOn2026_12_02": false
+    },
+    "december2FreshReadbacks": {
+      "github": {
+        "utc": "2026-12-02T15:37:05.865203+00:00",
+        "signedInViaNewProviderCallback": true,
+        "explicitLoad": true,
+        "room": "R02",
+        "slotRevision": 4,
+        "marker": "H-kit",
+        "inspectionKit": true,
+        "photonClue": true,
+        "newGameWrite": false,
+        "sameOriginalExpiredDocument": false
+      },
+      "google": {
+        "utc": "2026-12-02T15:40:24.677839+00:00",
+        "signedInViaNewProviderCallback": true,
+        "explicitLoad": true,
+        "room": "R01",
+        "slotRevision": 4,
+        "marker": "G-lift",
+        "inspectionKit": false,
+        "photonClue": false,
+        "newGameWrite": false,
+        "sameOriginalExpiredDocument": false
+      },
+      "githubSecondProfile": {
+        "utc": "2026-12-02T15:44:57.928448+00:00",
+        "observed": "The owner signed in with the designated GitHub account in the independent task profile. The game explicitly restored its R02 Workshop at revision 4, including the saved note, inspection kit and Photon clue.",
+        "consentRefusalObserved": false
+      },
+      "hostComparison": {
+        "utc": "2026-12-02T15:44:42.500139+00:00",
+        "bothOriginalAccounts": true,
+        "exactOriginalPayloadsAtRevision4": true,
+        "writeReceiptsPerAccount": 4,
+        "gameRequests": 0
+      },
+      "firstIdleTrials": {
+        "date": "2026-12-02",
+        "providers": [
+          "google",
+          "github"
+        ],
+        "anchorsUTC": [
+          "15:42:14",
+          "15:45:52"
+        ],
+        "result": "Original game tabs unavailable before Save. Native comparisons found neither original document. These trials have no expiry or restore result."
+      }
     }
   },
   "protectedStagingAcceptance": {

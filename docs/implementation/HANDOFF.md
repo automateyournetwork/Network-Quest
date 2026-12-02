@@ -28,17 +28,19 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 
 | Outstanding T057 observation | Evidence and remaining action |
 | --- | --- |
-| Google and GitHub recovery after expiry | Each original game received a genuine expiry response and retained its unsaved notebook edit. The host verified both original revision-4 saves and all eight write receipts. Subsequent session checks stopped at the staging HTTP Basic prompt before either provider received a fresh sign-in. On December 2 both original browser processes were absent. The two rows still require evidence of completed same-account recovery and explicit load of the earlier save. |
+| Google and GitHub recovery after expiry | Each original game received a genuine expiry response and retained its unsaved notebook edit. The host verified both original revision-4 saves and all eight write receipts. Subsequent session checks stopped at the staging HTTP Basic prompt before either provider received a fresh sign-in. On December 2 both original browser processes were absent. On December 2 fresh sign-in and explicit load restored both original saves. GitHub recovered the Workshop, notebook entry, inspection kit and Photon clue at 10:37 Toronto time. Google recovered the Arrival Lift, its distinct notebook entry and empty inventory at 10:40. Neither read wrote a new revision. The two rows still require a complete return through sign-in and explicit load in the same expired game document. |
 | Deletion of each disposable game account | After recovery, use each designated provider’s ordinary fresh sign-in and delete only its run-created staging game data. Verify the first deletion and the other provider’s surviving slot, then verify the second deletion against its own receipt. |
-| GitHub consent refusal | The designated GitHub account already granted the staging app access. Its real sign-ins skipped the consent screen. The refusal-only test needs an existing identity that has never granted this staging app access, or an express owner decision to carry this row forward as unverified. |
+| GitHub consent refusal | The designated GitHub account already granted the staging app access. Its real sign-ins skipped the consent screen. The refusal-only test needs an existing identity that has never granted this staging app access,. |
+
+The owner signed into GitHub in the second test browser. At 10:44 Toronto time it restored the original Workshop slot, inspection kit and Photon clue. An independent read of staging verified both original accounts, both saved payloads at revision 4 and four acknowledged writes per account. The first December 2 idle trials then lost both original game windows before Save. Their scheduled times no longer apply. The worker retained the authenticated test profiles.
 
 The formal handoff is pending. The provider ledger contains 21 observed passes and two owner-accepted, unverified cross-device outcomes. The run has used 188 of 200 logical loops. [Provider matrix](../evidence/spec001/real-providers.md#execution-record)
 
-### Earlier checkpoints from November 29 and 30
-
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `4ce52020d3eb337165036955ca860420a847479f`. Both two-hour idle intervals elapsed. The monitors locate both original windows and tabs and await normal desktop unlock before the first Save. The provider record has 21 observed passes and two owner-assumed outcomes.
+Latest reviewed GitHub checkpoint: `5070c9145a5e715f466d13805f0e1075cb596853`. The December 2 checklist confirms 164 of 168 preproduction tasks. Both genuine expiry responses and original revision-4 saves are verified. The interrupted return and remaining provider observations are documented for resumption.
 <!-- end current public checkpoint -->
+
+### Earlier checkpoints from November 29 and 30
 
 At 20:01 Toronto time on November 29, both two-hour quiet intervals had elapsed. Each local monitor continued to identify its original window and tab. The Mac was locked, so both one-shot checks were waiting for a normal unlock before pressing Save. The owner was notified. At 23:35 Toronto time, the Google monitor missed one reading and recognized the original window and tab eight seconds later. Both monitors were again waiting for unlock. [Provider evidence](../evidence/spec001/real-providers.md#execution-record)
 
