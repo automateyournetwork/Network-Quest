@@ -22,13 +22,27 @@ The owner authorized continuous Spec001 implementation, private staging and scop
    hooks remain disabled. Workers do not change counters, publish or spawn workers.
 6. Keep automated playback silent at the output layer. Use a muted test browser or a no-audio VM and preserve the owner's guest tab and foreground. Audio controls and captions can still be tested through the running application.
 
-## Current position — 2026-11-29
+## Current position — 2026-12-02
+
+**164 of 168 preproduction tasks accepted.** T057 owns five remaining provider observations. T058 records the world and save gate, T163 records episode acceptance, and T168 records preproduction readiness after T057 closes. The owner has accepted all requested human reviews. T169 and T170 are public-release tasks held until after Spec 001a and renewed release authorization. [Task checklist](../../specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](../evidence/spec001/gates.md)
+
+| Outstanding T057 observation | Evidence and remaining action |
+| --- | --- |
+| Google and GitHub recovery after expiry | Each original game received a genuine expiry response and retained its unsaved notebook edit. The host verified both original revision-4 saves and all eight write receipts. Subsequent session checks stopped at the staging HTTP Basic prompt before either provider received a fresh sign-in. On December 2 both original browser processes were absent. The two rows still require evidence of completed same-account recovery and explicit load of the earlier save. |
+| Deletion of each disposable game account | After recovery, use each designated provider’s ordinary fresh sign-in and delete only its run-created staging game data. Verify the first deletion and the other provider’s surviving slot, then verify the second deletion against its own receipt. |
+| GitHub consent refusal | The designated GitHub account already granted the staging app access. Its real sign-ins skipped the consent screen. The refusal-only test needs an existing identity that has never granted this staging app access, or an express owner decision to carry this row forward as unverified. |
+
+The formal handoff is pending. The provider ledger contains 21 observed passes and two owner-accepted, unverified cross-device outcomes. The run has used 188 of 200 logical loops. [Provider matrix](../evidence/spec001/real-providers.md#execution-record)
+
+### Earlier checkpoints from November 29 and 30
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `b706465d4ad2fcd46b36c731ec9922993807fea0`. The protected test recovered both revision-4 saves and verified the unsaved game controls with each test window minimized. Two independent native monitors now watch the original windows. Twenty-one provider observations have passed, two have an owner assumption and five remain.
+Latest reviewed GitHub checkpoint: `4ce52020d3eb337165036955ca860420a847479f`. Both two-hour idle intervals elapsed. The monitors locate both original windows and tabs and await normal desktop unlock before the first Save. The provider record has 21 observed passes and two owner-assumed outcomes.
 <!-- end current public checkpoint -->
 
 At 20:01 Toronto time on November 29, both two-hour quiet intervals had elapsed. Each local monitor continued to identify its original window and tab. The Mac was locked, so both one-shot checks were waiting for a normal unlock before pressing Save. The owner was notified. At 23:35 Toronto time, the Google monitor missed one reading and recognized the original window and tab eight seconds later. Both monitors were again waiting for unlock. [Provider evidence](../evidence/spec001/real-providers.md#execution-record)
+
+On November 30 the Mac unlocked. The coordinator and loop 186 verified the original in-memory documents. Both games asked for sign-in after Save, at 10:49 Toronto time for Google and 10:50 for GitHub. The retained guest notes survived. The original games have not yet confirmed a fresh provider session. At 10:52 a separate read-only host check verified both original accounts, revision-4 slots and all eight save receipts. Neither expired Save committed a new revision. The HTTPS access log showed that both save reads passed the staging HTTP Basic gate. Three following session reads returned 401 without a Basic-authenticated user. No provider start or callback reached the protected route in that window. At 10:58 a separate, correctly gated guest session read returned 200 JSON. Loop 186 is restoring the staging gate in the original browser profiles before continuing normal sign-in and save recovery.
 
 **188 loops started; 164/170 tasks accepted; no production activation.** Twelve loops remain available. Seventeen tasks closed on November 29 under their original assignments. These cover the eight audio production tasks, integrated media, technical and beginner reviews, refinement findings, provider-registration and hosting audits, the G0 feasibility decision, recovery policy and protected staging. The owner accepted all human reviews, including the whole episode. T163 still requires its upstream technical gates. [Owner decision](../evidence/spec001/owner-disposition-2026-11-29.md) · [Current checklist](../../specs/001-physical-layer-underworld/tasks.md)
 
@@ -399,7 +413,7 @@ Preserve raw evidence whitespace; check authored source separately.
 
 ## External evidence
 
-The hosting and registration audits passed on November 29. The outstanding provider observations and their owners are listed under [Current position](#current-position--2026-11-29). The earlier observations below preserve the audit history. [Host assessment](../evidence/spec001/host.md) · [Registration assessment](../evidence/spec001/provider-preflight.md) · [Current provider results](../evidence/spec001/real-providers.md#execution-record)
+The hosting and registration audits passed on November 29. The outstanding provider observations and their owners are listed under [Current position](#current-position--2026-12-02). The earlier observations below preserve the audit history. [Host assessment](../evidence/spec001/host.md) · [Registration assessment](../evidence/spec001/provider-preflight.md) · [Current provider results](../evidence/spec001/real-providers.md#execution-record)
 
 ### Earlier hosting, provider and media audits
 

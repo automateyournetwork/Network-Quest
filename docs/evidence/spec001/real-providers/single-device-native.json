@@ -929,7 +929,7 @@
         "dayUTC": "2026-11-29",
         "provider": "google",
         "case": "Third idle trial in monitored minimized window",
-        "status": "AWAITING DESKTOP UNLOCK",
+        "status": "PARTIAL · original browser exited before same-document restore",
         "session": "Dedicated ordinary Chrome B",
         "verifiedOriginalSlot": {
           "revision": 4,
@@ -959,13 +959,32 @@
           "targetChecks": 284,
           "nativeSaveClaim": false,
           "expiryResponseObserved": false
+        },
+        "expiryObservation": {
+          "nativeSaveUTC": "2026-11-30T15:49:22.610871+00:00",
+          "normalGetSaveStatus": 401,
+          "stageGateAuthenticatedOnSave": true,
+          "nativeExpiryPromptUTC": "2026-11-30T15:49:26.433346+00:00",
+          "sameOriginalTabAndDocument": true,
+          "dirtyNoteReadAfterExpiry": "G-lift-2",
+          "dirtyNoteUTC": "2026-11-30T15:54:41.708252+00:00",
+          "originalDayUTC": "2026-11-30",
+          "sessionReadBlockedAtStageGate": true,
+          "freshAuthenticatedSessionInHostWindow": false,
+          "hostWindowUTC": "2026-11-30 15:49:00–15:56:59 UTC",
+          "revisionAtCorroboration": 4,
+          "savedNoteAtCorroboration": "G-lift",
+          "hostComparisonUTC": "2026-11-30T15:52:11.014Z",
+          "correlatedWriteReceipts": 4,
+          "originalProcessAbsentBy": "2026-12-02",
+          "originalDocumentExplicitRestoreObserved": false
         }
       },
       {
         "dayUTC": "2026-11-29",
         "provider": "github",
         "case": "Third idle trial in monitored minimized window",
-        "status": "AWAITING DESKTOP UNLOCK",
+        "status": "PARTIAL · original browser exited before same-document restore",
         "session": "Regular ordinary Chrome, new task-owned window",
         "verifiedOriginalSlot": {
           "revision": 4,
@@ -995,6 +1014,25 @@
           "targetChecks": 243,
           "nativeSaveClaim": false,
           "expiryResponseObserved": false
+        },
+        "expiryObservation": {
+          "nativeSaveUTC": "2026-11-30T15:50:45.560819+00:00",
+          "normalGetSaveStatus": 401,
+          "stageGateAuthenticatedOnSave": true,
+          "nativeExpiryPromptUTC": "2026-11-30T15:50:49.276106+00:00",
+          "sameOriginalTabAndDocument": true,
+          "dirtyNoteReadAfterExpiry": "H-kit-2",
+          "dirtyNoteUTC": "2026-11-30T15:53:11.268319+00:00",
+          "originalDayUTC": "2026-11-30",
+          "sessionReadBlockedAtStageGate": true,
+          "freshAuthenticatedSessionInHostWindow": false,
+          "hostWindowUTC": "2026-11-30 15:49:00–15:56:59 UTC",
+          "revisionAtCorroboration": 4,
+          "savedNoteAtCorroboration": "H-kit",
+          "hostComparisonUTC": "2026-11-30T15:52:11.014Z",
+          "correlatedWriteReceipts": 4,
+          "originalProcessAbsentBy": "2026-12-02",
+          "originalDocumentExplicitRestoreObserved": false
         }
       }
     ],
