@@ -1085,6 +1085,28 @@
         "gameSaveRequested": false,
         "independentOfOriginalExpiredDocument": true,
         "providerPassesAdded": 0
+      },
+      {
+        "dayUTC": "2026-12-02",
+        "case": "Interrupted desktop idle attempts following native readback",
+        "providers": [
+          "google",
+          "github"
+        ],
+        "googleAnchorUTC": "2026-12-02T15:42:14.717368Z",
+        "githubAnchorUTC": "2026-12-02T15:45:52.886314Z",
+        "sameOriginalTabAtRecheck": false,
+        "originalAccessibilityObjectStillValid": false,
+        "nativeSaveAfterAnchor": false,
+        "replacementDesktopWindows": "Google and GitHub both offered their existing slot. GitHub also completed another explicit readback. Both replacement windows closed before another anchor.",
+        "providerPassesAdded": 0
+      },
+      {
+        "dayUTC": "2026-12-02",
+        "case": "Isolated-browser sign-in preparation after loss of native windows",
+        "windowlessChrome": "With normal task-profile storage settings the official Google form requested an identifier and GitHub requested authentication. Neither returned to staging.",
+        "independentDesktop": "An isolated Sonoma desktop opened the protected game in ordinary Safari and reached the official Google identifier step through the Arrival Lift guest Save dialog.",
+        "providerPassesAdded": 0
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",

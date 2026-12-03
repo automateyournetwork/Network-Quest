@@ -179,7 +179,7 @@
       "task": "T057",
       "agent": "/root/loop186_t057",
       "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "Both original revision-4 saves were verified on December 2. The owner has the isolated Safari Google sign-in prompt. The original game is open, and loop 186 owns its return, both expiry recoveries and the authorized deletion checks. GitHub consent refusal also remains open.",
+      "status": "The original Google save and unsaved notebook edit were verified in isolated Safari. Google\u2019s idle interval started at 09:18 Toronto time. The independent GitHub private window is open for preparation.",
       "note": "docs/implementation/loops/186-T057.md"
     }
   ],
@@ -212,8 +212,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "a63dec7df7f25728e7d989add1b0562d08752fda",
-    "scope": "The December 2 protected sign-ins and explicit loads recovered both original revision-4 saves. The independent host comparison matched both payloads and all eight writes. Five provider observations remain open.",
+    "lastPushedCommit": "db0b60c3f3615ceee643f987cddc8f94a0ad67dc",
+    "scope": "Both designated staging saves restored. The owner received the isolated Safari Google sign-in prompt for expiry recovery. The tracker records 164 of 168 preproduction tasks and five remaining provider observations.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -881,6 +881,37 @@
         "originalGameOpen": true,
         "ownerNotified": true,
         "idleClocksRunningAtHandoff": 0
+      }
+    },
+    "december3InteractiveRecovery": {
+      "date": "2026-12-03",
+      "google": {
+        "originalGuestPreserved": true,
+        "ownerCompletedSignIn": true,
+        "oldCallbackStatus": 400,
+        "oldCallbackUTC": "14:12:38",
+        "freshStartUTC": "14:15:14",
+        "freshCallbackUTC": "14:15:17",
+        "explicitLoadUTC": "14:15:28",
+        "room": "R01",
+        "revision": 4,
+        "marker": "G-lift",
+        "inspectionKit": false,
+        "photonClue": false,
+        "newExpiryPass": false,
+        "idleInterval": {
+          "startUTC": "2026-12-03T14:18:01.630693+00:00",
+          "firstCheckUTC": "2026-12-03T16:18:13.630693+00:00",
+          "dirtyNotebookReopened": true,
+          "autosave": false,
+          "originalDocumentMonitored": true
+        }
+      },
+      "github": {
+        "privateSession": true,
+        "preparedGuest": "R01/H-refusal",
+        "officialFormOpenedUTC": "14:20:10",
+        "operatorNotified": true
       }
     }
   },

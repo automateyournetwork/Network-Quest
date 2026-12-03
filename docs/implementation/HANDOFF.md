@@ -22,7 +22,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
    hooks remain disabled. Workers do not change counters, publish or spawn workers.
 6. Keep automated playback silent at the output layer. Use a muted test browser or a no-audio VM and preserve the owner's guest tab and foreground. Audio controls and captions can still be tested through the running application.
 
-## Current position — 2026-12-02
+## Current position — 2026-12-03
 
 **164 of 168 preproduction tasks accepted.** T057 owns five remaining provider observations. T058 records the world and save gate, T163 records episode acceptance, and T168 records preproduction readiness after T057 closes. The owner has accepted all requested human reviews. T169 and T170 are public-release tasks held until after Spec 001a and renewed release authorization. [Task checklist](../../specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](../evidence/spec001/gates.md)
 
@@ -34,10 +34,12 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 
 The owner signed into GitHub in the second test browser. At 10:44 Toronto time it restored the original Workshop slot, inspection kit and Photon clue. An independent read of staging verified both original accounts, both saved payloads at revision 4 and four acknowledged writes per account. The first December 2 idle trials then lost both original game windows before Save. Both providers returned fresh sign-in confirmations in a second pair of windows. Those windows also disappeared before a new interval could start. The dedicated browsers then reached both official sign-in forms. Google asked for an identifier and GitHub showed a password field. At 11:07 Toronto time both trials were waiting for an interactive sign-in, with neither two-hour interval running. On the isolated Mac test desktop, Safari opened the protected game and followed its Save button to the official Google Accounts sign-in screen. The coordinator sent the owner the local desktop launcher. The original game remains open for the return. Neither new two-hour interval had started at this handoff.
 
+On December 3 the owner completed Google sign-in on the test desktop. The previous day’s callback reached staging at 09:12 Toronto time and returned HTTP 400. Loop 186 started a fresh request from the original game, and Google returned without asking the owner to sign in again. At 09:15 the game loaded the original revision-4 Arrival Lift save and verified its notebook entry, empty inventory and absence of the Photon clue. The worker reopened the unsaved edit with autosave off and started the two-hour interval at 09:18 Toronto time. Its first eligible Save is at 11:18:14. A separate Safari Private Browsing window opened for GitHub. At 09:20 the coordinator handed the owner the official GitHub sign-in screen.
+
 The formal handoff is pending. The provider ledger contains 21 observed passes and two owner-accepted, unverified cross-device outcomes. The run has used 188 of 200 logical loops. [Provider matrix](../evidence/spec001/real-providers.md#execution-record)
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `a63dec7df7f25728e7d989add1b0562d08752fda`. The December 2 protected sign-ins and explicit loads recovered both original revision-4 saves. The independent host comparison matched both payloads and all eight writes. Five provider observations remain open.
+Latest reviewed GitHub checkpoint: `db0b60c3f3615ceee643f987cddc8f94a0ad67dc`. Both designated staging saves restored. The owner received the isolated Safari Google sign-in prompt for expiry recovery. The tracker records 164 of 168 preproduction tasks and five remaining provider observations.
 <!-- end current public checkpoint -->
 
 ### Earlier checkpoints from November 29 and 30
