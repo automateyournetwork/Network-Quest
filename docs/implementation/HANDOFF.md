@@ -32,10 +32,12 @@ The owner signed into GitHub in the second test browser. At 10:44 Toronto time i
 
 On December 3 the owner completed Google sign-in on the test desktop. The previous day’s callback reached staging at 09:12 Toronto time and returned HTTP 400. Loop 186 started a fresh request from the original game, and Google returned without asking the owner to sign in again. At 09:15 the game loaded the original revision-4 Arrival Lift save and verified its notebook entry, empty inventory and absence of the Photon clue. The worker reopened the unsaved edit with autosave off and started the two-hour interval at 09:18 Toronto time. Its first eligible Save is at 11:18:14. A separate Safari Private Browsing window opened for GitHub. At 09:20 the coordinator handed the owner the official GitHub sign-in screen.
 
+At 09:39 Toronto time the regular Mac session was locked. Loop 186 retained the previously authenticated GitHub test profile for the final game-account operation. The coordinator asked the owner to unlock the Mac.
+
 The worker stopped the optional December 3 idle trial before its first Save when the product trace was resolved. The formal handoff is pending. The provider record now contains 22 observed passes and two owner-accepted, unverified cross-device outcomes. The run has used 188 of 200 logical loops. [Provider matrix](../evidence/spec001/real-providers.md#execution-record)
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `820777ecfec344e34ff56dbc7a5dd3f56aff709f`. The isolated Safari game restored the original Google save and began its two-hour expiry trial. Both default-path archives, the protected archive and the release-readiness references verified. The GitHub test guest reached its real sign-in screen.
+Latest reviewed GitHub checkpoint: `da62d0eba50613c01605e6b27920fec8c3b7b68c`. The product acceptance criteria for real cancellation and expiry passed. Google staging game-account deletion was confirmed with a matching operation receipt. The original GitHub revision-4 save survived.
 <!-- end current public checkpoint -->
 
 ### Earlier checkpoints from November 29 and 30

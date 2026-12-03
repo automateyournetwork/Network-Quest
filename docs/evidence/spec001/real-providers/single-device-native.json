@@ -1107,6 +1107,82 @@
         "windowlessChrome": "With normal task-profile storage settings the official Google form requested an identifier and GitHub requested authentication. Neither returned to staging.",
         "independentDesktop": "An isolated Sonoma desktop opened the protected game in ordinary Safari and reached the official Google identifier step through the Arrival Lift guest Save dialog.",
         "providerPassesAdded": 0
+      },
+      {
+        "dayUTC": "2026-12-03",
+        "provider": "google",
+        "case": "December 3 isolated Safari Google return and idle anchor",
+        "priorDayTransaction": {
+          "registeredCallbackUTC": "14:12:38Z",
+          "httpStatus": 400,
+          "stagingAccessAuthenticated": true,
+          "nativeSessionCheckMatchedAccount": false,
+          "transactionOlderThanTenMinutes": true,
+          "exactRejectionCauseUnconfirmed": true
+        },
+        "freshOrdinaryStartUTC": "14:15:14Z",
+        "originalGameRetained": true,
+        "matchingSlotReviewedUTC": "14:15:23Z",
+        "explicitLoadUTC": "14:15:28Z",
+        "room": "R01",
+        "revision": 4,
+        "saved": "G-lift",
+        "savedUTC": "17:40:16Z",
+        "inspectionKit": false,
+        "photonClue": false,
+        "dirtyNoteReopened": "G-lift-2",
+        "autosave": false,
+        "anchorUTC": "2026-12-03T14:18:01.630693Z",
+        "earliestSaveUTC": "2026-12-03T16:18:13.630693Z",
+        "providerPassesAdded": 0,
+        "disposition": {
+          "stoppedUTC": "2026-12-03T14:30:02.870781Z",
+          "firstSaveIssued": false,
+          "reason": "Optional same-document sequence retired before the authorized staging deletion."
+        }
+      },
+      {
+        "dayUTC": "2026-12-03",
+        "provider": "github",
+        "case": "Separate Safari Private Browsing guest before GitHub sign-in",
+        "beforeProviderUTC": "14:20:02Z",
+        "guest": true,
+        "unsaved": true,
+        "room": "R01",
+        "notes": "H-refusal",
+        "inspectionKit": false,
+        "photonClue": false,
+        "normalSignInOpenedUTC": "14:20:10Z",
+        "providerPassesAdded": 0
+      },
+      {
+        "dayUTC": "2026-12-03",
+        "provider": "google",
+        "case": "Same-account deletion reauthorization and confirmed service result",
+        "originalRunOwnership": "Zero baseline before the first account, original first receipt, four acknowledged writes and revision-4 payload commitments matched.",
+        "nativeTarget": {
+          "room": "R01",
+          "revision": 4,
+          "notes": "G-lift",
+          "kit": false,
+          "photon": false
+        },
+        "purposeSpecificGoogleAccountChoice": true,
+        "presentedExactDesignatedAccountMatched": true,
+        "freshRegisteredCallbackCompleted": true,
+        "deletionReadyGameState": true,
+        "singleFinalConfirmationUTC": "2026-12-03T14:33:05.814000Z",
+        "nativeResult": "Account deletion confirmed",
+        "gameReturnedToGuest": true,
+        "hostOperationReceiptAndLedgerCompletionUTC": "2026-12-03T14:33:06Z",
+        "hostComparisonUTC": "2026-12-03T14:33:33.925Z",
+        "googleAccounts": 0,
+        "googleProviderIdentities": 0,
+        "googleSlots": 0,
+        "githubOriginalAccountAndFirstReceiptMatched": true,
+        "githubContiguousAcknowledgments": 4,
+        "githubRevision4BytesMatched": true,
+        "providerPassesAdded": 1
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
@@ -1121,5 +1197,14 @@
       "acknowledgedWritesPerAccount": 4,
       "oppositeMarkersAbsent": true
     }
+  },
+  "productContractCoverage": {
+    "SAVE01": "Both providers: closing the actual sign-in window retained the guest. A distinct GitHub refusal callback remains unobserved.",
+    "SAVE09": "Both providers: actual hosted HTTP 401 on Save, unsaved game and note retained, sign-in offered, original confirmed slot and receipts unchanged, same-account independent readback observed; prepared unknown-write cases cover retry.",
+    "additionalSameDocumentSequence": "Original two-hour document through reauth and explicit discard remains unverified.",
+    "crossDevice": "Accepted by the owner as two unverified assumptions.",
+    "rawBrowserObservationsPassed": 22,
+    "googleRawPassed": 12,
+    "githubRawPassed": 10
   }
 }
