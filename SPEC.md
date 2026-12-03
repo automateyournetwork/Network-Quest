@@ -18,6 +18,8 @@ The owner accepted all human reviews of the presented Spec001 candidate on Novem
 
 For Spec001 preproduction, the owner accepts as an unverified assumption that a Google or GitHub player can save on one device and restore the same owned slot on another. This disposes of that cross-device outcome for each provider. Real single-device sign-in, save and return, provider isolation, conflict handling, reauthentication and deletion retain their own evidence requirements. [Owner direction](docs/evidence/spec001/owner-direction-preproduction-2026-11-29.md)
 
+The [Spec001a player’s library](specs/001a-player-guides/spec.md) accompanies Layer 1 with a living illustrated manual, room atlas and separate spoiler walkthrough. Local review precedes the joint release.
+
 ## The adventure
 
 The Iron City's beacon has fallen silent. Deep below it, the Titan's transmission works are failing: copper conduits misbehave, the light gardens have darkened, and the wireless relay hears a storm of contradictory signals. An apprentice engineer arrives with a notebook and an inconveniently optimistic firefly named Photon.

@@ -35,15 +35,26 @@ describe('versioned game package', () => {
     expect(() => validateManifest(manifest)).toThrow();
   });
   const file = { path: 'public/assets/audio/music/title.mp3', sha256: sha, bytes: 256 };
-  const media = { assets: [{ exports: [{ file }] }], additionalRenditions: [] };
+  const media = { assets: [{ assetId: 'spec001:ASSET-ARCH-R01', exports: [] }, { assetId: 'spec001:ASSET-MUSIC-title', exports: [{ file }] }], additionalRenditions: [] };
   const reference = { bytes: 100, sha256: sha };
-  const vite = { 'index.html': { isEntry: true, file: 'assets/index-AbC12345.js', css: ['assets/index-X2233445.css'] } };
-  it('ships only registered media, production entries and the two credit registers', () => {
+  const vite = { 'manual/index.html': { isEntry: true, file: 'assets/manual-AbC12345.js' }, 'index.html': { isEntry: true, file: 'assets/index-AbC12345.js', css: ['assets/index-X2233445.css'] } };
+  it('ships only registered media, production entries, the player guides and the two credit registers', () => {
     const paths = [...planClient(media, reference, vite).keys()].sort();
-    expect(paths).toEqual(['assets/audio/music/title.mp3', 'assets/index-AbC12345.js', 'assets/index-X2233445.css', 'assets/models/R01.glb', 'credits/media.html', 'credits/notices.txt', 'index.html']);
+    expect(paths).toEqual([
+      'assets/audio/music/title.mp3', 'assets/index-AbC12345.js', 'assets/index-X2233445.css', 'assets/manual-AbC12345.js',
+      'assets/models/R01.glb', 'credits/media.html', 'credits/notices.txt',
+      'guides/bench/PR021.webp', 'guides/bench/PR043.webp', 'guides/bench/PR061.webp',
+      'guides/frontispiece.webp', 'guides/network-quest-faq.txt', 'guides/rooms/R01-thumb.webp',
+      'guides/rooms/R01.webp', 'guides/titans-field-sheet.pdf', 'index.html', 'manual/index.html',
+    ]);
+  });
+  it('supports earlier game-only checkouts and requires the manual when its source is present', () => {
+    const gameOnly = { 'index.html': vite['index.html'] };
+    expect(planClient(media, reference, gameOnly).has('manual/index.html')).toBe(false);
+    expect(() => planClient(media, reference, gameOnly, true)).toThrow('Missing player manual');
   });
   it.each(['../.env', 'assets/../../private.sqlite', 'server/config.php', 'assets/auth.json', 'assets/.local/log.js', 'assets/website.html', 'assets/session.db-wal'])('rejects an untrusted production entry %s', file => {
-    expect(() => planClient(media, reference, { 'index.html': { isEntry: true, file } })).toThrow();
+    expect(() => planClient(media, reference, { ...vite, 'index.html': { isEntry: true, file } })).toThrow();
   });
   it('rejects private lookalikes even when placed in the source manifest', () => {
     for (const path of ['public/assets/audio/backups/players.mp3', 'public/assets/.env', 'public/assets/models/game.sqlite', 'public/assets/images/../session.png']) {

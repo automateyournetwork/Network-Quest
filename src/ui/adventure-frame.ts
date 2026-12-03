@@ -1,6 +1,7 @@
 // Copyright 2026 John Capobianco. SPDX-License-Identifier: Apache-2.0
 import { containWindowTab, isPlainShortcut } from './accessibility';
 import type { AppShell } from './app-shell';
+import { createGuideLinks } from './guide-links';
 
 /** Presentation-only window composition. Controllers retain every action and capture. */
 export function createAdventureFrame(host: HTMLElement, ports: {
@@ -18,7 +19,10 @@ export function createAdventureFrame(host: HTMLElement, ports: {
   };
   const menuButton = makeButton('Game', opener => open('game', opener));
   const soundButton = makeButton('Sound and reading', opener => open('sound', opener));
-  chrome.append(brand, roomName, soundButton, menuButton);
+  const guideButton = makeButton('Guides', opener => open('guides', opener));
+  guideButton.className = 'nq-guides-button';
+  guideButton.setAttribute('aria-haspopup', 'dialog');
+  chrome.append(brand, roomName, soundButton, guideButton, menuButton);
   const windows = doc.createElement('div'); windows.className = 'nq-game-windows';
   root.append(chrome, ports.adventure, windows); host.replaceChildren(root);
   const windowMap = new Map<string, HTMLElement>();
@@ -41,13 +45,16 @@ export function createAdventureFrame(host: HTMLElement, ports: {
   };
   // A frame-owned wrapper keeps modality separate from the application's busy-save inert boundary.
   const saveWindowHost = doc.createElement('div'); saveWindowHost.append(ports.saves);
-  const game = makeWindow('game', 'Game menu', [ports.menu, saveWindowHost]);
+  const menuGuides = createGuideLinks(doc);
+  const playerGuides = createGuideLinks(doc);
+  const game = makeWindow('game', 'Game menu', [ports.menu, menuGuides.element, saveWindowHost]);
+  makeWindow('guides', 'Player guides', [playerGuides.element]);
   makeWindow('sound', 'Sound and reading', [ports.sound]);
   windows.append(ports.settings);
   const visible = (element: HTMLElement) => !element.closest('[hidden]');
   function closeWindow() {
     const back = active && returnTargets.get(active);
-    manual = null; sync(playing);
+    manual = null; sync(currentRoom);
     if (back?.isConnected && visible(back) && !back.closest('[inert]')) back.focus();
     else if (playing) menuButton.focus();
   }
@@ -56,7 +63,7 @@ export function createAdventureFrame(host: HTMLElement, ports: {
     if (target && opener instanceof HTMLElement) returnTargets.set(target, opener);
     manual = id;
     if (id === 'sound') { const details = ports.sound.querySelector('details'); if (details) details.open = true; }
-    sync(playing);
+    sync(currentRoom);
     windowMap.get(id)?.querySelector<HTMLElement>('h2')?.focus();
   }
   // Only the selected window is modal. Browser Tab and accessibility traversal
@@ -68,11 +75,18 @@ export function createAdventureFrame(host: HTMLElement, ports: {
     }
     if (active) containWindowTab(event, active);
   }, { signal: abort.signal });
-  function sync(hasGame: boolean, renderFocus?: Element | null) {
+  let currentRoom: string | null = null;
+  function sync(room: string | null, renderFocus?: Element | null) {
     saveMessage ??= ports.saves.querySelector<HTMLElement>('.nq-save > p:nth-child(2)');
     saveIndicator ??= ports.saves.querySelector<HTMLElement>('.nq-save > p');
 
-    playing = hasGame; root.dataset['playing'] = String(playing);
+    if (currentRoom !== room) {
+      currentRoom = room;
+      menuGuides.setRoom(room);
+      playerGuides.setRoom(room);
+    }
+    playing = !!room; root.dataset['playing'] = String(playing);
+    guideButton.hidden = !playing;
     ports.adventure.hidden = !playing; menuButton.hidden = !playing;
     const titleDialog = ports.menu.querySelector<HTMLElement>('[role="dialog"]:not([hidden])');
     const saveDialog = ports.saves.querySelector<HTMLElement>('[role="dialog"]:not([hidden])');
@@ -213,7 +227,7 @@ export function createAdventureFrame(host: HTMLElement, ports: {
       next.panelHost.classList.add('nq-frame-panels');
       // Frame windows are children of this shell; their original semantic action
       // listeners and return-focus targets remain owned by the original modules.
-      const click = () => { queueMicrotask(() => sync(playing)); };
+      const click = () => { queueMicrotask(() => sync(currentRoom)); };
       section.addEventListener('click', click, { signal: attachment.signal });
     },
     // Restore original containers immediately before their owners reconcile.

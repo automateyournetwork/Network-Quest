@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { constants, createReadStream, readFileSync } from 'node:fs';
+import { constants, createReadStream, existsSync, readFileSync } from 'node:fs';
 import { copyFile, link, lstat, mkdir, mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
@@ -73,7 +73,7 @@ export async function copyRegular(root, name, destination) {
   await mkdir(path.dirname(destination), { recursive: true });
   await copyFile(file, destination, constants.COPYFILE_EXCL);
 }
-export function planClient(manifest, reference, vite) {
+export function planClient(manifest, reference, vite, includesGuide = Object.hasOwn(vite, 'manual/index.html')) {
   const files = new Map();
   function allowMedia(file) {
     safeRelative(file.path);
@@ -87,6 +87,18 @@ export function planClient(manifest, reference, vite) {
   allowMedia({ ...reference, path: 'public/assets/models/R01.glb' });
   for (const name of ['credits/media.html', 'credits/notices.txt', 'index.html']) files.set(name, null);
   assert(vite['index.html']?.isEntry, 'Missing production game shell');
+  if (includesGuide) {
+    assert(vite['manual/index.html']?.isEntry, 'Missing player manual');
+    for (const name of ['manual/index.html', 'guides/network-quest-faq.txt', 'guides/frontispiece.webp', 'guides/titans-field-sheet.pdf']) files.set(name, null);
+    for (const specimen of ['PR021', 'PR043', 'PR061']) files.set('guides/bench/' + specimen + '.webp', null);
+    for (const asset of manifest.assets) {
+      const room = /^spec001:ASSET-ARCH-(R[0-9]{2})$/.exec(asset.assetId)?.[1];
+      if (room) {
+        files.set('guides/rooms/' + room + '.webp', null);
+        files.set('guides/rooms/' + room + '-thumb.webp', null);
+      }
+    }
+  }
   for (const chunk of Object.values(vite)) {
     for (const name of [chunk.file, ...(chunk.css ?? []), ...(chunk.assets ?? [])]) {
       assert(bundlePath.test(name), 'Unapproved generated browser file');
@@ -109,7 +121,8 @@ async function client(source, game, stage) {
   const dist = path.join(source, 'dist');
   const vite = await json(path.join(dist, '.vite/manifest.json'));
   const parity = await json(path.join(source, 'assets-src/rooms/R01-animation-parity.json'));
-  const files = planClient(await json(path.join(source, 'assets-src/manifest.json')), parity.exportStructure['R01.glb'], vite);
+  const files = planClient(await json(path.join(source, 'assets-src/manifest.json')), parity.exportStructure['R01.glb'], vite,
+    existsSync(path.join(source, 'manual/index.html')));
   const actual = await tree(dist);
   assert.deepEqual(new Set(actual), new Set([...files.keys(), '.vite/manifest.json']), 'Unexpected or absent client distribution file');
   const distribution = [];
@@ -124,7 +137,7 @@ async function client(source, game, stage) {
     }
     const expected = files.get(name);
     if (expected) { assert.equal(hash, expected.sha256, name); assert.equal((await lstat(file)).size, expected.bytes, name); }
-    if (name.startsWith('credits/')) assert.equal(hash, await hashFile(path.join(source, 'public', name)), name);
+    if (name.startsWith('credits/') || name.startsWith('guides/')) assert.equal(hash, await hashFile(path.join(source, 'public', name)), name);
     await copyRegular(dist, name, path.join(game, name));
   }
   return digest(JSON.stringify(distribution));

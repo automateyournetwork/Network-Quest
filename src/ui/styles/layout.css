@@ -73,6 +73,7 @@
   .nq-game-chrome .nq-game-location { grid-area: 1 / 1 / 2 / 3; }
   .nq-game-chrome .nq-save-indicator { grid-area: 1 / 3 / 2 / 5; text-align: end; }
   .nq-game-chrome button { padding-inline: 4px; }
-  .nq-game-chrome button:first-of-type { grid-area: 2 / 1 / 3 / 4; }
+  .nq-game-chrome button:first-of-type { grid-area: 2 / 1 / 3 / 3; }
+  .nq-game-chrome .nq-guides-button { grid-area: 2 / 3; }
   .nq-game-chrome button:last-of-type { grid-area: 2 / 4; }
 }

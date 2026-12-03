@@ -208,7 +208,7 @@ export function createIntroductionApplication(host: HTMLElement) {
     };
     let roomId: string | null = null;
     const onView = (view: Parameters<typeof shell.render>[0] | null, originalCapture?: Parameters<typeof shell.render>[1]) => {
-      if (view) { shell.render(view, originalCapture); frame.sync(!!state.runtime.game); }
+      if (view) { shell.render(view, originalCapture); frame.sync(state.runtime.game?.world.roomId ?? null); }
     };
     const grayAdapter = createRoomAdapter({ pool, dispatcher: bus, renderers: { three: graybox }, onView });
     const threeRenderer: RoomRenderer<RoomResource> = { reuseView: true,
@@ -589,7 +589,7 @@ export function createIntroductionApplication(host: HTMLElement) {
     }
     controls.render(controlsHost, presentation, preferenceMessage, { authenticated: matchingPreferenceSession(),
       busy: !!preferenceOperation || accountSettings?.busy === true || autosave?.state.kind === 'updating', reviewRequired: preferenceReviewRequired });
-    frame.sync(!!game, renderFocus);
+    frame.sync(game?.world.roomId ?? null, renderFocus);
     // A migration notice owns focus until the player resumes the installed room.
     if (focusRoom) {
       const heading = panels.shell.element.querySelector('h1');

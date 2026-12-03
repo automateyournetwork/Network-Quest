@@ -1,6 +1,6 @@
 # Deploying the Spec001 game package
 
-**Public website release is on hold.** On November 29 the owner withdrew public release authorization. Only the existing access-controlled staging URL, its registered callbacks and private game resources are in scope. Completing Spec001 tests does not authorize a live game or media upload, public route, detail page or listing change. Spec 001a must precede public activation and the owner must authorize it again. The intended future public location is `/arcade/network_quest/`. Its routing and registration belong to that later work. The default-prefix archive and its earlier integration examples remain versioned private handoff artifacts. [Staging evidence](evidence/spec001/staging.md) · [Package integration](../release/INTEGRATION.md)
+**December 3, 2026.** After local review of Spec001a, the owner authorized the combined Physical Layer release, an arcade feature card and a production dossier. The public landing is `/arcade/network-quest/`. The game, both registered callbacks and the player library use `/arcade/play/network-quest/`. The November staging records describe the earlier authorization. T169 and T170 track the actual public results. [Staging evidence](evidence/spec001/staging.md) · [Package integration](../release/INTEGRATION.md)
 
 ## Receive and stage a version
 

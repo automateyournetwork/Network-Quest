@@ -194,3 +194,11 @@ main:has(> .nq-game) { max-width: none; margin: 0; padding: 0; }
 .nq-game .nq-sticky-close { min-width:45px!important; min-height:45px!important; }
 /* Wrapped panel controls must not stick on top of each other at enlarged text. */
 @media (max-width:800px) { .nq-game .nq-panel-game { position:static; } }
+
+.nq-game .nq-guide-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 1.3em; padding:.4em 0; }
+.nq-game .nq-guide-links p { flex-basis:100%; margin:.4em 0; }
+.nq-game .nq-guide-links a { display:inline-flex; align-items:center; min-height:44px; text-underline-offset:.18em; }
+.nq-game .nq-guide-links a[hidden] { display:none; }
+.nq-game [aria-label="Player guides"] { width:min(31em,calc(100% - 28px)); }
+.nq-game [aria-label="Player guides"] .nq-guide-links { display:grid; }
+.nq-game [aria-label="Player guides"] .nq-guide-links a { border-top:1px solid #63716a; }

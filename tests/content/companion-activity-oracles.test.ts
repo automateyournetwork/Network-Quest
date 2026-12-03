@@ -73,6 +73,7 @@ function object(value: unknown): Value {
 
 // The Nov 29 decisions record human acceptance, scoped provider assumptions and the live-release hold. The T092
 // authoring fixtures still identify the original published documents at eaf004b4.
+// The Dec 3 review adds the preproduction status and the Spec001a player guide links.
 // Keep both seals so edits to either the fixture or the current teaching contract fail.
 const reviewedDocumentRevisions: Record<string, readonly [string, string]> = {
   '.specify/memory/constitution.md': [
@@ -81,15 +82,15 @@ const reviewedDocumentRevisions: Record<string, readonly [string, string]> = {
   ],
   'SPEC.md': [
     '67fecc690bad020b8a3aa0590e6d394ff3a3a3bece14001efb1d5955a3bd448c',
-    'c21fc5af9dd14b2d2a8a78ab69c8628e4f3f71823f12c9a093c3374d7f20a60e',
+    '030e5fde6b5b5184cf370b8b0d3d5f306f1fef8f4f7e35e687ba3f30d9e68a7c',
   ],
   'PLAN.md': [
     'fa3ef64053d72f51402bd5e637b91c5ddf6853430e114e64ec2b3c0df7773302',
-    'e06a1597816227e8e7db2d82af3f428128656ed0ca6419da1456356d3876c4b3',
+    '720fed984624ace6ed3bf221ca74d1318efd621f3ef49b47441485653520c9c5',
   ],
   'specs/001-physical-layer-underworld/spec.md': [
     '8500b835c59eb7a7ee11b89b14121e84b27385fe3a837f23511fbe7f35d145d7',
-    '2156298eb21b46914537d49b2779e1eff79ca7ecabedc8edabdc6b4bcccc3334',
+    'ec70736f09f1f03cbde0ea2779b92c59c7c272d46b51fb5e48d93edee6538255',
   ],
   'specs/001-physical-layer-underworld/contracts/gameplay.md': [
     'afb6314a9519446ec6d296eb4d27827f82b99e1c0adad6e5bc45082cb0033bb2',

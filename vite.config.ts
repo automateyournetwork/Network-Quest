@@ -61,7 +61,7 @@ function frontendBoundary(preview = false): Connect.NextHandleFunction {
         && beneath(resolved, path.join(root, 'content/spec001'));
       const allowed = roots.some((directory) => beneath(resolved, directory))
         || authoredContent
-        || (!preview && resolved === path.join(root, 'index.html'))
+        || (!preview && ['index.html', 'manual', 'manual/index.html'].some(name => resolved === path.join(root, name)))
         || resolved === (preview ? path.join(root, 'dist') : root);
       if (!allowed || privatePath(path.relative(root, resolved))) {
         res.writeHead(404, { 'Cache-Control': 'no-store' }).end();
@@ -103,6 +103,11 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     manifest: true,
+    rolldownOptions: {
+      input: { index: path.join(root, 'index.html'), manual: path.join(root, 'manual/index.html') },
+      // Shared modules such as three.module must keep the package's plain chunk names.
+      output: { chunkFileNames: chunk => 'assets/' + chunk.name.replaceAll('.', '-') + '-[hash].js' },
+    },
     target: 'es2022',
     sourcemap: false,
     emptyOutDir: true,

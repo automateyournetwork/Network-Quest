@@ -12,6 +12,8 @@ The owner withdrew permission for public website release on November 29. All pro
 
 The owner accepted all human reviews of the presented Spec001 candidate on November 29. The decision covers media and its integrated use, independent teaching review, beginner and usability review, and whole-episode satisfaction. The original findings and the unmeasured beginner timing target are recorded separately. Technical and operational acceptance follows the gate ledger. [Owner decision and candidate](docs/evidence/spec001/owner-disposition-2026-11-29.md)
 
+Spec001a adds a second Vite entry for the book, registered room data for its atlas and a standalone text FAQ. Verify both through the nested game path and the package allowlist before the combined candidate proceeds from local review. [Companion requirements and edition workflow](specs/001a-player-guides/spec.md)
+
 ## Starting evidence (kickoff observations)
 
 - The separate public Network-Quest repository exists; the website repository is closed source and remains independent.

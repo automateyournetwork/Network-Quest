@@ -30,6 +30,12 @@ With first-time operator provisioning, explicitly open the dedicated game file t
 
 Set up encrypted application and independent ledger backups, keys, monitoring, write drain, restore tests and planned rollback using the supplied operations guide and `private/server/bin/{backup,restore}.php`. Keep private state and keys out of both release directories and package archives. Public provider and host validation belongs to the staged candidate. [Operational commands](../docs/operations.md)
 
+## Player guides
+
+A Spec001a checkout builds the manual, ASCII FAQ, Titan’s printable PDF and illustrated room and instrument plates beneath the game path. All files under `guides/` must match the checkout byte for byte. The inspection bench reads the same three prop GLBs as the game. The editable artwork, generators and provenance are in `assets-src/spec001a/` at the package’s code revision.
+
+In the extracted candidate, open **Guides** from an adventure, follow the current room into its atlas entry, open the foldout and check the FAQ in its own tab. Return to the original notebook and check its contents. Open **The inspection bench** from Contents to check the instrument plates and rotation. Owner review of the local build precedes packaging for public activation.
+
 ## Source and attribution
 
 The game serves the media register and complete software notices at `credits/media.html` and `credits/notices.txt` under its game path. Original materials retain the root LICENSE, LICENSE-ASSETS and NOTICE. From the extraction root, use `node tools/fetch-sources.mjs --list` to list the index, and `node tools/fetch-sources.mjs --dir DIRECTORY` to retrieve the independently versioned media sources into an existing directory. A repeat using `--verify` rehashes the files offline. Use the repository and media commit in the release manifest for the public sources and revision-specific rights records. The client parity hash includes Vite's private build manifest, distributed as `metadata/vite-manifest.json`. [Retrieval instructions](../docs/source-retrieval.md)

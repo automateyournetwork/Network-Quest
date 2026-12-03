@@ -12,6 +12,12 @@ development tests use disposable synthetic accounts. Real provider sign-in,
 human review and live release have their own acceptance records.
 [Implementation status](docs/implementation/HANDOFF.md) · [Constitution](.specify/memory/constitution.md) · [Spec001](SPEC.md) · [Plan](PLAN.md)
 
+## Player’s library
+
+During play, choose **Guides** in the top bar. **Open this room in the field guide** opens your current room’s illustrated atlas page in another tab. The same window offers the manual cover, the ASCII walkthrough and the search text for your room. You can also reach the guides from **Game**, including while your notebook is open.
+
+The manual’s Contents includes the atlas and **The inspection bench**, where you can turn three instruments from the adventure. The atlas links to **Titan’s foldout field sheet**, a two-sided printable route map and repair ticket. Append `manual/` or `guides/network-quest-faq.txt` to the local game URL to read either edition independently. [Spec001a and edition maintenance](specs/001a-player-guides/spec.md)
+
 ## Build and play from a public checkout
 
 Clone the Spec001 branch into a new directory. The checkout contains the game,

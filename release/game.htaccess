@@ -14,7 +14,7 @@ RewriteRule ^api/v1(?:/.*)?$ api/v1/index.php [END]
     Header set X-Content-Type-Options "nosniff"
     Header set Referrer-Policy "no-referrer"
   </FilesMatch>
-  <FilesMatch "\.(?:html|json|mp3|png|webp|glb|txt)$">
+  <FilesMatch "\.(?:html|json|mp3|png|webp|glb|txt|pdf)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
   <FilesMatch "-[A-Za-z0-9_-]{8}\.(?:js|css)$">
