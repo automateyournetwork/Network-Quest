@@ -4,7 +4,7 @@
   "loopCap": 200,
   "loopsStarted": 188,
   "activeTask": null,
-  "status": "preproduction_complete",
+  "status": "closed_and_tested_preproduction",
   "completedTasks": [
     "T001",
     "T002",
@@ -194,7 +194,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Owner handoff for Spec 001a. T169 and T170 require completion of Spec 001a and later express public release authorization.",
+  "nextAction": "Owner can clear the Spec001 run and start Spec 001a. T169 and T170 await completion of Spec 001a and subsequent explicit public release approval.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -207,8 +207,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "69d66c0cf19e766b6194730528891465e23f8ef0",
-    "scope": "Google deletion passed in the game and in the host ledger. The provider matrix records 22 observed passes and two owner-assumed cross-device outcomes. The GitHub staging game-account deletion remains.",
+    "lastPushedCommit": "28909067980bd0465544e6cc0700950f3a99c025",
+    "scope": "All 168 preproduction tasks and gates G0 through G6 passed. Both native staging game deletions have distinct, independently verified receipts. The owner received the readiness notice for Spec 001a. Public activation and G7 remain held.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -961,6 +961,7 @@
       "T170"
     ],
     "sourceRevision": "863e570b52831024d387972d7c152672832b090d",
-    "evidence": "docs/evidence/spec001/release-readiness.md"
+    "evidence": "docs/evidence/spec001/release-readiness.md",
+    "closedByOwnerOn": "2026-12-03"
   }
 }

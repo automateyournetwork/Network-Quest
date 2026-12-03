@@ -1,6 +1,6 @@
 # Tasks: Spec001 — The Underworld (Physical Layer)
 
-**December 3, 2026 · Preproduction accepted, 168 of 168 tasks.** T057, T058, T163 and T168 closed under their original assignments. The two remaining checklist entries cover public release and live smoke. T169 and T170 await Spec 001a and subsequent explicit release direction. [Gate decisions](../../docs/evidence/spec001/gates.md) · [Release readiness](../../docs/evidence/spec001/release-readiness.md)
+**December 3, 2026 · Spec001 closed and tested for preproduction. All 168 of 168 tasks in scope are accepted.** T057, T058, T163 and T168 closed under their original assignments. The two remaining checklist entries cover public release and live smoke. T169 and T170 await Spec 001a and subsequent explicit release direction. [Gate decisions](../../docs/evidence/spec001/gates.md) · [Release readiness](../../docs/evidence/spec001/release-readiness.md)
 
 **Branch**: `001-physical-layer-underworld` | **Created**: 2026-11-25
 **Input directory**: `/Users/john.capobianco/Network-Quest/specs/001-physical-layer-underworld/`

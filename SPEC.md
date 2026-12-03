@@ -1,6 +1,8 @@
 # Network Quest — Spec001: The Underworld
 
-Version 0.1 · Kickoff specification · 2026-11-24 · Current candidate in technical acceptance
+Version 0.1 · Kickoff specification · 2026-11-24
+
+**Closed and tested for preproduction on December 3, 2026.** All 168 preproduction tasks are accepted. T169 (public deployment) and T170 (live verification and G7 closeout) await Spec 001a and subsequent explicit release approval. [Task checklist](specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](docs/evidence/spec001/gates.md)
 
 Copyright 2026 John Capobianco. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SPDX-License-Identifier: CC-BY-4.0.
 

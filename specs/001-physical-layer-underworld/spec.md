@@ -2,7 +2,7 @@
 
 **Feature Branch**: `001-physical-layer-underworld`
 **Created**: 2026-11-25
-**Status**: Implemented candidate in technical acceptance. See the current [gate ledger](../../docs/evidence/spec001/gates.md).
+**Closed and tested for preproduction on December 3, 2026.** All 168 preproduction tasks are accepted. T169 and T170 remain open for public deployment and live verification after Spec 001a and subsequent explicit release approval. [Gate decisions](../../docs/evidence/spec001/gates.md)
 **Input**: User description: "now use the SPEC.md to start the project with the first spec"
 
 **Authority**: [Network Quest constitution v0.3.0](../../.specify/memory/constitution.md).

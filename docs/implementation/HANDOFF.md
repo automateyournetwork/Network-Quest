@@ -24,7 +24,7 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 
 ## Current position — 2026-12-03
 
-**Ready for Spec 001a. All 168 preproduction tasks are accepted.** T057 verified both real providers. T058 closed the world and save gate. T163 joined the owner’s November 29 review with the technical evidence. T168 verified the package, recovery evidence, rollback plan and protected staging. G0 through G6 passed in 188 of the 200 allowed logical loops. T169 and T170 are held until after Spec 001a and a later explicit public release instruction. [Task checklist](../../specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](../evidence/spec001/gates.md) · [Release readiness](../evidence/spec001/release-readiness.md)
+**Spec001 is closed and tested for preproduction.** The owner can clear this run and start Spec 001a. All 168 preproduction tasks are accepted. T057 verified both real providers. T058 closed the world and save gate. T163 joined the owner’s November 29 review with the technical evidence. T168 verified the package, recovery evidence, rollback plan and protected staging. G0 through G6 passed in 188 of the 200 allowed logical loops. T169 and T170 are held until after Spec 001a and a later explicit public release instruction. [Task checklist](../../specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](../evidence/spec001/gates.md) · [Release readiness](../evidence/spec001/release-readiness.md)
 
 Both providers completed fresh deletion-purpose authentication. Each deletion returned a game confirmation and produced a distinct completed operation receipt. After the Google deletion the original GitHub Workshop save survived byte for byte at revision 4. After the GitHub deletion the protected store contained zero game accounts, identities and slots. Both deletion markers and their receipts remained. [Provider evidence](../evidence/spec001/real-providers.md#execution-record)
 
@@ -33,7 +33,7 @@ The extended provider matrix records 23 observed passes, two cross-device restor
 The coordinator sent the requested readiness notice to the owner on December 3 after verifying all 168 preproduction tasks.
 
 <!-- current public checkpoint -->
-Previous reviewed checkpoint: `69d66c0cf19e766b6194730528891465e23f8ef0`. It recorded Google’s confirmed deletion and the surviving GitHub slot. The closeout above adds the independently verified GitHub deletion.
+Latest reviewed GitHub checkpoint: `28909067980bd0465544e6cc0700950f3a99c025`. All 168 preproduction tasks and gates G0 through G6 passed. Both native staging game deletions have distinct, independently verified receipts. The owner received the readiness notice for Spec 001a. Public activation and G7 remain held.
 <!-- end current public checkpoint -->
 
 ### December 2 and 3 test history
