@@ -1183,6 +1183,58 @@
         "githubContiguousAcknowledgments": 4,
         "githubRevision4BytesMatched": true,
         "providerPassesAdded": 1
+      },
+      {
+        "dayUTC": "2026-12-03",
+        "provider": "github",
+        "case": "Same-account deletion reauthorization and confirmed service result",
+        "browser": "Previously authenticated muted Mac test profile",
+        "originalRunOwnership": "Zero baseline before the two run-owned accounts. Both account commitments, first receipts and four revision-4 writes had matched. GitHub remained intact after the Google deletion.",
+        "nativeTarget": {
+          "room": "R02",
+          "revision": 4,
+          "notes": "H-kit",
+          "kit": true,
+          "photon": true,
+          "explicitlyRestoredUTC": "2026-12-03T16:29:18.096128+00:00"
+        },
+        "nativePurposeReauthRequestedUTC": "2026-12-03T16:29:34.112671+00:00",
+        "officialProviderWindowObserved": true,
+        "deletionReadyGameStateUTC": "2026-12-03T16:29:39.757987+00:00",
+        "callbackWindowCapturedByNativeSampler": false,
+        "singleFinalConfirmationUTC": "2026-12-03T16:29:41.196373+00:00",
+        "nativeResult": "Account deletion confirmed",
+        "nativeResultObservedUTC": "2026-12-03T16:29:45.056987+00:00",
+        "gameReturnedToGuest": true,
+        "hostOperationReceiptAndLedgerCompletionUTC": "2026-12-03T16:29:43Z",
+        "hostComparisonUTC": "2026-12-03T17:04:15.275624+00:00",
+        "hostComparisonReadOnly": true,
+        "gameHTTPRequestsByHostComparison": 0,
+        "completedOperationsWithDistinctMarkers": 2,
+        "previousGoogleCompletionPreserved": true,
+        "remainingGameAccounts": 0,
+        "remainingProviderIdentities": 0,
+        "remainingGameSaveSlots": 0,
+        "providerPassesAdded": 1,
+        "hostAccessCorrelation": {
+          "start": {
+            "utc": "2026-12-03T16:29:34Z",
+            "status": 200
+          },
+          "registeredCallback": {
+            "utc": "2026-12-03T16:29:36Z",
+            "status": 200
+          },
+          "sessionRead": {
+            "utc": "2026-12-03T16:29:37Z",
+            "status": 200
+          },
+          "delete": {
+            "utc": "2026-12-03T16:29:43Z",
+            "status": 204,
+            "requestCount": 1
+          }
+        }
       }
     ],
     "earlierManifestRevisionAtRuleActivation": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
@@ -1203,8 +1255,17 @@
     "SAVE09": "Both providers: actual hosted HTTP 401 on Save, unsaved game and note retained, sign-in offered, original confirmed slot and receipts unchanged, same-account independent readback observed; prepared unknown-write cases cover retry.",
     "additionalSameDocumentSequence": "Original two-hour document through reauth and explicit discard remains unverified.",
     "crossDevice": "Accepted by the owner as two unverified assumptions.",
-    "rawBrowserObservationsPassed": 22,
+    "rawBrowserObservationsPassed": 23,
     "googleRawPassed": 12,
-    "githubRawPassed": 10
+    "githubRawPassed": 11,
+    "SAVE12": "Both run-owned staging accounts completed a fresh, purpose-specific provider authorization and a separate final deletion confirmation. Each native game showed Account deletion confirmed and Guest. The independent host comparison found a bound receipt for each operation and two completion markers, with zero remaining game accounts, identities and slots.",
+    "crossDeviceAssumptions": 2,
+    "supplementaryObservationsUnverified": 3,
+    "supplementaryCases": [
+      "Explicit GitHub provider refusal",
+      "Google full same-document two-hour expiry, reauthentication and discard",
+      "GitHub full same-document two-hour expiry, reauthentication and discard"
+    ],
+    "requiredProviderAcceptance": "Complete on protected staging"
   }
 }

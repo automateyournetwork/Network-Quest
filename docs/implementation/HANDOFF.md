@@ -24,9 +24,19 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 
 ## Current position — 2026-12-03
 
-**164 of 168 preproduction tasks accepted. One required staging check remains.** Google’s test game account was deleted after fresh same-account authorization. At 14:33:06 UTC staging recorded a completed deletion with the matching operation receipt. An independent read verified that only the original GitHub account remained, with its exact revision-4 Workshop save and four receipts. T057 still needs the corresponding GitHub game-account deletion and receipt. T058 records the world and save gate, T163 the episode gate, and T168 preproduction readiness. All requested human reviews are accepted. Public tasks T169 and T170 remain held until after Spec 001a and renewed release authorization. [Task checklist](../../specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](../evidence/spec001/gates.md)
+**Ready for Spec 001a. All 168 preproduction tasks are accepted.** T057 verified both real providers. T058 closed the world and save gate. T163 joined the owner’s November 29 review with the technical evidence. T168 verified the package, recovery evidence, rollback plan and protected staging. G0 through G6 passed in 188 of the 200 allowed logical loops. T169 and T170 are held until after Spec 001a and a later explicit public release instruction. [Task checklist](../../specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](../evidence/spec001/gates.md) · [Release readiness](../evidence/spec001/release-readiness.md)
 
-The December 3 review traced the disputed checks to the specification. Closing each actual sign-in window preserved the guest adventure and satisfies SAVE01 and AC11. On November 30 both actual sessions expired, rejected Save, retained the dirty notebook entry and offered sign-in. Both prior saves remained at revision 4 with their original receipts. Fresh sign-ins subsequently recovered both slots. This covers SAVE09. The explicit GitHub consent-refusal path and the two extended uninterrupted post-expiry returns retain their raw QA results. [Sign-in and single-slot contract](../../SPEC.md#sign-in-experience) · [Acceptance evidence](../evidence/spec001/acceptance-matrix.md#one-slot-regression)
+Both providers completed fresh deletion-purpose authentication. Each deletion returned a game confirmation and produced a distinct completed operation receipt. After the Google deletion the original GitHub Workshop save survived byte for byte at revision 4. After the GitHub deletion the protected store contained zero game accounts, identities and slots. Both deletion markers and their receipts remained. [Provider evidence](../evidence/spec001/real-providers.md#execution-record)
+
+The extended provider matrix records 23 observed passes, two cross-device restores accepted by the owner as unverified assumptions, and three supplemental observations still unverified. The latter are explicit GitHub consent refusal and the uninterrupted post-expiry return for each provider. Both real window cancellations and both expired Saves met the product criteria. The original notebooks survived cancellation and expiry, the game offered sign-in, and fresh sign-ins restored the original slots. [Acceptance matrix](../evidence/spec001/acceptance-matrix.md#one-slot-regression)
+
+The coordinator sent the requested readiness notice to the owner on December 3 after verifying all 168 preproduction tasks.
+
+<!-- current public checkpoint -->
+Previous reviewed checkpoint: `69d66c0cf19e766b6194730528891465e23f8ef0`. It recorded Google’s confirmed deletion and the surviving GitHub slot. The closeout above adds the independently verified GitHub deletion.
+<!-- end current public checkpoint -->
+
+### December 2 and 3 test history
 
 The owner signed into GitHub in the second test browser. At 10:44 Toronto time it restored the original Workshop slot, inspection kit and Photon clue. An independent read of staging verified both original accounts, both saved payloads at revision 4 and four acknowledged writes per account. The first December 2 idle trials then lost both original game windows before Save. Both providers returned fresh sign-in confirmations in a second pair of windows. Those windows also disappeared before a new interval could start. The dedicated browsers then reached both official sign-in forms. Google asked for an identifier and GitHub showed a password field. At 11:07 Toronto time both trials were waiting for an interactive sign-in, with neither two-hour interval running. On the isolated Mac test desktop, Safari opened the protected game and followed its Save button to the official Google Accounts sign-in screen. The coordinator sent the owner the local desktop launcher. The original game remains open for the return. Neither new two-hour interval had started at this handoff.
 
@@ -34,11 +44,7 @@ On December 3 the owner completed Google sign-in on the test desktop. The previo
 
 At 09:39 Toronto time the regular Mac session was locked. Loop 186 retained the previously authenticated GitHub test profile for the final game-account operation. The coordinator asked the owner to unlock the Mac.
 
-The worker stopped the optional December 3 idle trial before its first Save when the product trace was resolved. The formal handoff is pending. The provider record now contains 22 observed passes and two owner-accepted, unverified cross-device outcomes. The run has used 188 of 200 logical loops. [Provider matrix](../evidence/spec001/real-providers.md#execution-record)
-
-<!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `da62d0eba50613c01605e6b27920fec8c3b7b68c`. The product acceptance criteria for real cancellation and expiry passed. Google staging game-account deletion was confirmed with a matching operation receipt. The original GitHub revision-4 save survived.
-<!-- end current public checkpoint -->
+The optional interval stopped before Save. After the normal Mac unlock, the game restored the original GitHub Workshop slot and confirmed its deletion at 16:29:45 UTC.
 
 ### Earlier checkpoints from November 29 and 30
 
@@ -324,7 +330,7 @@ Loop 184/T167: The revised package passed 92 local HTTPS checks and direct named
 Loop 185/T168: The revised artifact, all 39,163 checksums and the rollback handoff are verified. Pre-publication acceptance remains open. [Verification](loops/185-T168.md).
 
 <!-- current production assignments -->
-Loop 186 owns the remaining real-provider cases for T057. Loop 184 corroborated the two saved slots at 20:49 UTC and can verify them after the browser recoveries and game-account deletions.
+All preproduction assignments are closed. Loop 186 recorded both native deletions. Loop 184 independently verified their receipts and the resulting staging store.
 <!-- end current production assignments -->
 
 Loop 128 corrected the PR024 and PR030 distance plaques to 85 m and 95/100 m during the Rift art review. The coordinator inspected the revised Firefox captures, verified the full updated seal and reran the fragment audit. [Correction and changed paths](../evidence/spec001/prop-production/T111/metre-correction.json).
@@ -415,7 +421,7 @@ Preserve raw evidence whitespace; check authored source separately.
 
 ## External evidence
 
-The hosting and registration audits passed on November 29. The outstanding provider observations and their owners are listed under [Current position](#current-position--2026-12-02). The earlier observations below preserve the audit history. [Host assessment](../evidence/spec001/host.md) · [Registration assessment](../evidence/spec001/provider-preflight.md) · [Current provider results](../evidence/spec001/real-providers.md#execution-record)
+The hosting and registration audits passed on November 29. The provider acceptance decision is recorded under [Current position](#current-position--2026-12-03). The earlier observations below preserve the audit history. [Host assessment](../evidence/spec001/host.md) · [Registration assessment](../evidence/spec001/provider-preflight.md) · [Current provider results](../evidence/spec001/real-providers.md#execution-record)
 
 ### Earlier hosting, provider and media audits
 

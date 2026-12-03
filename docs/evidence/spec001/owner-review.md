@@ -1,6 +1,6 @@
 # Play the Underworld · owner review
 
-**Whole-episode review accepted by the owner on November 29, 2026.** The guest candidate presented for T163 runs from the Arrival Lift to the Iron Threshold. Its public client revision is `15abb7bed50b80807215cd2f2e046e49fe9a9dd5`. The owner’s explicit decision closes the human review of the episode. The earlier host and provider gates still govern aggregate G6 acceptance. [Owner’s exact instruction and scope](owner-disposition-2026-11-29.md) · [Public candidate](https://github.com/automateyournetwork/Network-Quest/tree/15abb7bed50b80807215cd2f2e046e49fe9a9dd5)
+**T163 and G6 passed on December 3, 2026.** The November 29 owner decision accepted whole-episode satisfaction for the presented candidate. The world, provider, media and refinement evidence now completes the earlier technical gates. [Owner disposition](owner-disposition-2026-11-29.md) · [Gate decisions](gates.md)
 
 ## Play
 
@@ -39,6 +39,6 @@ In the Arrival Lift, pressing **W** or selecting **Walk** left the owner unsure 
 
 John Capobianco accepted all human reviews and directed work to continue through completion. This records the owner’s satisfaction with Spec001. The November 28 account above is the available first-person gameplay detail. The November 29 decision adds no particular route, ending, browser or session duration. The technical and beginner records identify what can be attributed to each source. [Owner disposition](owner-disposition-2026-11-29.md) · [Technical review](technical-review.md) · [Beginner record](beginner-playthrough.md)
 
-The contributor and browser checks cover playable routes, endings, local one-slot saves, media and access. Host limits, recovery controls and provider registrations passed. Single-device sign-in, save/return, account isolation and reauthentication remain outstanding. The owner accepted cross-device restoration as an unverified assumption. T163’s aggregate G6 decision awaits that technical evidence. [Acceptance matrix](acceptance-matrix.md) · [Gate decisions](gates.md)
+The contributor and browser checks verified the playable routes, endings, one-slot saves, media and access. Protected staging verified real-provider sign-in, save/return, account isolation and fresh same-account deletion. The owner’s cross-device assumption is recorded separately. [Acceptance matrix](acceptance-matrix.md) · [Gate decisions](gates.md)
 
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.

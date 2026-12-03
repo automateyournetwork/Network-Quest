@@ -3,8 +3,8 @@
   "authorizedAt": "2026-11-25",
   "loopCap": 200,
   "loopsStarted": 188,
-  "activeTask": "186/T057 holds the remaining real provider cases. T167 is accepted and its read-only verifier can rejoin for the next observed account action.",
-  "status": "running",
+  "activeTask": null,
+  "status": "preproduction_complete",
   "completedTasks": [
     "T001",
     "T002",
@@ -62,6 +62,8 @@
     "T054",
     "T055",
     "T056",
+    "T057",
+    "T058",
     "T059",
     "T060",
     "T061",
@@ -166,31 +168,24 @@
     "T160",
     "T161",
     "T162",
+    "T163",
     "T164",
     "T165",
     "T166",
-    "T167"
+    "T167",
+    "T168"
   ],
   "blockedTasks": [],
-  "lastLoopNote": "docs/implementation/loops/186-T057.md",
-  "activeLoops": [
-    {
-      "loop": 186,
-      "task": "T057",
-      "agent": "/root/loop186_t057",
-      "scope": "Verify the remaining real single-device provider journeys with the designated identities.",
-      "status": "Finish the authorized GitHub staging game-account deletion with fresh same-account authentication. Corroborate its operation-specific receipt and removal, then reconcile T057, T058, T163 and T168. Public activation stays held.",
-      "note": "docs/implementation/loops/186-T057.md"
-    }
-  ],
+  "lastLoopNote": "docs/implementation/loops/185-T168.md",
+  "activeLoops": [],
   "gates": {
     "G0": "passed",
     "G1": "passed",
-    "G2": "pending",
-    "G3": "pending",
-    "G4": "pending",
-    "G5": "pending",
-    "G6": "pending",
+    "G2": "passed",
+    "G3": "passed",
+    "G4": "passed",
+    "G5": "passed",
+    "G6": "passed",
     "G7": "pending"
   },
   "g0PreparationOrder": [
@@ -199,7 +194,7 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "The machine hosting the previously signed-in GitHub test window is locked. On normal Mac unlock, original loop 186 will finish GitHub staging game-account reauthentication and deletion. Verify the distinct receipt, then join T057/T058/T163/T168. All public game routes remain held.",
+  "nextAction": "Owner handoff for Spec 001a. T169 and T170 require completion of Spec 001a and later express public release authorization.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
     "date": "2026-11-29",
@@ -212,8 +207,8 @@
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "da62d0eba50613c01605e6b27920fec8c3b7b68c",
-    "scope": "The product acceptance criteria for real cancellation and expiry passed. Google staging game-account deletion was confirmed with a matching operation receipt. The original GitHub revision-4 save survived.",
+    "lastPushedCommit": "69d66c0cf19e766b6194730528891465e23f8ef0",
+    "scope": "Google deletion passed in the game and in the host ledger. The provider matrix records 22 observed passes and two owner-assumed cross-device outcomes. The GitHub staging game-account deletion remains.",
     "releaseDeployed": false
   },
   "pendingReviews": [
@@ -485,32 +480,7 @@
     "instruction": "I am going to bed try to loop to 100% please no brakes I will be back in the am",
     "scope": "Continue authorized independent implementation and verification; retain actual human/provider/release acceptance. No routine permission questions."
   },
-  "pendingTaskJoins": [
-    {
-      "loop": 187,
-      "task": "T058",
-      "agent": "/root/loop187_t058",
-      "scope": "Verify the twelve-room graph, endings and local single-slot behavior and reconcile G2 with the external real-provider joins.",
-      "status": "G0/G1 and the local world passed. Join the remaining real provider and account checks under the narrowed T057 scope.",
-      "note": "docs/implementation/loops/187-T058.md"
-    },
-    {
-      "loop": 183,
-      "task": "T163",
-      "agent": "/root/loop183_t163",
-      "scope": "Present the corrected playable episode and specific outstanding evidence for actual whole-episode owner review. Keep G6 pending until its inputs and human decision arrive.",
-      "status": "Owner human review complete. G6 awaits the remaining provider checks and upstream gate joins.",
-      "note": "docs/implementation/loops/183-T163.md"
-    },
-    {
-      "loop": 185,
-      "task": "T168",
-      "agent": "/root/loop185_t168",
-      "scope": "Bind the revised guest controls to the checksummed package and readiness evidence.",
-      "status": "Preproduction packaging and recovery verified. Finish independent protected-stage checks. Public activation, assets and listing held on all routes pending Spec 001a and fresh owner direction.",
-      "note": "docs/implementation/loops/185-T168.md"
-    }
-  ],
+  "pendingTaskJoins": [],
   "experienceDirection": {
     "date": "2026-11-27",
     "ownerQuestion": "and this is still a sierra kings quest style game right",
@@ -684,15 +654,15 @@
     "evidence": "docs/evidence/spec001/staging.md#retention-disclosure-update-on-the-protected-stage"
   },
   "usageSnapshot": {
-    "asOfToronto": "2026-12-03T09:40:15.784266-05:00",
-    "acceptedTasks": 164,
+    "asOfToronto": "2026-12-03T12:05:39.539998-05:00",
+    "acceptedTasks": 168,
     "totalTasks": 170,
     "loopsStarted": 188,
     "loopCap": 200,
-    "activeWorkerLoops": 1,
-    "hoursSinceRunStart": 188.182,
-    "approximateActiveHoursWithOverlapsRemoved": 54.314,
-    "recordedTokensIncludingCachedInput": 3606900536,
+    "activeWorkerLoops": 0,
+    "hoursSinceRunStart": 190.606,
+    "approximateActiveHoursWithOverlapsRemoved": 54.805,
+    "recordedTokensIncludingCachedInput": 3627729289,
     "method": "Original run snapshot plus post-handoff coordinator and worker session-counter deltas. Overlapping active intervals count once. Token totals include cached input and are not a billing calculation."
   },
   "providerTestAuthorization": {
@@ -703,11 +673,11 @@
     "operator": "Operator signs in using normal provider controls. No profile, credentials or session are copied."
   },
   "protectedProviderProgress": {
-    "observedPass": 22,
+    "observedPass": 23,
     "matrixCells": 28,
     "assumedCrossDevice": 2,
     "sourceRevision": "5a985a2fbb3f5521054541c620fec5783f6e52b1",
-    "acceptedSave": "Both original slots were independently verified at revision 4 before the authorized deletions. After Google deletion, the original GitHub slot was the sole remaining account save.",
+    "acceptedSave": "Both original slots reached revision 4 and were read back before their authorized deletion. The final protected store contained zero game accounts, identities and slots.",
     "returnFinding": "Both same-device full-browser returns passed. After the first Safari process exited, Google restored G-lift. After a controlled quit and verified process exit of the isolated Chrome browser, GitHub restored H-kit, the inspection kit and Photon evidence at revision 4 through ordinary title Continue.",
     "evidence": "docs/evidence/spec001/real-providers.md",
     "currentStagingRevision": "863e570b52831024d387972d7c152672832b090d",
@@ -912,7 +882,8 @@
         "preparedGuest": "R01/H-refusal",
         "officialFormOpenedUTC": "14:20:10",
         "operatorNotified": true
-      }
+      },
+      "outcome": "The optional timer stopped before its first Save. Both providers subsequently completed purpose-specific deletion."
     },
     "productTrace": {
       "verifiedOn": "2026-12-03",
@@ -924,15 +895,19 @@
         "Extended uninterrupted post-expiry reauthentication/discard/load on Google",
         "Extended uninterrupted post-expiry reauthentication/discard/load on GitHub"
       ],
-      "outstandingRequired": [
-        "GitHub fresh deletion-purpose authorization, confirmed game deletion and receipt"
-      ],
-      "evidence": "docs/evidence/spec001/acceptance-matrix.md"
+      "outstandingRequired": [],
+      "evidence": "docs/evidence/spec001/acceptance-matrix.md",
+      "SAVE12": "Both providers completed fresh deletion-purpose authentication. Each deletion returned a game confirmation and produced a distinct completed operation receipt. After the Google deletion the original GitHub Workshop save survived byte for byte at revision 4. After the GitHub deletion the protected store contained zero game accounts, identities and slots. Both deletion markers and their receipts remained."
     },
     "googleDeletion": {
       "confirmedAtUTC": "2026-12-03T14:33:06Z",
       "verifiedAtUTC": "2026-12-03T14:33:33.925359Z",
       "scope": "Run-created protected staging game account, identity and save removed. Its completed deletion marker matched its operation receipt. The original GitHub Workshop slot remained at revision 4 with four acknowledged writes."
+    },
+    "githubDeletion": {
+      "completedAtUTC": "2026-12-03T16:29:43Z",
+      "verifiedAtUTC": "2026-12-03T17:04:15.275624+00:00",
+      "scope": "Run-created GitHub staging game account, identity and save removed. Final store empty. Two completed markers and their respective receipts retained."
     }
   },
   "protectedStagingAcceptance": {
@@ -949,7 +924,7 @@
   "spec001aReadinessNotification": {
     "requestedBy": "Project owner",
     "dateUTC": "2026-11-29",
-    "status": "pending",
+    "status": "delivered",
     "recipient": "Original owner conversation",
     "message": "Ready for Spec 001a",
     "requiredTasks": [
@@ -964,6 +939,28 @@
       "T169",
       "T170"
     ],
-    "evidence": "docs/implementation/HANDOFF.md"
+    "evidence": "docs/implementation/HANDOFF.md",
+    "deliveredUTC": "2026-12-03T17:06:10.620675+00:00",
+    "delivery": "Readiness notice sent to the original owner conversation and the current user after 168/168, G0\u2013G6 and both independently verified deletion receipts."
+  },
+  "preproductionAcceptance": {
+    "dateUTC": "2026-12-03",
+    "acceptedTasks": 168,
+    "requiredTasks": 168,
+    "totalChecklistTasks": 170,
+    "loopsStarted": 188,
+    "loopCap": 200,
+    "finalTasks": [
+      "T057",
+      "T058",
+      "T163",
+      "T168"
+    ],
+    "heldPublicTasks": [
+      "T169",
+      "T170"
+    ],
+    "sourceRevision": "863e570b52831024d387972d7c152672832b090d",
+    "evidence": "docs/evidence/spec001/release-readiness.md"
   }
 }
