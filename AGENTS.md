@@ -1,6 +1,6 @@
 # Network-Quest Development Guidelines
 
-Auto-generated from all feature plans. Last updated: 2026-11-25
+Feature-plan baseline from November 25, 2026. The combined game and library shipped December 3. [Current release record](docs/evidence/spec001/release.md)
 
 ## Governing Contracts
 
@@ -12,15 +12,15 @@ Document changes do not automatically initiate implementation, publication or an
 
 ## Active Technologies
 
-- TypeScript 7.0.2, Node.js 26.13.1/npm11.20.0, local PHP8.4.28; actual client lock/build verified in T008. Composer lock/platform and isolated production install verified T009; remote CLI PHP8.4.28/SQLite3.54.1 verified; web PHP/private storage/locking/TLS/cron synthetic checks verified; retention remains open. + Vite 8.3.8, Three.js/@types 0.187.0, Vitest 5.1.2, Playwright 1.65.1, axe-core/Playwright 4.14.1, Ajv 8 with ajv-formats (Draft 2020-12); PHP google/apiclient ^2.20, league/oauth2-client ^2.10, opis/json-schema ^2.6; development PHPUnit ^12.5. Client installation/build tested; PHP dependencies installed/validated. Dedicated auth/save/settings/deletion services have isolated local verification; actual provider and production acceptance remain pending. (001-physical-layer-underworld)
+- TypeScript 7.0.2, Node.js 26.13.1/npm11.20.0, local PHP8.4.28; actual client lock/build verified in T008. Composer lock/platform and isolated production install verified T009; remote CLI PHP8.4.28/SQLite3.54.1 verified; web PHP, private storage, locking, TLS and scheduled backups verified. + Vite 8.3.8, Three.js/@types 0.187.0, Vitest 5.1.2, Playwright 1.65.1, axe-core/Playwright 4.14.1, Ajv 8 with ajv-formats (Draft 2020-12); PHP google/apiclient ^2.20, league/oauth2-client ^2.10, opis/json-schema ^2.6; development PHPUnit ^12.5. Client installation/build tested; PHP dependencies installed/validated. Dedicated auth/save/settings/deletion services passed local verification. Both production providers restored their separate saves. (001-physical-layer-underworld)
 
 ## Project Structure
 
 ```text
 src/               # Client foundation
-content/spec001/   # Authored episode data and explicit unfinished reservations
-assets-src/        # Editable native/generated sources; full episode production pending
-public/assets/     # Verified representative exports; no implied full media acceptance
+content/spec001/   # Authored episode data and its source records
+assets-src/        # Editable native and generated episode sources
+public/assets/     # Verified media exports for the published episode
 server/            # PHP route boundary and test harness
 tools/             # Content/build/test tooling
 tests/             # Verification suites
@@ -54,7 +54,7 @@ prepared SQL, typed units and explicit state transitions.
 
 ## Recent Changes
 
-- 001-physical-layer-underworld: Added TypeScript 7.0.2, Node.js 26.13.1/npm11.20.0, local PHP8.4.28; actual client lock/build verified in T008. Composer lock/platform and isolated production install verified T009; remote CLI PHP8.4.28/SQLite3.54.1 verified; web PHP/private storage/locking/TLS/cron synthetic checks verified; retention remains open. + Vite 8.3.8, Three.js/@types 0.187.0, Vitest 5.1.2, Playwright 1.65.1, axe-core/Playwright 4.14.1, Ajv 8 with ajv-formats (Draft 2020-12); PHP google/apiclient ^2.20, league/oauth2-client ^2.10, opis/json-schema ^2.6; development PHPUnit ^12.5. Client installation/build tested; PHP dependencies installed/validated. Dedicated auth/save/settings/deletion services have isolated local verification; actual provider and production acceptance remain pending.
+- 001-physical-layer-underworld: Added TypeScript 7.0.2, Node.js 26.13.1/npm11.20.0, local PHP8.4.28; actual client lock/build verified in T008. Composer lock/platform and isolated production install verified T009; remote CLI PHP8.4.28/SQLite3.54.1 verified; web PHP, private storage, locking, TLS and scheduled backups verified. + Vite 8.3.8, Three.js/@types 0.187.0, Vitest 5.1.2, Playwright 1.65.1, axe-core/Playwright 4.14.1, Ajv 8 with ajv-formats (Draft 2020-12); PHP google/apiclient ^2.20, league/oauth2-client ^2.10, opis/json-schema ^2.6; development PHPUnit ^12.5. Client installation/build tested; PHP dependencies installed/validated. Dedicated auth/save/settings/deletion services passed local verification. Both production providers restored their separate saves.
 
 <!-- MANUAL ADDITIONS START -->
 - Run automated browser and media checks with silent output. Use a muted test browser or a VM with audio disabled, and preserve the owner's foreground and in-memory game sessions.
@@ -68,6 +68,6 @@ prepared SQL, typed units and explicit state transitions.
 - The implementation skill follows explicit task execution batches across story sections. G6 leaves G7-dependent checks pending until packaging, recovery, staging and owner-initiated publication make them executable.
 - No next episode, installation, publication or provider registration is implied by planning artifacts. Follow the current user-authorized stage.
 - Audacity 4 sources are .aup4, with no legacy scripting pipe. Preserve genuine Blender/OpenAI/audio sources and actual human review evidence.
-- The November 29 owner decision permits protected staging and scoped reviewed GitHub feature-branch work. All live game routes, site assets and arcade listing changes are on hold, including the intended future /arcade/network_quest/ path. Public activation requires Spec 001a and later explicit owner direction. Preserve dirty work and exclude private operator and player data.
+- The December 3 owner release instruction superseded the November 29 public hold for Spec001 and Spec001a. The game, player library and arcade listing are live. Preserve private operator and player data and unrelated site assets. See `docs/evidence/spec001/release.md`.
 - The November 29 owner decision accepts every human review of the presented Spec001 candidate. See `docs/evidence/spec001/owner-disposition-2026-11-29.md` for its scope and attribution. Use the technical ledger for outstanding operational evidence.
 <!-- MANUAL ADDITIONS END -->

@@ -4,7 +4,7 @@
   "loopCap": 200,
   "loopsStarted": 188,
   "activeTask": null,
-  "status": "closed_and_tested_preproduction",
+  "status": "released",
   "completedTasks": [
     "T001",
     "T002",
@@ -173,7 +173,9 @@
     "T165",
     "T166",
     "T167",
-    "T168"
+    "T168",
+    "T169",
+    "T170"
   ],
   "blockedTasks": [],
   "lastLoopNote": "docs/implementation/loops/185-T168.md",
@@ -186,7 +188,7 @@
     "G4": "passed",
     "G5": "passed",
     "G6": "passed",
-    "G7": "pending"
+    "G7": "passed"
   },
   "g0PreparationOrder": [
     "T008",
@@ -194,22 +196,25 @@
     "T011",
     "T007 final reassessment"
   ],
-  "nextAction": "Owner can clear the Spec001 run and start Spec 001a. T169 and T170 await completion of Spec 001a and subsequent explicit public release approval.",
+  "nextAction": "Spec001 and Spec001a are live. Monitor the production service and scheduled recovery jobs.",
   "executionDirection": "docs/implementation/execution-direction.md",
   "publicationAuthorization": {
-    "date": "2026-11-29",
+    "date": "2026-12-03",
     "github": "Scoped reviewed commits and pushes to automateyournetwork/Network-Quest authorized; inspect staging and exclude private material.",
-    "deployment": "WITHDRAWN. Public website activation, assets, detail pages and arcade listings are held on every route, including /arcade/network_quest/. Spec 001a and a later explicit owner release direction are both required.",
+    "deployment": "On December 3 the owner authorized the combined Spec001 and Spec001a production release. The special arcade landing is `/arcade/network-quest/`. The game and its registered callbacks use `/arcade/play/network-quest/`.",
     "preservation": "No restart, loop reset, loss of dirty work, old-manifest execution, analytics/other-game/global-rule disruption.",
-    "productionAuthorized": false,
-    "nextPublicRouteIntent": "/arcade/network_quest/",
+    "productionAuthorized": true,
+    "nextPublicRouteIntent": "/arcade/network-quest/",
     "privateStagingAuthorized": true
   },
   "publication": {
     "branch": "001-physical-layer-underworld",
-    "lastPushedCommit": "28909067980bd0465544e6cc0700950f3a99c025",
-    "scope": "All 168 preproduction tasks and gates G0 through G6 passed. Both native staging game deletions have distinct, independently verified receipts. The owner received the readiness notice for Spec 001a. Public activation and G7 remain held.",
-    "releaseDeployed": false
+    "lastPushedCommit": "8b033c01f441e9c33360db510a0be0e92d816219",
+    "scope": "Combined Spec001 and Spec001a release with featured arcade card and dossier.",
+    "releaseDeployed": true,
+    "gamePath": "/arcade/play/network-quest/",
+    "releaseCodeRevision": "a6e610ec021c39ba17ddd9547d93aa5cf974066e",
+    "evidence": "docs/evidence/spec001/production-release.json"
   },
   "pendingReviews": [
     {
@@ -963,5 +968,15 @@
     "sourceRevision": "863e570b52831024d387972d7c152672832b090d",
     "evidence": "docs/evidence/spec001/release-readiness.md",
     "closedByOwnerOn": "2026-12-03"
+  },
+  "publicReleaseCloseout": {
+    "date": "2026-12-03",
+    "tasks": [
+      "T169",
+      "T170"
+    ],
+    "gate": "G7 passed",
+    "loopAccounting": "188 assignments in the closed preproduction run. The owner-initiated publication followed that run.",
+    "evidence": "docs/evidence/spec001/release.md"
   }
 }

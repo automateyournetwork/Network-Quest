@@ -1,6 +1,6 @@
 # Tasks: Spec001 — The Underworld (Physical Layer)
 
-**December 3, 2026 · Spec001 closed and tested for preproduction. All 168 of 168 tasks in scope are accepted.** T057, T058, T163 and T168 closed under their original assignments. The two remaining checklist entries cover public release and live smoke. T169 and T170 await Spec 001a and subsequent explicit release direction. [Gate decisions](../../docs/evidence/spec001/gates.md) · [Release readiness](../../docs/evidence/spec001/release-readiness.md)
+**Released December 3, 2026.** All 170 Spec001 tasks are accepted. Spec001a shipped with the Physical Layer. [Production evidence](../../docs/evidence/spec001/release.md) · [Gate decisions](../../docs/evidence/spec001/gates.md)
 
 **Branch**: `001-physical-layer-underworld` | **Created**: 2026-11-25
 **Input directory**: `/Users/john.capobianco/Network-Quest/specs/001-physical-layer-underworld/`
@@ -23,7 +23,7 @@ Within the Project setup and G0 feasibility batch, T001 precedes the T002–T006
 
 A completed task records its scoped result; it does not certify an entire acceptance criterion whose remaining integration/media/human checks occur later. All eight stories remain required for release. The first playable guest increment is not the complete episode: retain 12 finished rooms, 25 models, 150 props, ≥50 interactive/evidence props, 36 room layers, 25 portraits, 24 illustrations, 8 music cues, 12 ambiences, 40 effects and 60 selected voice lines.
 
-The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. The owner continues to authorize scoped reviewed GitHub feature-branch work. For Spec001 preproduction, the owner accepts as an unverified assumption that a Google or GitHub player can save on one device and restore the same owned slot on another. This disposes of that cross-device outcome for each provider. Real single-device sign-in, save and return, provider isolation, conflict handling, reauthentication and deletion retain their own evidence requirements. [Decision](../../docs/evidence/spec001/owner-direction-preproduction-2026-11-29.md)
+On December 3 the owner authorized the combined Spec001 and Spec001a production release. The special arcade landing is `/arcade/network-quest/`. The game and its registered callbacks use `/arcade/play/network-quest/`. [Verified release](../../docs/evidence/spec001/release.md)
 
 ## Execution sequence and gate dependencies
 
@@ -814,8 +814,8 @@ settled the playable routes. Reconcile the candidate with that accepted build.
 - [X] T166 Run isolated restore/migration/rollback drills for post-backup account deletion, pending/completed deletion markers, expired confirmation receipts, failed backup/commit, concurrent saves and compatible code rollback in `server/tests/RecoveryTest.php`; record preserved acknowledged progress and accurate deletion status in `docs/evidence/spec001/recovery-drill.md`.
 - [X] T167 Prepare and verify the game-only nested routes, private data boundaries, no-store API/cache policy and versioned website handoff on same-host staging; record provider/save smoke and unchanged arcade/analytics checks in `docs/evidence/spec001/staging.md` and `docs/deployment.md`.
 - [X] T168 Assemble the concrete artifact, rollback procedure and evidence index in `docs/evidence/spec001/release-readiness.md`; require all pre-publication checks from T164–T167 and earlier gates to pass, with only explicitly identified post-publication smoke checks pending. Stop before live publication until the owner initiates that stage.
-- [ ] T169 HELD by the November 29 owner decision. Only after Spec 001a and renewed explicit owner release direction, publish the reviewed version through the documented game-only boundary and verify public source retrieval, real providers/save/Continue and unaffected arcade/analytics; record exact deployment and any rollback in `docs/evidence/spec001/release.md`.
-- [ ] T170 Public-only smoke and G7 closeout are held with T169. After authorized completion of T164–T169, complete the previously pending G7 checks and reconcile the full AC01–21 matrix in `docs/evidence/spec001/acceptance-matrix.md`; run destructive checks only in isolation and public smoke checks without harming player data. Record G7 in `docs/evidence/spec001/gates.md` only when every required result passes; retain failures and leave Spec002–007 for separate owner initiation.
+- [x] T169 Published the reviewed combined package, enabled the featured arcade listing and confirmed anonymous source and archive retrieval, both provider save/Continue journeys, neighboring games and aggregate analytics. [Production evidence](../../docs/evidence/spec001/release.md)
+- [x] T170 Completed public player and service smoke checks, reconciled AC01–21 and SAVE01–13, and accepted G7. Destructive exercises used isolated fixtures. [Acceptance matrix](../../docs/evidence/spec001/acceptance-matrix.md) · [Gates](../../docs/evidence/spec001/gates.md)
 
 ## Constitutional and acceptance coverage
 

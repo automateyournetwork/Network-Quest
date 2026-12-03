@@ -1,6 +1,6 @@
 # Network Quest implementation handoff
 
-The owner authorized continuous Spec001 implementation, private staging and scoped reviewed GitHub work. The owner withdrew permission for public website release on November 29. All production routes, site assets, detail pages and arcade listings are held. Spec 001a and a later explicit release instruction must precede public activation. The owner identified `/arcade/network_quest/` as the intended future path. Existing protected staging keeps its current route. Preserve each original loop assignment and the 200-loop cap.
+On December 3 the owner authorized the combined Spec001 and Spec001a production release. The special arcade landing is `/arcade/network-quest/`. The game and its registered callbacks use `/arcade/play/network-quest/`. [Production record](../evidence/spec001/release.md)
 
 ## Resume procedure
 
@@ -24,16 +24,18 @@ The owner authorized continuous Spec001 implementation, private staging and scop
 
 ## Current position — 2026-12-03
 
-**Spec001 is closed and tested for preproduction.** The owner can clear this run and start Spec 001a. All 168 preproduction tasks are accepted. T057 verified both real providers. T058 closed the world and save gate. T163 joined the owner’s November 29 review with the technical evidence. T168 verified the package, recovery evidence, rollback plan and protected staging. G0 through G6 passed in 188 of the 200 allowed logical loops. T169 and T170 are held until after Spec 001a and a later explicit public release instruction. [Task checklist](../../specs/001-physical-layer-underworld/tasks.md) · [Gate decisions](../evidence/spec001/gates.md) · [Release readiness](../evidence/spec001/release-readiness.md)
+**Spec001 and Spec001a are live.** All 170 tasks are accepted and G0–G7 passed. T169 and T170 completed after the owner reviewed the player library and authorized public activation. [Release and remaining evidence qualifications](../evidence/spec001/release.md)
 
-Both providers completed fresh deletion-purpose authentication. Each deletion returned a game confirmation and produced a distinct completed operation receipt. After the Google deletion the original GitHub Workshop save survived byte for byte at revision 4. After the GitHub deletion the protected store contained zero game accounts, identities and slots. Both deletion markers and their receipts remained. [Provider evidence](../evidence/spec001/real-providers.md#execution-record)
+### Preproduction account verification
+
+Both staging providers completed fresh deletion-purpose authentication. Each deletion returned a game confirmation and produced a distinct completed operation receipt. After the Google deletion the original GitHub Workshop save survived byte for byte at revision 4. After the GitHub deletion the protected store contained zero game accounts, identities and slots. Both deletion markers and their receipts remained. [Provider evidence](../evidence/spec001/real-providers.md#execution-record)
 
 The extended provider matrix records 23 observed passes, two cross-device restores accepted by the owner as unverified assumptions, and three supplemental observations still unverified. The latter are explicit GitHub consent refusal and the uninterrupted post-expiry return for each provider. Both real window cancellations and both expired Saves met the product criteria. The original notebooks survived cancellation and expiry, the game offered sign-in, and fresh sign-ins restored the original slots. [Acceptance matrix](../evidence/spec001/acceptance-matrix.md#one-slot-regression)
 
 The coordinator sent the requested readiness notice to the owner on December 3 after verifying all 168 preproduction tasks.
 
 <!-- current public checkpoint -->
-Latest reviewed GitHub checkpoint: `28909067980bd0465544e6cc0700950f3a99c025`. All 168 preproduction tasks and gates G0 through G6 passed. Both native staging game deletions have distinct, independently verified receipts. The owner received the readiness notice for Spec 001a. Public activation and G7 remain held.
+Deployed code checkpoint: `a6e610ec021c39ba17ddd9547d93aa5cf974066e`. The published dossier followed at `8b033c01f441e9c33360db510a0be0e92d816219`. [Downloadable release](https://github.com/automateyournetwork/Network-Quest/releases/tag/spec001-1.0.0)
 <!-- end current public checkpoint -->
 
 ### December 2 and 3 test history

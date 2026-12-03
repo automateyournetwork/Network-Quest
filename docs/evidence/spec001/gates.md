@@ -1,8 +1,8 @@
 # Spec001 G0–G7 evidence ledger
 
-Updated December 3, 2026. **G0 through G6 passed. G7 is held for public release.** The owner accepted the human reviews. The table contains the current gate decisions. Subsequent dated entries retain earlier assessments. [Owner decision](owner-disposition-2026-11-29.md)
+Updated December 3, 2026. **G0–G7 passed.** The Physical Layer and its player library are live. [Production release](release.md) · [Owner review](owner-disposition-2026-11-29.md)
 
-The gate table applies the [November 29 preproduction decision](owner-direction-preproduction-2026-11-29.md). Cross-device restoration has an explicit owner assumption. T169 and T170’s public-only checks stay held even after preproduction acceptance.
+The November 29 decision governed preproduction. The owner initiated the combined release on December 3. The two cross-device restore assumptions keep their original attribution. [Preproduction decision](owner-direction-preproduction-2026-11-29.md)
 
 Copyright 2026 John Capobianco. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SPDX-License-Identifier: CC-BY-4.0.
 
@@ -19,7 +19,7 @@ Authority: [constitution](../../../.specify/memory/constitution.md#development-w
 | G4 | W05/W06 / T105 | T068–T104 after G3 | PASS | Three independent native routes, 734 focused checks and the disposition of 98 original cases verify the completed gameplay. [Gameplay assessment](US2.md) · [Encounter evidence](US6.md) |
 | G5 | W07 / T141 | T106–T140 after G4 | PASS | The release inventory verified all eleven minima and every one of the 120 active sounds. The owner accepted the integrated media. [Media audit](media-audit.md) · [Owner decision](owner-disposition-2026-11-29.md) |
 | G6 | W08 / T163 | T142–T162 after G0–G5 | PASS | The owner accepted the teaching, beginner, usability and whole-episode reviews. The recorded findings have corrections and retests. The client passed 32 browser/viewport cells and 198 registered cases. [Owner review](owner-review.md) · [Acceptance matrix](acceptance-matrix.md) |
-| G7 | W09 / T170 | T164–T169 after G6 | PENDING | The latest protected archive passed all 39,164 checksums on the host. Cron and independent escrow recovered the expected save. Protected staging passed 83 HTTP checks, a 20-session trial and scoped rollback. The site listing and detail-page changes have a private rehearsed handoff. T165 verified the retention policy and bounded restore. T167 passed its real same-host provider/save smoke. T057 closed the required account checks and documented the supplemental observations. All public activation is held by the owner pending Spec 001a and fresh direction. [Recovery](host-recovery.md) · [Staging](staging.md) · [Release readiness](release-readiness.md) |
+| G7 | W09 / T170 | T164–T169 after G6 | PASS | Independent archive and anonymous retrieval, verified host files, operational backups and monitoring, public entry and guide links, both providers’ actual save/Continue and separate slots, and unaffected neighboring games and analytics. [Production evidence](release.md) |
 
 The coordinator adopted the [T007 sequencing correction](../../implementation/loops/009-T007.md#proposed-sequencing-correction-not-adopted) on 2026-11-25 in the root plan, feature plan and [authoritative task schedule](../../../specs/001-physical-layer-underworld/tasks.md#execution-sequence-and-gate-dependencies): T008 → T009/T010 → T011 supplies local G0 evidence before final T007 reassessment. The owner-directed [continuation clarification](../../implementation/execution-direction.md) now permits independent local foundation and guest implementation on verified local prerequisites; G0/G1 acceptance was pending at that earlier checkpoint. Missing observations remain PENDING; historical host execution failure is superseded by loops016/019. The November 29 host and provider evidence resolved those G0 issues. A completed assessment is not a readiness pass.
 

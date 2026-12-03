@@ -3,7 +3,7 @@
 Copyright 2026 John Capobianco. SPDX-License-Identifier: CC-BY-4.0.
 
 Network Quest is an original browser adventure through the OSI realms. The
-Physical Layer Underworld candidate has twelve connected rooms, copper, fiber
+Physical Layer Underworld episode has twelve connected rooms, copper, fiber
 and radio investigations, recruitable companions, packet journeys and three
 endings. Choose **New Adventure** to play as a guest. Guest progress lives in
 the current tab. The browser also supports one-slot account saves, Continue,
@@ -11,6 +11,8 @@ settings, logout and deletion with the configured PHP service. The public
 development tests use disposable synthetic accounts. Real provider sign-in,
 human review and live release have their own acceptance records.
 [Implementation status](docs/implementation/HANDOFF.md) · [Constitution](.specify/memory/constitution.md) · [Spec001](SPEC.md) · [Plan](PLAN.md)
+
+[Play Network Quest](https://automateyournetwork.com/arcade/play/network-quest/) · [Arcade landing and making of the game](https://automateyournetwork.com/arcade/network-quest/) · [Download the verified release](https://github.com/automateyournetwork/Network-Quest/releases/tag/spec001-1.0.0)
 
 ## Player’s library
 

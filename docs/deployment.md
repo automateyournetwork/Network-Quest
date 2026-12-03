@@ -1,6 +1,6 @@
 # Deploying the Spec001 game package
 
-**December 3, 2026.** After local review of Spec001a, the owner authorized the combined Physical Layer release, an arcade feature card and a production dossier. The public landing is `/arcade/network-quest/`. The game, both registered callbacks and the player library use `/arcade/play/network-quest/`. The November staging records describe the earlier authorization. T169 and T170 track the actual public results. [Staging evidence](evidence/spec001/staging.md) · [Package integration](../release/INTEGRATION.md)
+**December 3, 2026.** After local review of Spec001a, the owner authorized the combined Physical Layer release, an arcade feature card and a production dossier. The public landing is `/arcade/network-quest/`. The game, both registered callbacks and the player library use `/arcade/play/network-quest/`. The November staging records describe the earlier authorization. T169 and T170 passed after both production providers restored separate saves and the arcade, library and scheduled backups were checked. [Production release](evidence/spec001/release.md) [Staging evidence](evidence/spec001/staging.md) · [Package integration](../release/INTEGRATION.md)
 
 ## Receive and stage a version
 
